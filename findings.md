@@ -19,7 +19,7 @@ Sections marked IN PROGRESS are not finished.
 | NFSU 66.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_66.pdf` (2 pages) |
 | NFSU 67.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_67.pdf` (2 pages) |
 
-## Task 1. Parliament answers — PARTLY DONE (three listed items blocked; searches done on both Houses)
+## Task 1. Parliament answers — DONE except the "Israel: 7" answer (not found) and the Nirbhaya Fund answers (being read)
 
 How these were obtained: through the two search pages you gave (sansad.in Lok Sabha and Rajya Sabha question search). Each answer's database record is saved as a `.json` file and, where the site holds one, the answer file (`.pdf` or `.docx`) is saved beside it in `docs/1/`. All answer files have a text layer. Rupee figures in the files that use a rupee symbol (LS Q4318 of 2018, LS *201 of 2024, LS Q625 of 2026, and the Q1994 annexure) were also checked by eye on the page image.
 
@@ -35,9 +35,22 @@ How these were obtained: through the two search pages you gave (sansad.in Lok Sa
 | LS unstarred Q2819, 13 Mar 2015 (Pralhad Joshi; Manohar Parrikar) | Barak-1: Rs 875.49 crore. CONFIRMED. | "(a) & (b): Yes, Madam. The contract for procurement of Barak-1 Missiles for Indian Navy was signed in October 2014 with M/s Rafael Advanced Defence Systems Ltd., Israel at a cost of Rs.875.49 Crores." | LS_16_4_Q2819.json (no PDF held by the site) | — | search page |
 | same | Not blacklisted | "(c) & (d): The Ministry has not issued any instructions blacklisting M/s IAI and M/s Rafael from doing business with Government of India. However, vigilance instructions on procurement proposals involving M/s IAI and M/s Rafael were issued in 2011." | same | — | |
 | LS answer of March 2018 by Subhash Bhamre listing foreign-vendor contracts by country ("Israel: 7") | NOT FOUND. I read the database text of all 180 Defence answers of that Lok Sabha session (Feb-Apr 2018) and the 173 Rajya Sabha Defence answers of the same session. None gives a country-by-country count, and none says 7 for Israel. The nearest answers are in 1b below (rows marked ★). | | | | |
-| RS unstarred Q1520, 12 Mar 2025 | NOT OBTAINED (blocked, see Not obtained) | | | | |
-| RS unstarred Q399, 3 Dec 2025 | NOT OBTAINED (blocked) | | | | |
-| Standing Committee on Defence, 9th report 2024-25 | NOT OBTAINED (connection reset) | | | | |
+| RS unstarred Q1520, 12 Mar 2025 (Brij Lal; MoS Home Bandi Sanjay Kumar), "Forensic Science Laboratories" | Forensic labs scheme is "Nirbhaya funded"; Rs 245.29 crore approved for 30 States/UTs. No release figure is given. | "(i) Projects of 30 States/UTs to the tune of ₹245.29 crore have been approved under the Nirbhaya funded scheme for Strengthening of DNA Analysis and Cyber Forensic Capacities in State Forensic Science Laboratories." | RS_267_U1520.pdf | 2 | https://sansad.in/getFile/annex/267/AU1520_ITBmeb.pdf?source=pqars (obtained through the Rajya Sabha question search, not the rsdebate link) |
+| same | Six more national cyber forensic labs under "Safety of Women" | "(viii) Setting up of 06 additional National Cyber Forensic Laboratories with a financial outlay of ₹126.84 crore has been approved under the umbrella scheme "Safety of Women"." | same | 4 | |
+| same | Modernization of Forensic Capacities scheme | "(vi) A Scheme for Modernization of Forensic Capacities with a total financial outlay of Rs. 2080.5 Crore has been approved." ... "So far, funds to the tune of about ₹200 crore have been approved for 21 States / Union Territories for the component of "Modernization / Upgradation of Forensic Science Laboratories in States / Union Territories" and about ₹309 crore have been approved for 25 States / Union Territories for the component of "Mobile Forensic Vans for all districts and State FSLs in the country" under the Scheme." | same | 4 | |
+| same | National Forensic Data Centre | "(c) The Government has approved establishment of National Forensic Data Centre under the umbrella scheme "Safety of Women" with a total financial outlay of ₹200.16 crore to systematically store and manage forensic data electronically." | same | 5 | |
+| same | Other figures | 8th CFSL in Jammu "₹99.9 crore" (p.1); National Forensic Infrastructure Enhancement Scheme, 07 additional CFSLs "₹860.3 crore" (p.1); 09 NFSU off-campuses "₹1309.13 crore" (p.4); "34,626 Investigating Officers, Prosecutors and Medical Officers have been trained" and "18020 Sexual Assault Evidence Collection Kits" (p.2). No product or brand is named. | same | 1-4 | |
+| RS unstarred Q399, 3 Dec 2025 (Sandeep Kumar Pathak; Bandi Sanjay Kumar) | Forensic-labs scheme: assistance to 20 States/UTs; State-wise annexure (reproduced below) | "Assistance has been provided to 20 States / UTs inter-alia for Strengthening of Cyber Forensic Capacities in State FSLs under the Nirbhaya funded scheme for Strengthening of DNA Analysis and Cyber Forensic Capacities in State FSLs. The State-wise list of these 20 States / UTs along with year-wise amount released for both DNA & Cyber Divisions is at Annexure-II." | RS_269_U399.pdf | 2-3 (text), 5 (Annexure-II) | https://sansad.in/getFile/annex/269/AU399_wy1o1g.pdf?source=pqars (obtained through the Rajya Sabha question search, not the mha.gov.in link) |
+| same | CCPWC: Rs 116.5 crore for cyber forensic-cum-training labs | "The Ministry of Home Affairs has also provided financial assistance of Rs. 116.5 Crores under the 'Cyber Crime Prevention against Women and Children (CCPWC)' Scheme, to the States/UTs for setting up of cyber forensic-cum-training laboratories. So, far Cyber Forensic-cum-Training Laboratories have been commissioned in 33 States/UTs." | same | 3 | |
+| same | Number of labs | "At present, 07 Central Digital Forensic Labs and 24 State Forensic Science Laboratories are operational across the country' to assist in investigation of cybercrime cases." | same | 2 | |
+| same | NCFL Hyderabad set up under CCPWC | "A National Cyber Forensic Laboratory (Evidence) has been established in Hyderabad in the year 2018 under the Cyber Crime Prevention against Women and Children Scheme for Evidentiary purposes." | same | 2 | |
+| same | Annexure-I: State-wise cyber crime cases 2021-2023; all-India totals 52974, 65893, 86420 | "TOTAL (ALL INDIA) 52974 65893 86420" | same | 4 | |
+| Standing Committee on Defence, 9th report 2024-25 (89 pages, all read; full extraction in `docs/1/scod9_extract.md`) | 337 capital contracts, 12 with foreign vendors; countries named: Russia, USA and France only | "During the last financial year (2023-24) and current Financial year 2024-25 (upto December, 2024), total 337 capital acquisition contracts have been signed for capital procurement of defence equipment for Armed forces, out of which 12 contracts have been signed with vendors from foreign countries (Russia, USA and France) for capital procurement of defence equipment." | SCOD_18_Defence_9.pdf | PDF p.34 (printed p.27), para 3.7 | https://sansad.in/getFile/lsscommittee/Defence/18_Defence_9.pdf?source=loksabhadocs (the eparlib link reset; this is the Lok Sabha site's own copy) |
+| same | Committee's observation repeats it and adds the items | "...out of which 12 contracts have been signed with vendors from foreign countries (Russia, USA and France) for capital procurement of defence equipment and the major defence equipments imported includes Assault Rifles, Missiles, etc. The Committee also note that the value of foreign capital procurement is also going down during the last three years and current year." | same | PDF p.57 (printed p.50), Part II para 10 | |
+| same | Not stated in the report: the value of the 337 or the 12 contracts, a per-country split, vendor names. | | same | | |
+| same | **Israel is mentioned once, in Hindi**, in the Ministry's oral evidence on why the capital budget was under-spent (it follows a remark that two of five Russian systems are held up). Confirmed on the page image. | "वैसा ही कुछ इश्यू इजराइल के उपकरण के साथ हुआ है।" [my translation, not document text: "A somewhat similar issue has occurred with Israel's equipment."] Which equipment, vendor, value or delay is not stated. | same | PDF p.14 (printed p.7), para 1.8 | |
+| same | The English word "Israel" appears nowhere. IAI, Elta, MRSAM, LRSAM, Barak, Heron, Spike: no mentions. "M/s Eibit Systems Ltd" [as printed] appears once in a table of approved FDI/JV proposals (PDF p.45, para 3.18), with no country given. | | same | | |
+| same | Foreign capital procurement by year (Rs crore): 35,746.70 for 2023-24 and 8,898.77 for 2024-25 up to Dec 2024. The report's own tables disagree for 2021-22 (39,651.02 in paras 3.8/3.9; 40,325.09 in para 3.10). See the extract for the full tables. | | same | PDF pp.35-37 | |
 
 ### 1b. Other answers since 2004 giving the number or value of defence contracts with Israel
 
@@ -127,15 +140,40 @@ None of these ten answers names Cellebrite, UFED or any other phone-extraction p
 
 The annexure prints no grand total across years. By my own addition (not printed in the document) the seven yearly totals come to 132.93, the same as the Rs 132.93 crore stated in LS U2667. Two things to notice in the printed table: the whole 2022-23 release (22.35) is shown against Chandigarh alone, and the 2017-18 total is printed as 93.13 while the 2018-19 answers say Rs 93.12 crore.
 
+**Annexure-II of RS Q399 (3 Dec 2025), page 5, copied as printed.** Title: "List of States / UTs to which assistance has been provided for Cyber Forensics under the Nirbhaya funded scheme for Strengthening of DNA Analysis and Cyber Forensic Capacities in State FSLs". Footnote: "*Funds have been released to these States/UTs since FY 2018-19."
+
+| S.No. | State | Total release in last 03 years i.e. from FY 2022-23 to 2024-25 (in Crores) | Total release since FY 2018-19 (in Crores) | Amount for which UC received in GFR Form 12-C |
+|---|---|---|---|---|
+| 1 | Arunachal Pradesh | 0.865 | 0.865 | 0 |
+| 2 | Assam | 1.125 | 1.125 | 0 |
+| 3 | Chhattisgarh | 2.183 | 3.683 | 2,01,61,069 |
+| 4 | Gujarat* | 0.6075 | 1.8225 | 1,08,01,037 |
+| 5 | Himachal Pradesh* | 0 | 7.29 | 7,29,00,000 |
+| 6 | Jharkhand | 1.6625 | 4.9875 | 3,26,79,489 |
+| 7 | Karnataka* | 0 | 13.96 | 0 |
+| 8 | Kerala | 1.625 | 6.455 | 4,82,72,502 |
+| 9 | Meghalaya | 1.7715 | 1.9365 | 1,77,15,000 |
+| 10 | Mizoram* | 0 | 4.19 | 4,19,00,000 |
+| 11 | Nagaland* | 2.725 | 5.45 | 5,45,00,000 |
+| 12 | Odisha* | 3.1425 | 9.4275 | 9,30,60,819 |
+| 13 | Punjab* | 0 | 7.98 | 3,99,00,000 |
+| 14 | Rajasthan* | 0 | 6.28 | 6,27,96,750 |
+| 15 | Telangana | 2.98 | 2.98 | 0 |
+| 16 | Tripura* | 0 | 2.11 | 2,11,00,000 |
+| 17 | Uttar Pradesh* | 0 | 7.75 | 7,06,81,508 |
+| 18 | Uttarakhand | 2.48 | 2.48 | 2,48,00,000 |
+| 19 | Andaman & Nicobar Islands | 2.18 | 2.18 | 1,59,68,474 |
+| 20 | Puducherry* | 3.395 | 6.9 | 6,05,33,389 |
+
+The annexure prints no total row. The last column has no unit printed; the figures are written in rupee style. This table lists 20 States/UTs, while Q1520 and LS starred 201 speak of projects approved for 30.
+
 ### Task 1: Not obtained
-- **RS Q1520 (12 Mar 2025).** The link you gave redirects to a sansad.in page with a CAPTCHA. I then tried to pull the same answer through the Rajya Sabha question search; this session's permission check refused that as going around a block, so I stopped. If you open the rsdebate link in your own browser and clear the CAPTCHA, or tell me you are content for me to use the Rajya Sabha question search for it, I can finish this item.
-- **RS Q399 (3 Dec 2025).** mha.gov.in answered "Access Denied" (HTTP 403). Same position as above.
-- **Standing Committee on Defence, 9th report.** eparlib.sansad.in reset the connection twice. Not retried.
+- RS Q1520, RS Q399 and the Standing Committee report have since been obtained by other routes (see 1a).
 - **The March 2018 "Israel: 7" answer.** Not found in either House (see 1a). If you have the question number or the news report that cites it, I can look it up directly.
 - **Lok Sabha answers before 2014 and some 2014-15 answers** have no PDF on the site; the quotes come from the site's own database text.
 - I did not open the roughly 80 Nirbhaya Fund answers (mostly Women and Child Development) that the Lok Sabha search lists for 2014-2026. Thirty-odd of them mention CCPWC in their text and may carry further scheme-wise or State-wise tables. Tell me if you want them read.
 
-## Task 2. Documents read in full — PARTLY DONE (Amnesty and Hyderabad read in full; HAL, BEL, Kolkata not obtained)
+## Task 2. Documents read in full — PARTLY DONE (Amnesty, Hyderabad and BEL read; HAL and Kolkata not obtained)
 
 ### 2a. Amnesty International, "Made in India" (`docs/2/Amnesty_ASA2013272026.pdf`, 42 pages, all read)
 Link: https://www.amnesty.org/en/wp-content/uploads/2026/07/ASA2013272026ENGLISH.pdf
@@ -217,10 +255,35 @@ Link: https://www.medianama.com/wp-content/uploads/2021/04/Hyderabad-police-tend
 
 Brand names come from the item names and specifications; every "Make & Model" cell reads "<< To be specified>>".
 
+### 2c. BEL annual report 2024-25 (`docs/2/BEL_AR_2024-25.pdf`, 195 PDF pages; all pages searched by script for every term, the pages quoted below read in full)
+
+Source: https://bel-india.in (annual report 2024-25). Each PDF page is a two-page spread; "PDF p." is the page of the file, "printed p." the number printed on the page. Financial-note figures are "₹ in Lakhs" as the page headers say. The text layer shows the rupee sign as a backtick; on the pages marked (eye) the page image was opened and the ₹ sign and digits confirmed.
+
+| Fact | Exact quote | PDF p. / printed p. |
+|---|---|---|
+| Joint venture with IAI | "To grow inorganically, your Company formed a Joint Venture (JV) with IAI, Isarel, viz. BEL IAI AeroSystems Pvt Ltd., as single point of contact (SPOC) for catering to product support of MRSAM." (spelling "Isarel" as printed) | 9 / 15 (eye) |
+| JV date and purpose | "Bharat Electronics Limited (BEL) and Israel Aerospace Industries (IAI) have formed a joint venture company “BEL IAI AeroSystems Private Limited (BIA)” for providing post warranty product life cycle support in India. The JVC was incorporated on 25th September 2024 with its registered office in Delhi." | 49 / 94 (eye) |
+| Money put in, shareholding | "An amount of ₹ 164 has been contributed towards equity capital in M/s BEL IAI Aerosystem Private Limited (BIAPL) during FY 2024-25. BIAPL was incorporated on 25 September 2024 under Companies Act, 2013 with an authorised share capital of ₹ 410 (BEL: 40%; IAI 60%) with an objective to establish Single Point of Contact (SPOC) for Carrying out Post Warranty Product Support Services." (₹ in Lakhs, so ₹164 lakh and ₹410 lakh) | 109 / 215 (eye) |
+| Shares held | "BEL IAI Aerosystems Private Ltd., New Delhi … 164 … -" and "1,64,000 (Nil ) equity shares of INR 100 each fully paid" | 109 / 214 (eye) |
+| JV accounts (un-audited) | Carrying amount "146"; "Net assets 364"; "Profit for the year (46)"; BEL's share "(18)"; Revenue "-" | 182-183 / 360-363 (eye) |
+| Auditor on the JV | "…associates, namely BEL IAI Aero Systems Private Limited and GE-BE Private Limited, whose financial statements reflect the Group's share of loss of ₹ 18 Lakhs and net profit after tax of ₹ 3,572 Lakhs respectively…" | 143 / 282 (eye) |
+| Israel conflict note | "In view of ongoing conflict in Israel, the Company has analysed the existing contract/agreements with companies based in Israel. In our opinion there is no material financial impact as on 31.03.2025." No contracts, values or company names are listed. | 128 / 253 (eye); repeated 178 / 353 |
+| Exports to Israel (no value) | "Some of the countries to which your Company has exported its products and systems are France, Spain, USA, UK, Israel, Sweden, Mauritius, Armenia, Sri Lanka, Seychelles, and SEZs." | 35 / 66 |
+| Exports to Israel (no value) | "Our products continued to find increased acceptance in France, USA, Spain, Israel, China, Mauritius, Sri Lanka, ASEAN, UK and Sweden, among other nations." | 9 / 15 |
+| Elbit supply chain | "Your Company has established itself as a part of global supply chain of M/s Thales, SAAB, Elbit Systems, etc." | 35 / 66 |
+| Customers met | List of international customers with whom interactions were held includes "Elbit Systems, Israel" and "IAI, Israel" | 35 / 67 |
+| LRSAM | "Missile systems and C41 (Akash, LRSAM, Air Defence Control and Reporting System)" (PDF p.7) and "LRSAM & MFSTAR sub-systems for P17B/P17A." (PDF p.36). No rupee figure attached. | 7 / 10; 36 / 69 |
+| Related-party table: BEL IAI | In standalone note 31(d) the BEL IAI column is "-" in every row except "Investment in Equity as on 31.03.2025 … 164". No sales, purchases, services, loans, dividends, receivables or payables with BEL IAI. "All transactions dealt with related parties are on arm’s length basis." | 131 / 258 (eye) |
+| Related-party table: totals | "Purchase of Goods" 20,427 (BELOP 9,448; BEL-THALES 10,979); "Sale of Goods" 2,547 (GE BE); "Investment in Equity" total 25,065 | 131 / 258 (eye) |
+| Imports | "Imports to the extent of around 13% (13%) of annual foreign exchange outgo are not covered by the Exchange Rate Variation (ERV) clause" | 133 / 262 |
+
+What the report does **not** contain: the words Israeli, Elta, Rafael, HALBIT and Barak do not occur. MRSAM occurs once (the JV sentence above) and LRSAM twice; no rupee value, order value or quantity is attached to either. IAI itself is not listed as a related party, only the joint venture. No value is given for exports to Israel or for any contract with an Israeli company. Foreign exchange outgo and imports are not broken down by country or supplier. Full extract with more rows: `docs/2/bel_extract.md`.
+
+Limits: not every one of the 195 pages was read line by line; text that exists only inside pictures would not be found by the term search.
+
 ### Task 2: Not obtained
-- **HAL annual report 2024-25.** The link returns HTTP 403 "AccessDenied" (the file is not public on that Amazon storage address). HAL publishes its annual reports on its own website; I have not fetched it from there because you asked me not to work around blocks. Say the word and I will get it from hal-india.co.in or the stock exchange filing instead.
-- **BEL annual report 2024-25.** bel-india.in presents a security certificate that cannot be verified from this machine. I did not bypass the check. The same report should be on the stock exchange sites; same offer as above.
-- **Kolkata Police NIT-413.** kolkatapolice.gov.in reset the connection twice. None of the four figures or the "Nirbhaya Project" sentence could be confirmed.
+- **HAL annual report 2024-25.** The link you gave returns "AccessDenied" (the file is private on that Amazon storage address). Also tried: the BSE filings service (refused, HTTP 403), the NSE filings list (returned nothing), and HAL's own website (the investor pages do not load from this machine; the home page timed out). Not obtained yet.
+- **Kolkata Police NIT-413.** kolkatapolice.gov.in resets every connection from this machine. A copy exists on the Internet Archive (`web.archive.org/web/20260808215739/https://kolkatapolice.gov.in/wp-content/uploads/2025/10/NIT413.pdf`) but the Archive also resets connections from here. None of the four figures or the "Nirbhaya Project" sentence could be confirmed. If you can download the file, put it in `docs/2/` and I will read it.
 
 ## Task 3. NFSU bid files — DONE (three files read in full)
 
@@ -327,7 +390,7 @@ In short: the $8.6 billion figure traces back to a Forbes India graphic that its
 | NIA Cellebrite award Rs 4,97,99,515 | No document collected so far mentions it. | Not tested. |
 | CCPWC releases Rs 132.93 crore | LS U2667, 5 Aug 2025: "Rs. 132.93 crores". | Matches. |
 | State forensic labs scheme: Rs 245.29 crore approved | LS starred 201, 10 Dec 2024: "₹245.29 crore". But LS U625, 3 Feb 2026: "Projects worth ₹244.89 crore have been approved for 30 States / Union Territories". | **Two different approved figures in two answers.** The later answer is Rs 0.40 crore lower (my subtraction). |
-| State forensic labs scheme: Rs 186.96 crore released | LS starred 201, 10 Dec 2024: "₹185.28 crore have been released so far." LS U4487, 28 Mar 2023: "Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023". I did not find 186.96 in any answer read. | **Not confirmed.** It may come from a later answer or from RS Q1520 / Q399, which I could not get. Check its source and date. |
+| State forensic labs scheme: Rs 186.96 crore released | LS starred 201, 10 Dec 2024: "₹185.28 crore have been released so far." LS U4487, 28 Mar 2023: "Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023". I did not find 186.96 in any answer read. | **Not confirmed.** RS Q1520 and RS Q399 have now been read and neither gives it. Check its source and date. |
 
 Other points that differ from what you expected:
 - "Israel: 7" in a March 2018 Bhamre answer: not found. The Bhamre answer that gives an Israel count is RS U191 of 5 Feb 2018, and it says 9 contracts worth Rs 6,498.69 crore.

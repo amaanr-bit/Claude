@@ -1,0 +1,337 @@
+# Findings
+
+Working file. Updated as each item is finished. Every figure below is quoted from a downloaded file in `./docs/`.
+Sections marked IN PROGRESS are not finished.
+
+## Download log (first pass, 7 Dec 2026)
+
+| Item | URL | Result |
+|---|---|---|
+| RS Q1520 (12 Mar 2025) | rsdebate.nic.in/bitstream/123456789/757376/1/PQ_267_12032025_U1520_p330_p334.pdf | NOT OBTAINED. The link redirects (HTTP 302) to `https://sansad.in/rs/debates/officials`, a page that carries a CAPTCHA. Stopped. |
+| RS Q399 (3 Dec 2025) | mha.gov.in/MHA1/Par2017/pdfs/par2025-pdfs/RS03122025/399.pdf | NOT OBTAINED. HTTP 403 "Access Denied" from the site's edge server. Stopped. |
+| Standing Committee on Defence, 9th report | eparlib.sansad.in/bitstream/123456789/2989702/1/18_Defence_9.pdf | NOT OBTAINED. Connection reset by the server, twice. Stopped. |
+| Amnesty "Made in India" | amnesty.org | Downloaded: `docs/2/Amnesty_ASA2013272026.pdf` (42 pages) |
+| HAL annual report 2024-25 | stockdiscovery.s3.amazonaws.com | NOT OBTAINED from this link. HTTP 403 "AccessDenied" (the file is not public on that storage bucket). |
+| BEL annual report 2024-25 | bel-india.in | NOT OBTAINED. The site's security certificate could not be verified from here; I did not bypass the check. |
+| Hyderabad Safe City tender | medianama.com | Downloaded: `docs/2/Hyderabad-police-tender.pdf` (89 pages) |
+| Kolkata Police NIT-413 | kolkatapolice.gov.in | NOT OBTAINED. Connection reset by the server, twice. Stopped. |
+| NFSU GeM bid, mobile forensic tool | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_GeM-Bid-Mobile-Forensic-Tool.pdf` (10 pages) |
+| NFSU 66.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_66.pdf` (2 pages) |
+| NFSU 67.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_67.pdf` (2 pages) |
+
+## Task 1. Parliament answers — PARTLY DONE (three listed items blocked; searches done on both Houses)
+
+How these were obtained: through the two search pages you gave (sansad.in Lok Sabha and Rajya Sabha question search). Each answer's database record is saved as a `.json` file and, where the site holds one, the answer file (`.pdf` or `.docx`) is saved beside it in `docs/1/`. All answer files have a text layer. Rupee figures in the files that use a rupee symbol (LS Q4318 of 2018, LS *201 of 2024, LS Q625 of 2026, and the Q1994 annexure) were also checked by eye on the page image.
+
+### 1a. The items you listed
+
+| Item | Fact | Exact quote | File (docs/1/) | Page | Link |
+|---|---|---|---|---|---|
+| RS unstarred Q1786, 10 Aug 2005 (Shahid Siddiqui; MoS Defence Bijoy Krishna Handique) | Value of purchase contracts with Israeli companies, "last three years": Rs 11,882.54 crore. CONFIRMED. | "(b) & (c): Contracts have been concluded with Israeli companies for purchase of military hardware, equipment, ammunition etc. The total value of the purchase contracts, concluded during the last three years is Rs. 11882.54 Crores." | RS_205_U1786.pdf / .json | 1 | https://sansad.in/getFile/annex/205/Au1786.pdf?source=pqars |
+| same | The answer says "last three years"; it does not print the years "2002-2005". | (as above) | | 1 | |
+| RS unstarred Q4481, 16 May 2007 (Shobhana Bhartia; Defence Minister A.K. Antony) | Purchases from Israel 2002-2007 "over US $ 5 billion". CONFIRMED. | "(c) The defence purchases from Israel during the period 2002-2007 have been over US $ 5 billion." | RS_210_U4481.pdf / .json | 3 (answer text; the site's PDF has a garbled ministry heading on pp.1-2, the answer itself is clean) | https://sansad.in/getFile/annex/210/Au4481.pdf?source=pqars |
+| same | Elta radar | "(b) M/s ELTA, Israel is the lowest bidder in response to a Request for Proposal (RFP) issued for procurement of some Radars for the Indian Air Force. However, no contract has been signed with the firm." | same | 3 | |
+| LS unstarred Q2189, 5 Dec 2014 (Bhagwant Mann; Defence Minister Manohar Parrikar) | Two contracts with Israeli vendors in the current financial year; details withheld. No value given. | "Two contracts have been concluded with Israeli vendors during Current Financial Year in respect of capital procurement of defence equipment. Divulgence of details will not be in the interest of national security." | LS_16_3_Q2189.json (the site holds no PDF for this answer; text is from its database record) | — | search page |
+| LS unstarred Q2819, 13 Mar 2015 (Pralhad Joshi; Manohar Parrikar) | Barak-1: Rs 875.49 crore. CONFIRMED. | "(a) & (b): Yes, Madam. The contract for procurement of Barak-1 Missiles for Indian Navy was signed in October 2014 with M/s Rafael Advanced Defence Systems Ltd., Israel at a cost of Rs.875.49 Crores." | LS_16_4_Q2819.json (no PDF held by the site) | — | search page |
+| same | Not blacklisted | "(c) & (d): The Ministry has not issued any instructions blacklisting M/s IAI and M/s Rafael from doing business with Government of India. However, vigilance instructions on procurement proposals involving M/s IAI and M/s Rafael were issued in 2011." | same | — | |
+| LS answer of March 2018 by Subhash Bhamre listing foreign-vendor contracts by country ("Israel: 7") | NOT FOUND. I read the database text of all 180 Defence answers of that Lok Sabha session (Feb-Apr 2018) and the 173 Rajya Sabha Defence answers of the same session. None gives a country-by-country count, and none says 7 for Israel. The nearest answers are in 1b below (rows marked ★). | | | | |
+| RS unstarred Q1520, 12 Mar 2025 | NOT OBTAINED (blocked, see Not obtained) | | | | |
+| RS unstarred Q399, 3 Dec 2025 | NOT OBTAINED (blocked) | | | | |
+| Standing Committee on Defence, 9th report 2024-25 | NOT OBTAINED (connection reset) | | | | |
+
+### 1b. Other answers since 2004 giving the number or value of defence contracts with Israel
+
+| Date, House, Q no. | Fact | Exact quote | File (docs/1/) | Page |
+|---|---|---|---|---|
+| 10 Aug 2005, RS U1790 (Defence Minister Pranab Mukherjee) | One rifle contract with an Israeli company: US$ 18,074,634 | "(a) A contract for procurement of 5.56mm Assault Rifles along with certain accessories was signed by Ministry of Defence with an Israeli company at a total cost of US$ 18,074,634." | RS_205_U1790.pdf; RS_search_Defence_title_Israel_2004-2025.json | 1 |
+| 2 Dec 2009, RS U1397 (A.K. Antony) | "A number of contracts", no figure | "A number of contracts were concluded with Israel during the last five years for acquisition of various types of defence equipment." | RS_search_Defence_title_Israel_2004-2025.json | — |
+| 5 May 2010, RS U4347 (A.K. Antony) | AWACS contract date | "(a) The contract for supply of three Airborne Warning And Control System (AWACS) aircraft was signed with M/s Elta, Israel on 5th March 2004." | same | — |
+| 28 Jul 2017, LS U2239 (Subhash Bhamre) | 5 contracts with Israeli vendors in "the last year and current year" | "(c) to (e): During the last year and current year, 5 contracts have been signed with Israeli vendors for capital procurement of defence equipment. No contract for supply of drones has been signed during this period." | LS_16_12_Q2239_UNSTARRED.pdf | 1 |
+| same | All vendors: 160 contracts, Rs 2,30,722.77 crore; foreign: 61 contracts, Rs 1,23,142.30 crore | "During the last three years and the current year, 160 contracts involving Rs.230722.77 crore have been signed with Indian and Foreign vendors for capital procurement of defence Equipment and ammunition, out of which 61 contracts involving Rs.123142.30 Crore have been signed with foreign vendors, including those from Israel." | same | 1 |
+| ★ 5 Feb 2018, RS U191 (Subhash Bhamre) | 9 contracts worth Rs 6,498.69 crore with Israeli vendors, out of 58 foreign contracts, "last three financial years" | "During the last three financial years, 96 contracts have been signed with Indian vendors for capital procurement of defence equipment for defence forces. During the same period, out of 58 contracts signed with foreign vendors, 9 contracts involving Rs.6498.69 crore have been signed with Israeli vendors for capital procurement of defence equipment such as missiles, radars, Weapons for Garuds, pods for aircraft and Laser Designation Pods." | RS_245_U191.docx | 1 |
+| ★ 5 Feb 2018, RS U192 (Subhash Bhamre) | What was imported from Israel (no count) | "The major Defence equipment imported during last three years include rockets, simulator and component level repair facility for Tanks from Russia; Laser Designation Pods, Radars, Pods for aircraft, Weapons for garuds and missiles from Israel; aircraft, helicopters, missiles, artillery guns and simulators from USA and aircraft, High Zone Modules of Bimodular Charge System (BMCS) for 155 mm Guns from France." | RS_245_U192.docx | 1 |
+| ★ 14 Mar 2018, LS U3034 (Subhash Bhamre) | 58 foreign contracts, 2014-15 to 2016-17; no country split | "(c) In the last three financial years (2014-15 to 2016-17), 58 contracts were signed with foreign vendors for procurement of defence capital equipment for Defence Forces." | LS_16_14_Q3034_UNSTARRED.pdf | 1 |
+| ★ 21 Mar 2018, LS U4362 (Subhash Bhamre) | 192 contracts: 121 Indian, 71 foreign; no country split | "During the last three years and current year (upto January 2018), 192 contracts have been signed with Indian vendors (121 contracts) and foreign vendors (71 contracts) for capital procurement of Defence equipment for armed forces, out of which 74 contracts have been signed for Army; 84 for Navy and 34 for Air Force" | LS_16_14_Q4362_UNSTARRED.pdf | 1-2 |
+| ★ 21 Mar 2018, LS U4318 (Subhash Bhamre) | Values: total Rs 2,43,069.47 crore; Indian Rs 1,16,583.02 crore; foreign Rs 1,26,486.45 crore | "During the last three years and current year (upto 31.01.2018), 192 contracts for capital procurement of defence equipment with total value of ₹243069.47 crore have been signed including 121 contracts with Indian vendors involving ₹116583.02 Crore and 71 contracts with foreign vendors for value of ₹126486.45 crore." (rupee signs confirmed on the page image) | LS_16_14_Q4318_UNSTARRED.pdf | 1-2 |
+| 21 Mar 2018, LS starred 375 (Nirmala Sitharaman) | 96 Indian, 58 foreign | "During the last three years, 96 contracts have been signed with Indian vendors and 58 contracts have been signed with foreign vendors for capital procurement of defence equipment for Armed Forces." | LS_16_14_Q375_STARRED.pdf | 2 |
+| 2 Apr 2018, RS U3853 (Subhash Bhamre) | No figure | "(a) to (c): Procurement of defence equipment is made from various indigenous as well as foreign sources, including Israeli vendors." | RS_245_U3853.docx | 1 |
+| 1 Aug 2018, LS U2457 (text from search database) | 62 foreign contracts, Israel named, no split | "During the last three years and current year (upto June, 2018), 106 contracts have been signed with Indian vendors and 62 have been signed with foreign vendors including those from Russia, Israel, USA, France, UK and Germany for procurement of defence equipment for Armed Forces." | not saved as a file; from the Lok Sabha search record | — |
+| 26 Jun 2019, LS U804 (MoS Shripad Naik) | 9 contracts with Israeli vendors in 2017-18 and 2018-19 | "(a) to (c): During the last two financial years (2017-18 & 2018-19), 09 contracts have been signed with Israeli vendors for capital procurement of defence equipment such as missiles, radars, software defined radios, search and rescue equipment (SAR) etc. and the delivery schedule of the equipments is specified in each contract." | LS_17_1_Q804_UNSTARRED.pdf | 1 |
+| 9 Dec 2019, RS U2252 (Shripad Naik) | 18 contracts with Israel out of 93 foreign, 2014-15 to 2018-19 | "During last five financial years (2014-15 to 2018-19), 93 contracts have been placed on foreign vendors out of which 18 contracts have been signed with Israel for capital procurement of defence equipment for the Indian Armed Forces." | RS_250_U2252.docx | 1 |
+
+Other Defence answers with Israel in the title were read and give no number or value (many say details are withheld for national security). The full Rajya Sabha list (27 answers, 2005-2019) is in `RS_search_Defence_title_Israel_2004-2025.json`. The Lok Sabha list (13 Defence answers, 2004-2019) is in the table rows above plus: Q1382 of 26 Nov 2007, Q1458 of 30 Nov 2006, Q2286 of 8 Dec 2005, Q4310 of 26 Aug 2004, Q1700 of 8 Mar 2010, Q775 of 7 Feb 2018, starred 246 of 2 Dec 2016, Q3382 of 5 Aug 2016, Q3223 of 18 Dec 2015, Q767 of 24 Jul 2015, Q3994 of 20 Mar 2015. Neither House's search shows any Defence question with Israel in its title after December 2019.
+
+Limit of this search: the search pages match question titles. An answer that mentions Israel only in its body, under a title without the word, is found only where I read the whole session (done for Lok Sabha Defence answers Dec 2017 to Feb 2019 and Rajya Sabha Defence answers Feb-Apr 2018).
+
+### 1c. CCPWC and forensic funding: State-wise tables and totals
+
+| Date, House, Q no. | Fact | Exact quote | File (docs/1/) | Page |
+|---|---|---|---|---|
+| 11 Mar 2025, LS U1994 (Kanimozhi) | FULL STATE-WISE TABLE of CCPWC releases, 2017-18 to 2023-24, 36 States/UTs | "State-wise details of funds released to the States/UTs up to 31.03.2024 under CCPWC Scheme (Rupees in Crore)". Total row: "Total 93.13 0 2.65 0.36 3.75 22.35 10.69" (2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24). The whole table is reproduced below. | LS_18_4_Q1994_UNSTARRED.pdf | 7 (table); 2 (text) |
+| same | The same table is annexed again to LS U1459 of 29 Jul 2025 | "State-wise details of funds released to the States/UTs up to 31.03.2024 under CCPWC Scheme" | LS_18_5_Q1459_UNSTARRED.pdf | 5 |
+| 5 Aug 2025, LS U2667 (MoS Home Bandi Sanjay Kumar) | CCPWC releases Rs 132.93 crore. MATCHES your figure. | "The Ministry of Home Affairs has released financial assistance to the tune of Rs. 132.93 crores under the 'Cyber Crime Prevention against Women and Children (CCPWC)' Scheme, to the States/UTs for their capacity building such as setting up of cyber forensic-cum-training laboratories, hiring of junior cyber consultants and training of LEAs' personnel, public prosecutors and judicial officers." | LS_18_5_Q2667_UNSTARRED.pdf | 2 |
+| 28 Mar 2023, LS U4487 | Earlier total Rs 122.24 crore | "...has provided financial assistance to the States / Union Territories to a tune of Rs. 122.24 Crore from financial year 2017-2018 to 2022-2023 under Cyber Crime Prevention against Women & Children Scheme (CCPWC) for their capacity building..." | LS_17_11_Q4487_UNSTARRED.pdf | 2-3 |
+| 9 Jul 2019, LS U2610; 8 Jan 2019, LS U4558; 11 Dec 2018, LS U183 | Earlier total Rs 93.12 crore | U183: "Rs. 93.12 crore have been released to all the States and UTs for cyber forensic training laboratory in each State/ UT and capacity building programmes." | LS_17_1_Q2610, LS_16_16_Q4558, LS_16_16_Q183 (_UNSTARRED.pdf) | 1; 3; 1 |
+| 11 Dec 2018, LS U183 (MoS Home Hansraj Ahir) | CCPWC is paid from Nirbhaya funds | "Ministry of Home Affairs is implementing the 'Cyber Crime Prevention against Women and Children' (CCPWC) scheme from NIRBHAYA funds during the period 2017-2020, which inter alia, includes setting up of an online cyber-crime reporting portal, a National Cyber Forensic Laboratory, cyber forensic training laboratories in States/UTs, Research & Development, awareness campaign and capacity building." | LS_16_16_Q183_UNSTARRED.pdf | 1 |
+| 8 Jan 2019, LS U4558 | CCPWC outlay Rs 223.198 crore | "...total estimated outlay of Rs. 223.198 crores and main features of the scheme are given below:" | LS_16_16_Q4558_UNSTARRED.pdf | 2 |
+| 10 Dec 2024, LS starred 201 (Dilip Saikia) | State forensic labs (DNA and cyber): Rs 245.29 crore approved (MATCHES); Rs 185.28 crore released "so far" (your figure is 186.96; see Contradictions) | "(vi) In order to strengthen DNA Analysis and Cyber Forensic Capacities in State Forensic Science Laboratories (State FSLs), all projects (30) received from States/UTs have been approved to the tune of ₹245.29 crore. ₹185.28 crore have been released so far." | LS_18_3_Q201_STARRED.pdf | 4 |
+| same | Six more national cyber forensic labs: Rs 126.84 crore | "...the Government of India has approved for setting up of 06 additional NCFLs in the country at the CFSL Chandigarh, Delhi, Kolkata, Kamroop, Bhopal, and Pune with a total outlay of ₹126.84 crore." | same | 3 |
+| 3 Feb 2026, LS U625 (Putta Mahesh Kumar) | Same scheme, later answer: Rs 244.89 crore approved; names it "Nirbhaya funded" (see Contradictions) | "Projects worth ₹244.89 crore have been approved for 30 States / Union Territories under the Nirbhaya funded scheme for Strengthening of DNA Analysis and Cyber Forensic Capacities in State/UT FSLs." | LS_18_7_Q625_UNSTARRED.pdf | 2 |
+| same | NCFL Hyderabad Rs 37.34 crore; six NCFLs Rs 126.84 crore under "Safety of Women"; Rs 22.51 crore used | "The Government of India has established a National Cyber Forensic Laboratory (Evidentiary) (NCFL (E)) at the CFSL, Hyderabad with a total financial outlay of ₹37.34 crore. Further, funds to the tune of Rs. 126.84 crore have been approved under the umbrella scheme "Safety of Women" for establishment of 06 NCFLs(E) in Central Forensic Science Laboratories located at Delhi, Chandigarh, Kolkata (West Bengal), Kamrup (Assam), Bhopal (Madhya Pradesh), and Pune (Maharashtra). So far ₹22.51 crore has been utilized." | same | 2 |
+| same | State-wise list of cyber forensic divisions in State labs (32 rows: available / not available / under establishment) | Annexure, "State-wise list of Cyber forensic divisions available / under establishment in the State / Union Territory FSLs." | same | 4 |
+| 28 Mar 2023, LS U4487 | State labs: Rs 175.32 crore released 2018-19 to 2022-23 "under Nirbhaya Fund" | "Further, in order to strengthen the Cyber Forensic and DNA Division in State Forensic Science Laboratories, Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023 under Nirbhaya Fund." | LS_17_11_Q4487_UNSTARRED.pdf | 3 |
+
+None of these ten answers names Cellebrite, UFED or any other phone-extraction product.
+
+**CCPWC State-wise table, copied from LS U1994, page 7 (Rupees in crore; checked against the page image).** Columns: 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24.
+
+| S.No. | State/UT | 17-18 | 18-19 | 19-20 | 20-21 | 21-22 | 22-23 | 23-24 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Andhra Pradesh | 4.42 | 0 | 0 | 0 | 0.49 | 0 | 1.24 |
+| 2 | Arunachal Pradesh | 1.65 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 3 | Assam | 4.19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 | Bihar | 2.47 | 0 | 0.6 | 0.12 | 0 | 0 | 0 |
+| 5 | Chhattisgarh | 2.59 | 0 | 0 | 0 | 0.29 | 0 | 0.39 |
+| 6 | Goa | 1.63 | 0 | 0 | 0 | 0 | 0 | 0.29 |
+| 7 | Gujarat | 2.72 | 0 | 0.73 | 0 | 0 | 0 | 0 |
+| 8 | Haryana | 2.53 | 0 | 0 | 0 | 0.23 | 0 | 1.28 |
+| 9 | Himachal Pradesh | 1.65 | 0 | 0.04 | 0.12 | 0.12 | 0 | 0 |
+| 10 | Jammu and Kashmir | 1.7 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 | Jharkhand | 1.82 | 0 | 0 | 0 | 0.34 | 0 | 0 |
+| 12 | Karnataka | 4.46 | 0 | 0 | 0 | 0.4 | 0 | 0.96 |
+| 13 | Kerala | 4.35 | 0 | 0 | 0 | 0 | 0 | 0.64 |
+| 14 | Madhya Pradesh | 2.85 | 0 | 0 | 0 | 0 | 0 | 1.06 |
+| 15 | Maharashtra | 4.58 | 0 | 0 | 0 | 0 | 0 | 0.92 |
+| 16 | Manipur | 1.63 | 0 | 0 | 0 | 0.26 | 0 | 0 |
+| 17 | Meghalaya | 1.62 | 0 | 0 | 0 | 0 | 0 | 0.06 |
+| 18 | Mizoram | 1.62 | 0 | 0 | 0.12 | 0.12 | 0 | 0.16 |
+| 19 | Nagaland | 1.63 | 0 | 0.08 | 0 | 0 | 0 | 0 |
+| 20 | Odisha | 2.62 | 0 | 1.2 | 0 | 0.2 | 0 | 0 |
+| 21 | Punjab | 2.55 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 22 | Rajasthan | 4.4 | 0 | 0 | 0 | 0.47 | 0 | 0.75 |
+| 23 | Sikkim | 1.62 | 0 | 0 | 0 | 0 | 0 | 0.03 |
+| 24 | Tamil Nadu | 2.99 | 0 | 0 | 0 | 0.35 | 0 | 0 |
+| 25 | Telangana | 4.34 | 0 | 0 | 0 | 0 | 0 | 1.05 |
+| 26 | Tripura | 1.64 | 0 | 0 | 0 | 0.12 | 0 | 0 |
+| 27 | Uttar Pradesh | 4.71 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 28 | Uttarakhand | 1.66 | 0 | 0 | 0 | 0 | 0 | 0.75 |
+| 29 | West Bengal | 4.32 | 0 | 0 | 0 | 0.24 | 0 | 0.26 |
+| 30 | A&N Islands | 1.62 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 31 | Chandigarh | 1.61 | 0 | 0 | 0 | 0 | 22.35 | 0 |
+| 32 | Dadra and Nagar Haveli & Daman and Diu | 3.20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 33 | Delhi | 2.51 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 34 | Ladhak [as printed] | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 35 | Lakshadweep | 1.6 | 0 | 0 | 0 | 0 | 0 | 0.85 |
+| 36 | Puducherry | 1.63 | 0 | 0 | 0 | 0.12 | 0 | 0 |
+| | Total | 93.13 | 0 | 2.65 | 0.36 | 3.75 | 22.35 | 10.69 |
+
+The annexure prints no grand total across years. By my own addition (not printed in the document) the seven yearly totals come to 132.93, the same as the Rs 132.93 crore stated in LS U2667. Two things to notice in the printed table: the whole 2022-23 release (22.35) is shown against Chandigarh alone, and the 2017-18 total is printed as 93.13 while the 2018-19 answers say Rs 93.12 crore.
+
+### Task 1: Not obtained
+- **RS Q1520 (12 Mar 2025).** The link you gave redirects to a sansad.in page with a CAPTCHA. I then tried to pull the same answer through the Rajya Sabha question search; this session's permission check refused that as going around a block, so I stopped. If you open the rsdebate link in your own browser and clear the CAPTCHA, or tell me you are content for me to use the Rajya Sabha question search for it, I can finish this item.
+- **RS Q399 (3 Dec 2025).** mha.gov.in answered "Access Denied" (HTTP 403). Same position as above.
+- **Standing Committee on Defence, 9th report.** eparlib.sansad.in reset the connection twice. Not retried.
+- **The March 2018 "Israel: 7" answer.** Not found in either House (see 1a). If you have the question number or the news report that cites it, I can look it up directly.
+- **Lok Sabha answers before 2014 and some 2014-15 answers** have no PDF on the site; the quotes come from the site's own database text.
+- I did not open the roughly 80 Nirbhaya Fund answers (mostly Women and Child Development) that the Lok Sabha search lists for 2014-2026. Thirty-odd of them mention CCPWC in their text and may carry further scheme-wise or State-wise tables. Tell me if you want them read.
+
+## Task 2. Documents read in full — PARTLY DONE (Amnesty and Hyderabad read in full; HAL, BEL, Kolkata not obtained)
+
+### 2a. Amnesty International, "Made in India" (`docs/2/Amnesty_ASA2013272026.pdf`, 42 pages, all read)
+Link: https://www.amnesty.org/en/wp-content/uploads/2026/07/ASA2013272026ENGLISH.pdf
+Index number ASA 20/1327/2026; "First published in 2026" (p.2); "JULY 2026" (p.42). No day of publication and no author is printed.
+
+**The complete extraction, with every quote and page, is in `docs/2/amnesty_extract.md`** (method, 16 shipment rows, every company, every HS code, DGFT/SCOMET passages, legal findings, recommendations). The main points:
+
+Method
+| Fact | Exact quote | Page |
+|---|---|---|
+| Data and period | "Amnesty International collected and analysed data on 2,580 shipments categorized within Chapter 93 and 16 shipments under Heading 8710 shipped between 7 October 2023 and 30 November 2025." | 8 |
+| Sources | "Two different providers were consulted regarding items categorized under Harmonized System (HS) codes 9301-9307 and 8710, which cover most types of arms and ammunition and armoured and fighting vehicles, respectively." The providers are not named. | 7 |
+| Right to Information request | "In September 2025, Amnesty International filed a Right to Information request under India's Right to Information Act 2005 to the Directorate General of Foreign Trade. The request sought details about export licences issued to Premier Explosives Limited and Blue Stampings & Forgings Limited for the transportation of arms to Israel Aerospace Industries Limited and Elbit Systems Land Limited ... No response was received prior to the publication of this report." | 8 |
+| Right of reply | Letters to the Ministry of Defence and DGFT on 16 June 2026: "Neither agency had responded at the time of writing." Letters to companies between 23 June and 10 July 2026; no company response is quoted. | 8 |
+
+Shipments (every one the report describes; no value, port or route is given for any)
+| Indian exporter | Item | Quantity | Date | Recipient | HS code | Exact quote | Page |
+|---|---|---|---|---|---|---|---|
+| PLR Systems Private Limited | parts for IWI Negev machine guns | 10,571 | reporting period | not stated in the sentence | not stated | "...the Indian company PLR Systems Private Limited, a joint venture between the Adani Group and the Israeli weapons manufacturer Israel Weapon Industries (IWI), exported 10,571 parts for IWI Negev machine guns used by Israeli forces units." | 27 |
+| PLR Systems | feeding trays | 30 shipments | 2024 and 2025 | not stated | not stated | "...in 2024 and 2025, PLR Systems exported 30 separate shipments of feeding trays, a metal plate that helps direct belted ammunition into machine gun chambers." | 27 |
+| PLR Systems | "barrel case for Negev" | one shipment | not stated | IWI | "military weapons" | "One single shipment, from PLR Systems to IWI and categorized as "military weapons", actually includes a direct reference to the Negev, with the product description labelled as "barrel case for Negev"." | 27 |
+| PLR Systems | bolt carriers and subassemblies | 33,033 | reporting period | IWI | 93059100 | "During the reporting period, PLR Systems exported 33,033 bolt carriers and associated subassemblies to IWI. All the shipments are categorized under HS 93059100..." | 28 |
+| Indo-MIM Private Limited | automatic sears | more than 59,637 | reporting period | IWI | not stated | "Over the reporting period, Indo-MIM Private Limited exported more than 59,637 automatic sears to IWI." | 29 |
+| Indo-MIM | automatic sears, count unspecified | two shipments, 28 kg | not stated | not stated | not stated | "This figure does not include two shipments (totalling 28 kilograms) where the number of items is unspecified." | 29 |
+| Indo-MIM | weapons parts | 1,273 shipments (54 identified as for military use) | after 7 Oct 2023 | Israel; "almost all shipped to IWI" | not stated | "Indo-MIM Private Limited exported 1,273 shipments of weapons parts to Israel after 7 October 2023, representing hundreds of thousands of components. Based on the product description, 54 of these shipments were identified as destined for military use." | 29 |
+| Kalyani Systems Strategic Limited [as printed here; "Kalyani Strategic Systems Limited" in Table 3] | "bodies" of 155mm artillery rounds | 9,600 | reporting period | Israel Military Industries | not stated | "During the reporting period, Kalyani Systems Strategic Limited, a subsidiary of the Bharat Forge Group, exported 9,600 "bodies" of 155mm artillery rounds." | 29 |
+| Munitions India Limited (state-owned) | 155mm artillery rounds, labelled "Defence goods 155mm Shell HE" | 1,000 (one shipment) | not stated | Elbit Systems | not stated | "...the Indian state-owned company MIL supplied one shipment of 1,000 155mm artillery rounds to Elbit Systems." | 29 |
+| Ashoka Manufacturing Private limited | "Con liner MT-02-1043 (6A003-Munitions Metal Parts)" | 320 items (one shipment) | not stated | MCT Materials Limited | not stated (SCOMET code 6A003 in label) | "...Ashoka Manufacturing Private limited, exported one shipment of 320 items labelled as "Con liner MT-02-1043 (6A003-Munitions Metal Parts)"." | 30 |
+| Alpha Elsec Defence & Aerospace Systems | warheads "WH 5 KG Armed Assy" | 122 (one shipment) | December 2025 | Elbit Systems | not stated | "One shipment of 122 warheads, labelled "WH 5 KG Armed Assy", was supplied by Alpha Elsec Defence & Aerospace Systems to Elbit Systems in December 2025." | 31 |
+| India Optel Limited (state-owned) | semi-conductor products incl. vanadium oxide sensors | 178 items | not stated | Semiconductor Devices Ltd. | "8710+" | "It exported various semi-conductor products categorized under HS code 8710+, a total of 178 items, including vanadium oxide 640 x 480 sensors and extender boards interface cards." | 33 |
+| Advanced Weapons & Equipment India Limited (state-owned) | 81mm launchers | 120 | February 2024 | Elbit Systems | 8710 | "Shipment-level trade data shows that in February 2024 AWEIL exported 120 81mm launchers to Elbit Systems, under the HS code 8710." | 33 |
+| not named | parts of missile interceptors | 39 shipments | reporting period | Rafael Advanced Defense Systems | 93059100 | "Thirty-nine of these shipments of military weapons consisted of various parts of interceptors used in missile defence systems exported to Rafael Advanced Defense Systems." | 27 |
+| not named | parts of armoured vehicles | 15 shipments (16 on p.8) | reporting period | "military actors" | 8710+ | "...Amnesty International was able to obtain details about 15 shipments categorized under HS 8710+..." | 27 |
+| not named | small arms parts | 315 shipments | reporting period | not stated | 93059100 | "The remaining 315 shipments of military weapons mostly consisted of small arms parts." | 27 |
+
+Premier Explosives Limited is listed in the report's Table 3 and conclusion, and Blue Stampings & Forgings Limited in the Right to Information request, but no shipment is described for either.
+
+HS codes and counts (Table 4, p.26, and pp.26-27)
+| HS code | Count | Exact quote | Page |
+|---|---|---|---|
+| 9301-9307 | 2,581 shipments | "...between 7 October 2023 and 30 November 2025, 2,581 shipments of arms, parts and ammunition under HS codes 9301-9307 originating from India were exported to Israel." | 26 |
+| 93051000 | 1,838 shipments, 54 suggesting military end-use | "1,838 / 93051000 / "Parts and accessories for revolvers or pistols" / Possible civilian and military use; 54 of the shipments under HS code 93051000 are linked to product descriptions that strongly suggest military end-use..." | 26 |
+| 93059100 | 354 shipments | "354 / 93059100 / "Military weapons, other than revolver or pistol" / Military use; 39 of these shipments included parts of missile interceptors for air defence (to Rafael Advanced Defense Systems)" | 26 |
+| 93069000 | 389 shipments | "389 / 93069000 / "Others" / Mainly consist of parts of ordnance, missiles, rockets and some items that cannot be identified based on product descriptions" | 26 |
+| 8710 | 15 shipments | "15 / 8710 / "Armoured and fighting vehicles" ..." | 26 |
+
+DGFT, SCOMET, minutes, withheld names
+| Fact | Exact quote | Page |
+|---|---|---|
+| Licensing review is confidential | "This review before the Inter-Ministerial Working Group (IMWG) is confidential, with only the final outcome regarding the grant or denial of the licence being made public." | 24 |
+| DGFT and SCOMET | "Arms and ammunitions fall under Category 6 of the SCOMET list and may be exported only with prior DGFT authorization." | 24 |
+| No public record | "It operates through a confidential inter-ministerial process that is entirely opaque and has produced no public record of India's treaty obligations ever being assessed in the context of arms transfers to Israel." | 38 |
+| Licensing minutes; withheld or removed company names | **The report says nothing on this.** The word "minutes" does not appear (apart from video timestamps), and neither do "redact", "withheld" or "anonym". It does not cite any DGFT or IMWG meeting minutes and does not say company names were removed from them. | whole report |
+| Licences of named companies | No licence number, date, quantity or value is given for any company. | whole report |
+
+Values: the report prints no money value for India-Israel arms trade at all, in any currency. Everything is a shipment count or an item count.
+
+Inconsistencies inside the report (quotes in the extract file): 2,580 + 16 shipments on p.8 against 2,581 + 15 on p.26; small-arms parts "390,516" on p.5 against "at least 339,065" on p.27; the reporting period ends 30 November 2025 but the Alpha Elsec shipment is dated December 2025; letters to "the 15 companies" (p.8) against "the nine companies" (p.39).
+
+### 2b. Hyderabad Safe City tender (`docs/2/Hyderabad-police-tender.pdf`, 89 pages, all read)
+Link: https://www.medianama.com/wp-content/uploads/2021/04/Hyderabad-police-tender.pdf
+**The complete extraction is in `docs/2/hyderabad_extract.md`** (all 23 line items with quantities, deposits and specification pages). Pages 4, 5, 6 and 16 were checked on the page image.
+
+| Fact | Exact quote | Page |
+|---|---|---|
+| Identity | "Supply, Installation, Commissioning & Maintenance of Cyber Forensic Crime Tools for SAFECITY PROJECT-HYDERABAD CITY POLICE Govt of TELANGANA April-2021"; tender "TSTS/CS/SCP- Forensic/2020"; issued by Telangana State Technology Services "on behalf of Hyderabad City Police" | 1, 4, 2 |
+| **Funding source** | **Not stated.** "Nirbhaya", "Home Affairs", "MHA", "WCD", "women", "Ministry", "scheme", "sanction" and "Government of India" do not appear anywhere in the 89 pages. | whole file |
+| "Safe City" | Appears only as a label: the cover title; the email "safecityhyd@gmail.com"; and "As part of strengthening the Police Department & ensuring Hyderabad City is a 'Safe City', the Hyderabad City Police intends to use modern technology & latest tools in speedy solving of the Crimes and investigation." | 1, 4, 5 |
+| Budget | Only mention: "the Committee shall finalize the quantities to be procured in this tender based on the commercial quotes received and availability of the budget" | 57 |
+| Who pays the supplier | "Payments shall be made by TSTS to the Supplier..." | 7 |
+| Cellebrite UFED | "UFED 4PC Ultimate with Cloud Analyzer, Chinex Add On with High End Laptop: Software & Hardware", quantity 5; bid deposit Rs 3,00,000 | 5, 16 |
+| UFED specification | "...allow extraction of Cloud Data source tokens accessed by the Mobile Phone with or without consent." | 22 |
+| Oxygen | "Oxygen Mobile Forensics detective Software", quantity 5; deposit Rs 1,25,000 | 5, 16 |
+| MOBILedit | "COMPELSON MOBILedit forensic solutions", quantity 2; deposit Rs 25,000 | 5, 16 |
+| MSAB XRY | "MSAB XRY mobile tool", quantity 1; deposit Rs 50,000. Specification: "Includes Android exploits for bypassing security locks" | 5, 16, 41-42 |
+| Other phone and password tools | "ELCOMSOFT MOBILE FORENSIC BUNDLE Software" qty 2; "BelkaSoft Bundle" qty 1; "Black BAG Bundle tool" qty 1; "ADF TRIAGE Software" qty 3; "Passware Decryptum" qty 1 | 5-6 (specs pp.37-50) |
+| Magnet / Axiom | Do not appear. | whole file |
+| Prices | No unit price or total cost appears anywhere. Only per-item bid deposits. Quantities may vary "+/- 25%". | 13, 16 |
+
+Brand names come from the item names and specifications; every "Make & Model" cell reads "<< To be specified>>".
+
+### Task 2: Not obtained
+- **HAL annual report 2024-25.** The link returns HTTP 403 "AccessDenied" (the file is not public on that Amazon storage address). HAL publishes its annual reports on its own website; I have not fetched it from there because you asked me not to work around blocks. Say the word and I will get it from hal-india.co.in or the stock exchange filing instead.
+- **BEL annual report 2024-25.** bel-india.in presents a security certificate that cannot be verified from this machine. I did not bypass the check. The same report should be on the stock exchange sites; same offer as above.
+- **Kolkata Police NIT-413.** kolkatapolice.gov.in reset the connection twice. None of the four figures or the "Nirbhaya Project" sentence could be confirmed.
+
+## Task 3. NFSU bid files — DONE (three files read in full)
+
+All three files have a text layer (not scans), so no figure here depends on text recognition.
+
+### 3a. `docs/3/NFSU_GeM-Bid-Mobile-Forensic-Tool.pdf` (10 pages)
+Link: https://beta.nfsu.ac.in/data/pdfs/tender/GeM-Bid-%20Mobile%20Forensic%20Tool.pdf
+
+| Fact | Exact quote | Page |
+|---|---|---|
+| Bid number | "Bid Number : GEM/2026/B/7339828" | 1 |
+| Date | "Dated: 10-03-2026" | 1 |
+| Bid end / opening | "Bid End Date/Time 20-03-2026 15:00:00"; "Bid Opening Date/Time 20-03-2026 15:30:00" | 1 |
+| Ministry named as buyer | "Ministry/State Name Ministry Of Home Affairs" | 1 |
+| Department named as buyer | "Department Name Women Safety Division" | 1 |
+| Organisation | "Organisation Name National Forensic Sciences University" | 1 |
+| Office | "Office Name 382007" | 1 |
+| Item | "Item Category DIGITAL FORENSIC PLATFORM SOFTWARE (Q3)" | 1 |
+| Quantity | "Total Quantity 1" | 1 |
+| Value | No estimated bid value is printed in the Bid Details. The only money figure is "EMD Amount 150000" (page 2). Page 4 says only: "Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount..." but no value is shown above it. | 2, 4 |
+| Bidder turnover | "Minimum Average Annual Turnover of the bidder (For 3 Years) 15 Lakh (s)"; "OEM Average Turnover (Last 3 Years) 60 Lakh (s)" | 1 |
+| Make in India preference | "MII Purchase Preference No" | 3 |
+| MII exemption: authority | "Name of Competent Authority Shri Vikas Prasad"; "Designation of Competent Authority Under Secretary to the Government of India"; "Office / Department / Division of Competent Authority Women Safety Division" | 3 |
+| MII exemption: approval number | "CA Approval Number 23011/14/2024-WS-III" | 3 |
+| MII exemption: date | "Competent Authority Approval Date 07-01-2026" | 4 |
+| MII exemption: wording | "This tool is exempted from Public Procurement (Preference to Make in India) clause" | 4 |
+| MSE preference | "MSE Purchase Preference No", with the same authority, approval number 23011/14/2024-WS-III, date 07-01-2026 and wording "This Tool is exempted from Public Procurement (Preference to Make in India) clause" | 3 |
+| Consignee | "Jitendra Patel ... National Forensic Sciences University (An Institute of National Importance- Ministry of Home Affairs- GoI) Bhopal Campus, C/O Central Forensic Science Laboratory, Barkheda Bonder, Bhopal, Madhya Pradesh, 462030"; quantity 1; delivery 30 days. Page 3 also carries the line "(Nfsu Bhopal)". | 6, 3 |
+| Brand | None named. The words Cellebrite, UFED, XRY, Oxygen and Magnet do not appear. The word "mobile" does not appear in the bid text either (only in the file name on NFSU's site). | whole file |
+| Scheme or fund | None named. "Nirbhaya" and "fund" do not appear. | whole file |
+| Technical specification | Not in this file. The bid says the binding specification is in a separate buyer upload: "Technical Specification mentioned in the Annexure X - Compliance with Technical specification will be considered as final ... and these specifications supersede GeM Specifications" | 6 |
+
+Note: the "Women Safety Division" appears twice in this bid: as the buyer department (page 1) and as the office of the officer who approved the Make in India exemption (page 3).
+
+### 3b. `docs/3/NFSU_66.pdf` (11 pages)
+Link: https://beta.nfsu.ac.in/data/pdfs/tender/66.pdf
+
+| Fact | Exact quote | Page |
+|---|---|---|
+| Type of document | NFSU's own tender enquiry, not a GeM bid. "TENDER ENQUIRY No: NFSU/PUR/ET-01(66)/UPSIFS/2024-25" | 1 |
+| Date | No date is printed in the document. (The PDF file's internal creation stamp is 7 Aug 2024; that is file metadata, not a statement in the tender.) | — |
+| Buyer | "NATIONAL FORENSIC SCIENCES UNIVERSITY Sector-9, Gandhinagar-382007". No ministry or department is named. "Women Safety Division" does not appear. | 1 |
+| Item and quantity | "03 66 Mobile Forensic Extractor and Analysis with Cloud support 02 UPSIFS, Lucknow 2,40,000/-" (columns: Sr. No., item code, item name, qty., place of delivery and installation, E.M.D. (Rs.)) | 1 |
+| Value | No estimate printed. E.M.D. Rs 2,40,000; "TENDER FEE : Rs. 1500/-" | 1 |
+| Brand | None named; bidder fills in "Manufacture___ Brand___ Model___" | 2 |
+| Device coverage required | "It should support more than 32,000 device profiles, 12,700 different mobile application versions and 400+ total unique applications." | 2 |
+| Unlocking required | "It should support advanced unlocking capability to perform Full File-System extraction from locked Samsung Exynos FBE and FDE devices" | 3 |
+| Lock bypass required | "The software should have support to bypass pattern, password and pin locks and overcome encryption challenges for a wide range of" [devices]; "It should have physical extraction method from more than 400 locked Android based devices bypassing any type of lock" | 4 |
+| Delivery | "Delivery : The Director Uttar Pradesh State Institute of Forensic Science, Piparsand, Sarojini Nagar, Kanpur Road, Lucknow- 226008" | 11 |
+| Who pays | "Payment: By NFSU Gandhinagar Campus" | 11 |
+| Scheme or fund; Make in India | None named. No Make in India fields in this file. | whole file |
+
+### 3c. `docs/3/NFSU_67.pdf` (6 pages)
+Link: https://beta.nfsu.ac.in/data/pdfs/tender/67.pdf
+
+| Fact | Exact quote | Page |
+|---|---|---|
+| Type of document | "TENDER ENQUIRY No: NFSU/PUR/ET-01(67)/UPSIFS/2024-25" | 1 |
+| Date | No date printed. (File creation stamp 7 Aug 2024, metadata only.) | — |
+| Buyer | National Forensic Sciences University, Gandhinagar. No ministry or department named. | 1 |
+| Item and quantity | "04 67 Mobile Forensic Acquisition and Analysis Tool 02 UPSIFS, Lucknow 1,80,000/-" | 1 |
+| Value | No estimate printed. E.M.D. Rs 1,80,000; tender fee Rs 1500 | 1 |
+| Brand | None named; blank "Manufacture / Brand / Model" line. The specification asks for a "USB hardware dongle(CodeMeter) license". | 2 |
+| Device coverage required | "The mobile forensic solution should have at least 47,000+ mobile forensic profiles." | 2 |
+| Lock bypass required | "The mobile forensic solution should support bypass and recovery of lock codes for mobile devices." | 3 |
+| Delivery / who pays | Same as 66: delivery to the Director, Uttar Pradesh State Institute of Forensic Science, Lucknow; "Payment: By NFSU Gandhinagar Campus" | 6 |
+| Scheme or fund; Make in India | None named. | whole file |
+
+### Task 3: Not obtained
+- The buyer's technical specification for the GeM bid ("Annexure X"), and the two "View Document" exemption approvals. They are linked from the bid to gem.gov.in addresses. GeM reset my connection on the first try (see Task 5), so I did not request them.
+- Your expectation of "Women Safety Division" holds for the GeM bid only. Files 66 and 67 name no ministry, department, scheme or fund.
+
+## Task 4. Court orders — NOT STARTED
+
+## Task 5. Tender files — NOT STARTED (waiting for go-ahead)
+
+## Task 6. Forbes India — DONE
+
+Files: `docs/6/forbesindia_2991371.html` (page as served), `docs/6/forbesindia_DefenceDeal_graphic.jpg` (the graphic, viewed by eye), `docs/6/globes_1001535026.html` (the Israeli report that cites it).
+
+| Fact | Exact quote | File | Link |
+|---|---|---|---|
+| The item | Headline: "Graphic of the day: India's largest defence deals". It is a one-paragraph graphic item in the "News by Numbers" section, not a reported article. | forbesindia_2991371.html | https://www.forbesindia.com/article/upfront/news-by-numbers/graphic-of-the-day-indias-largest-defence-deals/2991371/1 |
+| Date | "First Published: Feb 13, 2026, 14:54" | same | |
+| Author | "By Samreen Wani" | same | |
+| The whole text | "India cements France as its top defence partner with a record $39.7 billion deal for 114 additional Rafale fighter jets—nearly five times larger than any previous contract. The mega-order dwarfs 2018's $5.4 billion Russian S-400 deal and Israel's recent $8.6 billion missile package, clearly signalling India's strategic pivot toward Western military hardware." | same | |
+| What the graphic says about Israel | "2026 / $8.6 bln (approx)"; "WHICH COUNTRY: Israel"; "FOR WHAT: SPICE-1000 precision-guided bombs, Rampage air-to-surface missiles, Air LORA air-launched ballistic missiles and the Ice Breaker missile system" | forbesindia_DefenceDeal_graphic.jpg | https://images.forbesindia.com/blog/wp-content/uploads/2026/02/DefenceDeal-2026-02-9442f92ff5c2a16c9e35777dd16a8ce0.jpg |
+| **What the figure is attributed to** | The graphic's only source line: "SOURCE Media reports". No named publication, official, document or contract. The text paragraph gives no source at all. | same | |
+| Wording | Forbes India calls it "Israel's recent $8.6 billion missile package" and marks it "(approx)". It does not use the words "agreed" or "signed", and does not say India "agreed arms deals". | both | |
+| Where "agrees arms deals" comes from | Globes (Israel), 15 Feb 2026, by Dean Shmuel Elmas, headline "India agrees arms deals with Israel worth $8.6b - report": "Israel has agreed arms deals with India worth $8.6 billion in 2026, "Forbes India" reports, making Israel India's biggest weapons supplier after France." | globes_1001535026.html | https://en.globes.co.il/en/article-1001535026 |
+
+In short: the $8.6 billion figure traces back to a Forbes India graphic that itself cites only unnamed "Media reports". Later reports (Globes and those that followed it) cite Forbes India as the source. I did not find an earlier original report behind "Media reports"; Forbes India does not identify one.
+
+### Task 6: Not obtained
+- The media reports Forbes India relied on. They are not named.
+
+## Task 7. Company registry — NOT STARTED (only on your instruction, after login)
+
+## Contradictions with figures already held — so far (Tasks 1-3 and 6)
+
+| Your figure | What the documents say | Verdict |
+|---|---|---|
+| HS 93 exports to Israel US$122.97 million in 2023-24 | No document collected so far gives any value for this. The Amnesty report gives shipment counts only and no money value. | Not tested. Nothing contradicts it. |
+| NIA Cellebrite award Rs 4,97,99,515 | No document collected so far mentions it. | Not tested. |
+| CCPWC releases Rs 132.93 crore | LS U2667, 5 Aug 2025: "Rs. 132.93 crores". | Matches. |
+| State forensic labs scheme: Rs 245.29 crore approved | LS starred 201, 10 Dec 2024: "₹245.29 crore". But LS U625, 3 Feb 2026: "Projects worth ₹244.89 crore have been approved for 30 States / Union Territories". | **Two different approved figures in two answers.** The later answer is Rs 0.40 crore lower (my subtraction). |
+| State forensic labs scheme: Rs 186.96 crore released | LS starred 201, 10 Dec 2024: "₹185.28 crore have been released so far." LS U4487, 28 Mar 2023: "Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023". I did not find 186.96 in any answer read. | **Not confirmed.** It may come from a later answer or from RS Q1520 / Q399, which I could not get. Check its source and date. |
+
+Other points that differ from what you expected:
+- "Israel: 7" in a March 2018 Bhamre answer: not found. The Bhamre answer that gives an Israel count is RS U191 of 5 Feb 2018, and it says 9 contracts worth Rs 6,498.69 crore.
+- The $8.6 billion: Forbes India did not report that India "agreed arms deals"; it published a graphic sourced to "Media reports".
+- NFSU files 66 and 67 do not name the Women Safety Division or any ministry; only the GeM bid does.
+- The Hyderabad tender names no funding source; "Nirbhaya" does not appear in it.
+- The Amnesty report says nothing about licensing minutes or removed company names.

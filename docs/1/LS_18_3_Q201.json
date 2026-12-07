@@ -1,0 +1,50 @@
+[
+ {
+  "listOfQuestions": [
+   {
+    "quesNo": 201,
+    "subjects": "Strengthening DNA Analysis and Cyber Forensic Capabilities",
+    "lokNo": "18",
+    "member": [
+     "Shri Dilip Saikia"
+    ],
+    "ministry": "HOME AFFAIRS",
+    "type": "STARRED",
+    "date": "10.12.2024",
+    "questionText": null,
+    "answerText": null,
+    "answerTextHindi": null,
+    "questionsFilePath": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS201_duMPTC.pdf?source=lsapps",
+    "questionsFilePathHindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/183/AS201_duMPTC.pdf?source=lsapps",
+    "questionsDocPath": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS201_duMPTC.docx?source=lsapps",
+    "questionsDocPathHindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/183/AS201_duMPTC.docx?source=lsapps",
+    "sessionNo": "3",
+    "supplementaryQuestionResDtoList": null,
+    "supplementaryType": false
+   },
+   {
+    "quesNo": 201,
+    "subjects": "Letter of Intent for Hosting Olympic Games",
+    "lokNo": "18",
+    "member": [
+     "Shri Gaddigoudar Parvatagouda Chandanagouda"
+    ],
+    "ministry": "YOUTH AFFAIRS AND SPORTS",
+    "type": "UNSTARRED",
+    "date": "25.11.2024",
+    "questionText": null,
+    "answerText": null,
+    "answerTextHindi": null,
+    "questionsFilePath": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU201_7axcIA.pdf?source=lsapps",
+    "questionsFilePathHindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/183/AU201_7axcIA.pdf?source=lsapps",
+    "questionsDocPath": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU201_7axcIA.docx?source=lsapps",
+    "questionsDocPathHindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/183/AU201_7axcIA.docx?source=lsapps",
+    "sessionNo": "3",
+    "supplementaryQuestionResDtoList": null,
+    "supplementaryType": false
+   }
+  ],
+  "totalRecordSize": 2,
+  "_metadata": null
+ }
+]

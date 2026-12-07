@@ -19,7 +19,7 @@ Sections marked IN PROGRESS are not finished.
 | NFSU 66.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_66.pdf` (2 pages) |
 | NFSU 67.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_67.pdf` (2 pages) |
 
-## Task 1. Parliament answers — DONE except the "Israel: 7" answer (not found) and the Nirbhaya Fund answers (being read)
+## Task 1. Parliament answers — DONE except the "Israel: 7" answer (not found)
 
 How these were obtained: through the two search pages you gave (sansad.in Lok Sabha and Rajya Sabha question search). Each answer's database record is saved as a `.json` file and, where the site holds one, the answer file (`.pdf` or `.docx`) is saved beside it in `docs/1/`. All answer files have a text layer. Rupee figures in the files that use a rupee symbol (LS Q4318 of 2018, LS *201 of 2024, LS Q625 of 2026, and the Q1994 annexure) were also checked by eye on the page image.
 
@@ -166,6 +166,29 @@ The annexure prints no grand total across years. By my own addition (not printed
 | 20 | Puducherry* | 3.395 | 6.9 | 6,05,33,389 |
 
 The annexure prints no total row. The last column has no unit printed; the figures are written in rupee style. This table lists 20 States/UTs, while Q1520 and LS starred 201 speak of projects approved for 30.
+
+### 1d. Nirbhaya Fund answers (Lok Sabha, 2014–2026)
+
+146 distinct Lok Sabha answers with "Nirbhaya" in the title (25 in the 18th LS, 69 in the 17th, 52 in the 16th), dated 18.07.2014 to 07.08.2026. Files in `docs/1/nirbhaya/`; the full extract with every quoted passage and table is `docs/1/nirbhaya_extract.md`. All pages were text-searched; the tables and passages below were read, and the rows marked "checked" were checked again by me against the PDF. Rajya Sabha was not searched, and answers whose titles do not contain "Nirbhaya" are not in this set.
+
+| Fact | Exact quote | File, page | |
+|---|---|---|---|
+| State forensic labs scheme, released/utilised (latest) | "Strengthening DNA analysis, cyber forensic & related facilities in SFSLs in 30 States/ UTs … 184.80" (column "Total Amount Released/ Utilised (Rs. In Crore)") | `LS_18_8_S283.pdf` (LS Starred *283, Women & Child Development, 07.08.2026), Annexure-I, p. 3 | checked |
+| Same scheme, Aug 2024 | "Strengthening DNA analysis, cyber forensic & related facilities in SFSLs in 30 States/ UTs … 185.59" | `LS_18_2_U1997.pdf` (LS U1997, 02.08.2024), p. 2 | checked |
+| Same scheme, appraised | "Strengthening of DNA analysis, Ministry of Home Affairs 252.79" (column "Amount appraised by EC (Rs. in crore)") | `LS_18_5_U1017.pdf` (LS U1017, 25.07.2025), Annexure-II, p. 6 | checked |
+| CCPWC released/utilised (latest) | "Cyber Crime Prevention against Women & Children (CCPWC) / Sub-project under CCPWC … 179.00" | `LS_18_8_S283.pdf`, p. 3 | checked |
+| CCPWC appraised | "Cyber Crime Prevention against … Ministry of Home Affairs 224.76" | `LS_18_5_U1017.pdf`, Annexure-II | checked |
+| Safe City (8 cities) released/utilised | "Safe City for 8 Cities i.e. Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Lucknow, Mumbai … 1686.73" | `LS_18_8_S283.pdf`, p. 3 | checked |
+| Whole fund | "a total amount of Rs 8212.85 Crore has been allocated under the Nirbhaya Fund. The total amount released and utilized out of the Nirbhaya fund is Rs 6581.84 Crore." | `LS_18_7_U1249.pdf` (LS U1249, 06.02.2026), p. 1 | checked |
+
+Other released figures for the State forensic labs scheme, as the reader extracted them (Rs crore): 64.46 (26.07.2019, LS17 U5521 p.2), 162.33 (29.07.2022, LS17 U2153 p.3), 180.36 (08.12.2023, LS17 Starred 93 p.3), 183.02 (02.02.2024). Appraised: 131.09 (2019), 235.90 for 28 States/UTs (03.02.2023, LS17 U431 p.2), 252.79 (2025, 2026).
+
+What the 146 answers do **not** contain:
+- **Rs 186.96 crore and Rs 245.29 crore appear in none of them.** (₹245.29 crore is in LS Starred 201 of 10.12.2024 and RS Q1520, read earlier; 186.96 is still not found anywhere.)
+- The released figure for the forensic labs scheme goes **down** from 185.59 (Aug 2024) to 184.80 (Aug 2026). No answer explains why.
+- No answer names Cellebrite, UFED, XRY, Oxygen, Magnet or any vendor. None uses "mobile forensic tool", and none mentions the "Women Safety Division". The nearest is "33 Cyber Forensic cum Training Labs have been established in States/UTs" (LS17 U1055, 08.12.2023, p. 3).
+- From December 2023 the answers give "released and utilized" as one combined figure; before that, released and utilised were two separate numbers.
+- The latest State-wise CCPWC / forensic lab split is LS17 U840 of 05.02.2021, p. 8 (in lakhs, 36 States/UTs, reproduced in the extract). No later answer gives a State-wise split.
 
 ### Task 1: Not obtained
 - RS Q1520, RS Q399 and the Standing Committee report have since been obtained by other routes (see 1a).
@@ -459,7 +482,7 @@ In short: the $8.6 billion figure traces back to a Forbes India graphic that its
 | NIA Cellebrite award Rs 4,97,99,515 | No document collected mentions it. The court orders show NIA cases using UFED (3 interim orders, Calcutta HC) but give no purchase value. | Not tested. |
 | CCPWC releases Rs 132.93 crore | LS U2667, 5 Aug 2025: "Rs. 132.93 crores". | Matches. |
 | State forensic labs scheme: Rs 245.29 crore approved | LS starred 201, 10 Dec 2024: "₹245.29 crore". But LS U625, 3 Feb 2026: "Projects worth ₹244.89 crore have been approved for 30 States / Union Territories". | **Two different approved figures in two answers.** The later answer is Rs 0.40 crore lower (my subtraction). |
-| State forensic labs scheme: Rs 186.96 crore released | LS starred 201, 10 Dec 2024: "₹185.28 crore have been released so far." LS U4487, 28 Mar 2023: "Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023". I did not find 186.96 in any answer read. | **Not confirmed.** RS Q1520 and RS Q399 have now been read and neither gives it. Check its source and date. |
+| State forensic labs scheme: Rs 186.96 crore released | LS starred 201, 10 Dec 2024: "₹185.28 crore have been released so far." LS U4487, 28 Mar 2023: "Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023". I did not find 186.96 in any answer read. | **Not confirmed.** Not in RS Q1520, RS Q399, or any of 146 Lok Sabha Nirbhaya Fund answers (2014–2026). Those answers give released figures of 185.59 (Aug 2024) and 184.80 (Aug 2026), and an appraised figure of 252.79 (2025–2026). Check the source and date of 186.96. |
 
 Other points that differ from what you expected:
 - "Israel: 7" in a March 2018 Bhamre answer: not found. The Bhamre answer that gives an Israel count is RS U191 of 5 Feb 2018, and it says 9 contracts worth Rs 6,498.69 crore.

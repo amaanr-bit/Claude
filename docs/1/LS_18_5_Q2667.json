@@ -1,0 +1,29 @@
+[
+ {
+  "listOfQuestions": [
+   {
+    "quesNo": 2667,
+    "subjects": "Performance of Cyber Crime Prevention Scheme",
+    "lokNo": "18",
+    "member": [
+     "Shri Jai Prakash"
+    ],
+    "ministry": "HOME AFFAIRS",
+    "type": "UNSTARRED",
+    "date": "05.08.2025",
+    "questionText": null,
+    "answerText": null,
+    "answerTextHindi": null,
+    "questionsFilePath": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2667_IzqvQm.pdf?source=lsapps",
+    "questionsFilePathHindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/185/AU2667_IzqvQm.pdf?source=lsapps",
+    "questionsDocPath": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2667_IzqvQm.docx?source=lsapps",
+    "questionsDocPathHindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/185/AU2667_IzqvQm.docx?source=lsapps",
+    "sessionNo": "5",
+    "supplementaryQuestionResDtoList": null,
+    "supplementaryType": false
+   }
+  ],
+  "totalRecordSize": 1,
+  "_metadata": null
+ }
+]

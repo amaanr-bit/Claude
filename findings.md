@@ -3,18 +3,18 @@
 Working file. Updated as each item is finished. Every figure below is quoted from a downloaded file in `./docs/`.
 Sections marked IN PROGRESS are not finished.
 
-## Download log (first pass, 7 Dec 2026)
+## Download log (updated)
 
 | Item | URL | Result |
 |---|---|---|
-| RS Q1520 (12 Mar 2025) | rsdebate.nic.in/bitstream/123456789/757376/1/PQ_267_12032025_U1520_p330_p334.pdf | NOT OBTAINED. The link redirects (HTTP 302) to `https://sansad.in/rs/debates/officials`, a page that carries a CAPTCHA. Stopped. |
-| RS Q399 (3 Dec 2025) | mha.gov.in/MHA1/Par2017/pdfs/par2025-pdfs/RS03122025/399.pdf | NOT OBTAINED. HTTP 403 "Access Denied" from the site's edge server. Stopped. |
-| Standing Committee on Defence, 9th report | eparlib.sansad.in/bitstream/123456789/2989702/1/18_Defence_9.pdf | NOT OBTAINED. Connection reset by the server, twice. Stopped. |
+| RS Q1520 (12 Mar 2025) | rsdebate.nic.in/bitstream/123456789/757376/1/PQ_267_12032025_U1520_p330_p334.pdf | First link hit a CAPTCHA page. Later obtained through the Rajya Sabha question search: `docs/1/RS_267_U1520.pdf`. |
+| RS Q399 (3 Dec 2025) | mha.gov.in/MHA1/Par2017/pdfs/par2025-pdfs/RS03122025/399.pdf | mha.gov.in refused (403). Later obtained through the Rajya Sabha question search: `docs/1/RS_269_U399.pdf`. |
+| Standing Committee on Defence, 9th report | eparlib.sansad.in/bitstream/123456789/2989702/1/18_Defence_9.pdf | eparlib reset the connection. Later obtained from sansad.in: `docs/1/SCOD_18_Defence_9.pdf` (89 pages). |
 | Amnesty "Made in India" | amnesty.org | Downloaded: `docs/2/Amnesty_ASA2013272026.pdf` (42 pages) |
-| HAL annual report 2024-25 | stockdiscovery.s3.amazonaws.com | NOT OBTAINED from this link. HTTP 403 "AccessDenied" (the file is not public on that storage bucket). |
-| BEL annual report 2024-25 | bel-india.in | NOT OBTAINED. The site's security certificate could not be verified from here; I did not bypass the check. |
+| HAL annual report 2024-25 | stockdiscovery.s3.amazonaws.com | This link refused (403). Later obtained from the NSE filing: `docs/2/HAL_AR_2024-25.pdf` (424 pages). |
+| BEL annual report 2024-25 | bel-india.in | The site sends an incomplete certificate chain; fetched with the missing official intermediate certificate added (verification kept on): `docs/2/BEL_AR_2024-25.pdf` (195 pages). |
 | Hyderabad Safe City tender | medianama.com | Downloaded: `docs/2/Hyderabad-police-tender.pdf` (89 pages) |
-| Kolkata Police NIT-413 | kolkatapolice.gov.in | NOT OBTAINED. Connection reset by the server, twice. Stopped. |
+| Kolkata Police NIT-413 | kolkatapolice.gov.in | NOT OBTAINED. Connection reset every time; the Internet Archive copy also unreachable from here. |
 | NFSU GeM bid, mobile forensic tool | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_GeM-Bid-Mobile-Forensic-Tool.pdf` (10 pages) |
 | NFSU 66.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_66.pdf` (2 pages) |
 | NFSU 67.pdf | beta.nfsu.ac.in | Downloaded: `docs/3/NFSU_67.pdf` (2 pages) |
@@ -173,7 +173,7 @@ The annexure prints no total row. The last column has no unit printed; the figur
 - **Lok Sabha answers before 2014 and some 2014-15 answers** have no PDF on the site; the quotes come from the site's own database text.
 - I did not open the roughly 80 Nirbhaya Fund answers (mostly Women and Child Development) that the Lok Sabha search lists for 2014-2026. Thirty-odd of them mention CCPWC in their text and may carry further scheme-wise or State-wise tables. Tell me if you want them read.
 
-## Task 2. Documents read in full — PARTLY DONE (Amnesty, Hyderabad and BEL read; HAL and Kolkata not obtained)
+## Task 2. Documents read in full — DONE except Kolkata NIT-413 (not obtained)
 
 ### 2a. Amnesty International, "Made in India" (`docs/2/Amnesty_ASA2013272026.pdf`, 42 pages, all read)
 Link: https://www.amnesty.org/en/wp-content/uploads/2026/07/ASA2013272026ENGLISH.pdf
@@ -281,8 +281,23 @@ What the report does **not** contain: the words Israeli, Elta, Rafael, HALBIT an
 
 Limits: not every one of the 195 pages was read line by line; text that exists only inside pictures would not be found by the term search.
 
+### 2d. HAL annual report 2024-25 (`docs/2/HAL_AR_2024-25.pdf`, 424 PDF pages; all pages searched by script, the pages quoted below read)
+
+Source: NSE filing of 30 Jul 2025, https://nsearchives.nseindia.in/annual_reports/AR_27176_HAL_2024_2025_A_30072025110348.pdf. Figures "₹ in Lakhs" unless the table says crore.
+
+| Fact | Exact quote | PDF p. / printed p. |
+|---|---|---|
+| HALBIT is a 50% joint venture | "Halbit Avionics Private Limited (HALBIT) Design, Develop, Market & Support (Operations & Maintenance) Products. … 50% 50%" | 401 / 399 |
+| HALBIT turnover 2024-25 | Table "(Amount in ₹ Crores)": "HALBIT Avionics Pvt. Ltd. 50 3.55 0.12" (HAL holding %, revenue from operations, profit before tax) | 61 / 59 |
+| HAL's investment written off | "HALBIT Avionics Pvt Ltd -3,82,500(3,82,500-P.Y.) Shares of ₹100 FV each fully paid 383 383 / Less Provision for Impairment in value of Investment 383 383 / Net - HALBIT Avionics Pvt. Ltd. 0 0" | 218 / 216 |
+| Related-party dealings with HALBIT (eye) | Note 49, clause 45A, HALBIT column: purchases of goods and services "50" (previous year "(24)"); sales "-"; outstanding on purchases "329" ("(326)"); outstanding on sales "321" ("(252)"); "Income on Rent, Water and Electricity Expenses" "134" ("(56)") | 282 / 280 |
+| Disputed amount | "* Does not include disputed amount of ₹1686 lakhs (previous year - ₹ 1686 lakhs), as the same is shown under clause 2(b) in respect of M/s HALBIT Avionics Private Ltd." | 283 / 281 |
+| HALBIT going concern | "The Company, as on 31 March 2025, has a net liability of ₹ 1015.30 lakhs (March 31st 2024: ₹1022.06 lakhs) … However, the bulk of its current liability is subject to the satisfactory completion of the performance obligations by the supplier, who is also a shareholder of this Joint Venture Company." | 304 / 302 |
+
+What the report does **not** contain: the words Israel, Israeli, Elbit, IAI, Elta, Rafael, MRSAM, LRSAM and Barak do not occur anywhere in the 424 pages. The report never names HALBIT's other shareholder; the "supplier, who is also a shareholder" is not named. (That HALBIT's partner is Elbit is not stated in this document.)
+
 ### Task 2: Not obtained
-- **HAL annual report 2024-25.** The link you gave returns "AccessDenied" (the file is private on that Amazon storage address). Also tried: the BSE filings service (refused, HTTP 403), the NSE filings list (returned nothing), and HAL's own website (the investor pages do not load from this machine; the home page timed out). Not obtained yet.
+- **HAL annual report 2024-25:** the link you gave returns "AccessDenied"; obtained instead from the NSE filing (see 2d).
 - **Kolkata Police NIT-413.** kolkatapolice.gov.in resets every connection from this machine. A copy exists on the Internet Archive (`web.archive.org/web/20260808215739/https://kolkatapolice.gov.in/wp-content/uploads/2025/10/NIT413.pdf`) but the Archive also resets connections from here. None of the four figures or the "Nirbhaya Project" sentence could be confirmed. If you can download the file, put it in `docs/2/` and I will read it.
 
 ## Task 3. NFSU bid files — DONE (three files read in full)
@@ -356,7 +371,61 @@ Link: https://beta.nfsu.ac.in/data/pdfs/tender/67.pdf
 - The buyer's technical specification for the GeM bid ("Annexure X"), and the two "View Document" exemption approvals. They are linked from the bid to gem.gov.in addresses. GeM reset my connection on the first try (see Task 5), so I did not request them.
 - Your expectation of "Women Safety Division" holds for the GeM bid only. Files 66 and 67 name no ministry, department, scheme or fund.
 
-## Task 4. Court orders — NOT STARTED
+## Task 4. Court orders (Indian Kanoon) — DONE
+
+Searches "UFED" and "Cellebrite" on indiankanoon.org (no block met). UFED: site reported 815 results but listed only 400 (oldest listed 29 Jul 2024), so most UFED results before mid-2024 were never shown. Cellebrite: 22 reported, 22 listed. Unique listed: 417; dated 2020 or later: 416; fetched 416; all 416 searched by script for UFED, Cellebrite, XRY, MSAB, Oxygen, Magnet, Axiom; 42 had a hit and each was read around every mention. **37 distinct orders** name a tool (41 documents incl. 4 duplicate copies). No order names Magnet/Axiom or MSAB by name; XRY in 2 orders, Oxygen in 3, always alongside UFED/Cellebrite. Each order's exact sentence naming the tool is in `docs/4/orders.csv` and `docs/4/orders.md` (four sampled quotes checked against the saved pages: all match).
+
+Caveats: two orders name the tool only as not used (an NDPS trial; the Najeeb Ahmed/CBI writ); two are CIC RTI orders on FSL Delhi buying UFED kits; three are interim orders in one NIA appeal; offence and agency groupings are my reading of each order.
+
+| Date | Court | Case | Agency | Tool / version | Offence | Link |
+|---|---|---|---|---|---|---|
+| 2026-11-03 | Chattisgarh High Court | Shahib Khan vs State Of Chhattisgarh | Cyber Forensic Lab, Police Headquarters, Atal Nagar, Raipur (report dated 18-07-2026, quoted in Hindi in the order) | UFED VER-7.66.1.150 (three phones); UFED VER-7.72.0.45 (one phone) | Cheating / online betting | https://indiankanoon.org/doc/167999338/ |
+| 2026-10-08 | Income Tax Appellate Tribunal - Jaipur | Jadau Jewelles & Mfg. Pvt Ltd,Jaipur vs Assistant Commissioner Of Income Tax, ... | Income Tax Department (survey u/s 133A on 09.12.2020; report produced by ACIT, Central Circle-3, Jaipur) - who ran the tool is not stated | Cellebrite extraction report (no version) | Income tax (civil/tax) | https://indiankanoon.org/doc/119833544/ |
+| 2026-09-24 | Delhi District Court | Cc No. 134/2019 In Fir No. 51/14 State vs . Anil Dutt Sharma Page 1 Of 263 | FSL, Rohini, Delhi (PW-50, Assistant Director) | Universal Forensic Extraction Device (UFED) of Cell Brite's (no version) | Corruption (PC Act) | https://indiankanoon.org/doc/80383032/ |
+| 2026-08-31 | Bangalore District Court | State By vs Mohammed Ajaruddin | Not used - Nandini Layout Police Station IO admitted no UFED data was obtained | Universal Forensic Extraction Device (UFED) (no version) | Narcotics (NDPS) | https://indiankanoon.org/doc/132681838/ |
+| 2026-08-13 | Kerala High Court | Prasanth T vs State Of Kerala | State Forensic Science Laboratory, Thiruvananthapuram (PW40, Assistant Director) | UFED Cellebrite 4PC Physical Analyzer; UFED Cellebrite device; UFED Cellebrite Physical Analyser (no version number) | Murder | https://indiankanoon.org/doc/42775239/ |
+| 2026-08-05 | Calcutta High Court (Appellete Side) | Mallik @ Abdul Mallick vs The Union Of India | NIA (report filed by NIA) | Cellebrite Report (no version) | NIA case (offence not stated in order) | https://indiankanoon.org/doc/169300947/ |
+| 2026-07-28 | Calcutta High Court (Appellete Side) | Md. Saddam @ Mohammad Saddam @ vs Unknown | NIA | Cellebrite Report/Extraction Report (no version) | NIA case (offence not stated in order) | https://indiankanoon.org/doc/42899761/ |
+| 2026-07-14 | Chattisgarh High Court | Shahid @ Chishti Ansari vs State Of Chhattisgarh | Cyber Forensic Lab, Raipur (PW-14, Inspector) | UFED software of 7.66 version | POCSO / sexual offences | https://indiankanoon.org/doc/108612536/ |
+| 2026-06-29 | Calcutta High Court (Appellete Side) | Md. Saddam @ Mohammad Saddam @ vs Unknown | NIA | Cellebrite report / Cellebrite report/Extraction report (no version) | NIA case (offence not stated in order) | https://indiankanoon.org/doc/184995818/ |
+| 2026-05-30 | Delhi District Court | State vs Prashant Kumar Sinha | National Cyber Forensic Lab (NCFL), Dwarka, New Delhi - named as having the tools; phones later sent there | UFED, Oxygen and XRY (no versions) | Dowry death / cruelty | https://indiankanoon.org/doc/7122555/ |
+| 2026-05-14 | Custom, Excise & Service Tax Tribunal | Ms Uttam Steel Alloys Pvt Ltd vs Principal Commissioner Of ... | Directorate of Revenue Intelligence (DRI) investigation; extraction by 'Shri Vishal Digital Forensic Expert' under panchnama | UFED Celebrite 7.60 forensic software | Customs / tax evasion | https://indiankanoon.org/doc/7487033/ |
+| 2026-04-28 | Bangalore District Court | East Cen Crime Police Station vs Yash Kumar | East CEN Crime Police Station, Bengaluru (investigating officer, P.W.4) | UFED Celebrate device (sic; no version) | CSAM / obscenity (IT Act 67/67B) | https://indiankanoon.org/doc/161758866/ |
+| 2026-04-21 | Bangalore District Court | Shruthi Pathak vs Kiran Raghv | FSL, Madiwala, Bengaluru (Dr. Kumuda Rani, Assistant Director) | Cellebrite; UFED software (no version) | Sexual harassment (IPC 354A etc.) | https://indiankanoon.org/doc/107186266/ |
+| 2026-04-02 | Telangana High Court | Namubudri Mohan vs The State Of Telangana | TS FSL, Hyderabad (PW.40, Assistant Director) | UFED touch ultimate hardware/software | Murder | https://indiankanoon.org/doc/149367715/ |
+| 2026-03-27 | Bangalore District Court | East Cen Crime Police Station vs Mithul | FSL, Bengaluru (mobile forensics section) | UFED 4PC version 7.60.0.222 Oxygen Forensic Detective version and XRY version | CSAM / obscenity (IT Act 67/67B) | https://indiankanoon.org/doc/129403926/ |
+| 2025-12-24 | Central Information Commission | Amarpal Singh vs Forensic Science Laboratory | FSL Delhi (Rohini) - as purchaser of the equipment, not in a criminal case | UFED physical pro-ruggedized Kit; 06 UFED with cloud analyzers | Not a criminal case (RTI) | https://indiankanoon.org/doc/125397042/ |
+| 2025-12-19 | Delhi High Court - Orders | Fatima Nafees vs Central Bureau Of Investigation | CBI - tools NOT used; petitioner's counsel suggests them, CBI counsel could not say whether available | Cellebrite UFED and Cellebrite Premium | Kidnapping / missing person | https://indiankanoon.org/doc/109135571/ |
+| 2025-11-10 | Delhi District Court | State vs Ravinder Kumar | FSL (report sealed 'FSL CFD DELHI') | Universal Forensic Extraction Device (UFED) v7.69.0.1397; Physical Analyzer v7.67.0.15 | Extortion / criminal intimidation | https://indiankanoon.org/doc/115944887/ |
+| 2025-10-13 | Kerala High Court | Shinoj vs State Of Kerala | State Forensic Science Laboratory, Thiruvananthapuram (PW15, Assistant Director) | universal forensic mobile phone data extraction device (UFED) (no version) | POCSO / sexual offences | https://indiankanoon.org/doc/60778611/ |
+| 2025-09-27 | Delhi District Court | State vs Rishi Kumar Mishra | FSL Rohini (PW-42, Sr. Scientific Officer) | UFED of M/s Cellebrite Mobile Synchronization LTD version 7.3.0.809, Israel | Murder | https://indiankanoon.org/doc/126782228/ |
+| 2025-08-02 | Bangalore District Court | Sit, Cid, Bengaluru vs Prajwal Revanna | Scientific Officer of Mobile Forensic Division (PW.21; other witnesses in the judgment are from FSL, Bengaluru) for SIT, CID, Bengaluru | cellebrite UFED4PC 7.69.0.1397; Oxygen / Oxygen Forensic Detective - 15.3.0.86 | Rape (IPC 376) | https://indiankanoon.org/doc/167219511/ |
+| 2025-07-15 | Calcutta High Court (Appellete Side) | Vineeta Burman & Ors vs The State Of West Bengal & Anr | Cyber Forensic & Digital Evidence Examiners Laboratory, CID, West Bengal (Senior scientific examiner, CF & DEEL) | cellebrite physical analysed version 7.44.2.10 (sic) | Cheating / forgery / cyber fraud | https://indiankanoon.org/doc/42573768/ |
+| 2025-07-11 | Central Information Commission | Amarpal Singh vs Forensic Science Laboratory | FSL Delhi (Rohini) - as purchaser of the equipment, not in a criminal case | UFED physical pro-ruggedized Kit; 06 UFED with cloud analyzers | Not a criminal case (RTI) | https://indiankanoon.org/doc/75101249/ |
+| 2024-12-24 | Bangalore District Court | Pulakeshi Nagara P.S vs Syed Ismail Afaaq | FSL (PW.49 Dr. Kumuda Rani; articles received from 'the FSL registration counter') for Pulakeshi Nagar PS / CCB Bengaluru | Cellbrite, FTK (Forensic Tool Kit); UFED Software and Encase Software | Terrorism (UAPA) | https://indiankanoon.org/doc/138113227/ |
+| 2024-11-18 | Delhi District Court | Cbi vs Vinay Kumar | CFSL, New Delhi (Computer Forensic Division assistant) at CBI's request | UFED mobile forensic software (no version) | Corruption (PC Act) | https://indiankanoon.org/doc/124186714/ |
+| 2024-10-28 | Gauhati High Court | Page No.# 1/14 vs The State Of Assam | Central Forensic Science Laboratory, 'Urput', Kamrup, Assam (PW.15, Assistant Director) - as written in the order | UFED extraction device and physical analyser software | Corruption (PC Act) | https://indiankanoon.org/doc/198442448/ |
+| 2024-10-08 | Delhi District Court | Smt Hemlata Bhardwaj vs Smt Uma Jain | FSL (not further identified) - result quoted from police action-taken report, PS Nihal Vihar | Universal Forensic Extraction Device (UFED) (no version) | Abetment of suicide | https://indiankanoon.org/doc/110113353/ |
+| 2024-09-23 | Supreme Court of India | Just Rights For Children Alliance vs S. Harish | Forensic Science Laboratory (Computer Forensic Analysis Report CF/52/2020; lab not further identified in the passage) | UFED 4 PC | CSAM / obscenity (IT Act 67/67B) | https://indiankanoon.org/doc/37078038/ |
+| 2024-07-29 | Bangalore District Court | Raghavendra Sr vs Thomas Newton | Group Cyber ID Technology Pvt. Ltd. (authorised officer issued the Analysis Report, Ex.P.6) for South-East CEN Crime Police Station, Bengalu | Cellebrite UFED 4PC (VER. 7.52); Cellebrite UFED Physical Analyzer (VER. 7.52); Cellebrite SIM card adaptor | CSAM / obscenity (IT Act 67/67B) | https://indiankanoon.org/doc/42652810/ |
+| 2023-07-12 | Punjab-Haryana High Court | Raghbir Singh @ Shingara Singh vs State Of Punjab | FSL ('Mobile Forensics Lab' / 'Cyber Team'; lab not further identified) - report produced by State of Punjab | UFED Cellebrite Mobile Forensics Tool (no version) | Murder | https://indiankanoon.org/doc/195169609/ |
+| 2023-06-26 | Delhi High Court | Parveen Rana vs State | Laboratory report Ex.PW-43/E (lab not named in the passage; the companion voice report is sealed 'FSL-V.L.N.-DELHI') | Universal Forensic Extraction Device (UFED) of M/s CelleBrite Mobile synchronization Ltd. (no version) | Murder | https://indiankanoon.org/doc/69267873/ |
+| 2023-04-24 | Calcutta High Court (Appellete Side) | Riki Das @ Babai @ Goutam Das vs The State Of West Bengal & Anr | Laboratory of PW-10 (report folder marked '05-20-CFDEEL'; lab name not spelled out in the passage) | Cellebrite UFED 4PC Ultimate Version:7.40.0.85 & Cellebrite Physical Analyzer Version: 7.45.0.96 | POCSO / sexual offences | https://indiankanoon.org/doc/17493364/ |
+| 2023-02-20 | Supreme Court - Daily Orders | Juli Gupta vs State (Govt. Of Nct Of Delhi) | Cellebrite Advanced Access (CAS) Lab - vendor report dated 09.01.2023 addressed to Director, FSL, Rohini, New Delhi | Cellebrite Advanced Access (CAS) Lab | Offence not stated in order | https://indiankanoon.org/doc/153891363/ |
+| 2023-02-09 | Delhi High Court - Orders | Sunil Mathur vs State & Anr | FSL (not further identified) | Universal Forensic Extraction Device (UFED) of Cellebrite (no version) | POCSO / sexual offences | https://indiankanoon.org/doc/54767778/ |
+| 2022-02-15 | Delhi District Court | State vs . 1) Sahil Mathur | FSL (PW-49; exhibits resealed with seal 'FSL, MSN, Delhi') | Universal Forensic Extraction Devise of M/s. Cellebrite Mobile Synchronization Ltd. Israel (no version) | Murder | https://indiankanoon.org/doc/138768903/ |
+| 2021-12-13 | Karnataka High Court | Sri Chander Rajagopal vs State Of Karnataka | Forensic Science Laboratory (not further identified) for Indiranagar Police | Universal Forensic Extraction Device (UFED) of M/s CelleBrite Ltd. (no version) | Criminal breach of trust / data confidentiality | https://indiankanoon.org/doc/23039307/ |
+| 2021-09-22 | Uttarakhand High Court | State Of Uttarakhand vs Abid Ali @ Asad Ali @ Ajit Singh @ Abu Bakar | FSL, Chandigarh (report dated 26.04.2010) | CelleBrite (no version) | Official Secrets / forgery (espionage-related) | https://indiankanoon.org/doc/152572760/ |
+
+**By main offence:** Murder 6; POCSO / sexual offences 4; CSAM / obscenity (IT Act 67/67B) 4; Corruption (PC Act) 3; NIA case (offence not stated in order) 3; Not a criminal case (RTI) 2; Cheating / online betting 1; Income tax (civil/tax) 1; Narcotics (NDPS) 1; Dowry death / cruelty 1; Customs / tax evasion 1; Sexual harassment (IPC 354A etc.) 1; Kidnapping / missing person 1; Extortion / criminal intimidation 1; Rape (IPC 376) 1; Cheating / forgery / cyber fraud 1; Terrorism (UAPA) 1; Abetment of suicide 1; Offence not stated in order 1; Criminal breach of trust / data confidentiality 1; Official Secrets / forgery (espionage-related) 1
+
+**By agency:** FSL (state, Delhi or not further identified) 20; State police cyber forensic lab 4; NIA 3; Tool named but not used 2; Income Tax Department 1; NCFL Dwarka 1; DRI (customs) 1; Police cyber/CEN station 1; CFSL (for CBI) 1; CFSL 1; Private forensic firm 1; Cellebrite vendor lab (for FSL Rohini) 1
+
+**By year:** 2026 15; 2025 8; 2024 6; 2023 5; 2022 1; 2021 2
+
+### Task 4: Not obtained
+- UFED results beyond the first 400 listed (415 more reported by the site) were not shown by the site; not read.
+- 374 fetched documents without a tool name were searched by script only, not read in full (364 are Andhra Pradesh HC pages where the site matched "UFE"/"UFES", not UFED).
 
 ## Task 5. Tender files — NOT STARTED (waiting for go-ahead)
 
@@ -382,12 +451,12 @@ In short: the $8.6 billion figure traces back to a Forbes India graphic that its
 
 ## Task 7. Company registry — NOT STARTED (only on your instruction, after login)
 
-## Contradictions with figures already held — so far (Tasks 1-3 and 6)
+## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |
 |---|---|---|
-| HS 93 exports to Israel US$122.97 million in 2023-24 | No document collected so far gives any value for this. The Amnesty report gives shipment counts only and no money value. | Not tested. Nothing contradicts it. |
-| NIA Cellebrite award Rs 4,97,99,515 | No document collected so far mentions it. | Not tested. |
+| HS 93 exports to Israel US$122.97 million in 2023-24 | No document collected gives any value for this. Amnesty gives shipment counts only; BEL's report lists Israel among export destinations with no value; HAL's report never mentions Israel. | Not tested. Nothing contradicts it. |
+| NIA Cellebrite award Rs 4,97,99,515 | No document collected mentions it. The court orders show NIA cases using UFED (3 interim orders, Calcutta HC) but give no purchase value. | Not tested. |
 | CCPWC releases Rs 132.93 crore | LS U2667, 5 Aug 2025: "Rs. 132.93 crores". | Matches. |
 | State forensic labs scheme: Rs 245.29 crore approved | LS starred 201, 10 Dec 2024: "₹245.29 crore". But LS U625, 3 Feb 2026: "Projects worth ₹244.89 crore have been approved for 30 States / Union Territories". | **Two different approved figures in two answers.** The later answer is Rs 0.40 crore lower (my subtraction). |
 | State forensic labs scheme: Rs 186.96 crore released | LS starred 201, 10 Dec 2024: "₹185.28 crore have been released so far." LS U4487, 28 Mar 2023: "Rs. 175.32 Crore have been released from financial year 2018-2019 to 2022-2023". I did not find 186.96 in any answer read. | **Not confirmed.** RS Q1520 and RS Q399 have now been read and neither gives it. Check its source and date. |
@@ -398,3 +467,5 @@ Other points that differ from what you expected:
 - NFSU files 66 and 67 do not name the Women Safety Division or any ministry; only the GeM bid does.
 - The Hyderabad tender names no funding source; "Nirbhaya" does not appear in it.
 - The Amnesty report says nothing about licensing minutes or removed company names.
+- BEL's annual report: a BEL–IAI joint venture (BEL 40%, IAI 60%) incorporated 25 Sep 2024 for MRSAM product support; BEL put in ₹164 lakh; the report says the Israel conflict has "no material financial impact" on its Israeli contracts but lists none.
+- HAL's annual report never names Israel, Elbit or IAI; HALBIT appears only as a 50% joint venture with an unnamed partner.

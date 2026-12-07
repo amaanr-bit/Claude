@@ -1,61 +1,95 @@
 # Indian court orders naming phone-extraction tools (indiankanoon.org)
 
-_PARTIAL - work in progress_
+Source: indiankanoon.org only, fetched 7 Dec 2026, one request at a time. No CAPTCHA, wall, 403/429 or refusal was met; nothing failed.
 
-## Counts (21 orders that genuinely name a tool)
+## Headline numbers
+
+| | UFED search | Cellebrite search |
+|---|---|---|
+| Results the site reported in total | 815 | 22 |
+| Results the site listed (pages served) | 400 (40 pages, then no further page link) | 22 (3 pages) |
+
+- Unique results across both listings: **417** (5 appear in both). Listing is in `listing.csv`.
+- Dated 1 Jan 2020 or later: **416** (the one excluded is dated 16 April 2013). Because the UFED listing was cut off at 400 with the oldest listed result dated 29 July 2024, the remaining 415 UFED results (older ones) were never shown.
+- Full documents fetched: **416 of 416**. None failed.
+- How they were read: all 416 were scanned by script for the tool names; 42 had a keyword hit; each of those 42 was read by hand (header, facts, and the passages around every mention). The other 374 contain none of the tool names: 364 of them are Andhra Pradesh High Court pages (mostly many copies of a few very large scanned batch orders in income-tax and public-service-commission matters). Where the listing snippet highlighted a matched term for these (about 30 results) it was "UFE", "UFES" or "UFEE", not UFED; for the rest the listing showed no highlighted term. These 374 were not read in full.
+- Documents that genuinely name a tool: **41**, which are **37 distinct orders** (4 are duplicate copies of the same order under another doc id: 66791957, 172460680, 179410258, 51287776). The counts below use the 37 distinct orders.
+- False hit after reading: 1 document (doc 81483925, "Lansum Oxygen Towers" in an address). All "magnet" hits were "magnetic media/tape" in the Evidence Act s. 65B text; no order names Magnet/Axiom or MSAB. XRY is named in 2 orders and Oxygen in 3, always alongside UFED/Cellebrite.
+- In 2 of the 37 orders the tool is named only as something NOT used (see Note column); 2 are RTI orders about FSL Delhi buying UFED kits, not criminal cases; 3 are short interim orders in one NIA appeal.
+- Offence and agency groupings in the count tables are my own grouping of what each order says; the per-order wording is in the table and in `orders.csv`.
+
+## Counts (37 orders that genuinely name a tool)
 
 ### By main offence type
 
 | type | Orders |
 |---|---|
-| CSAM / obscenity (IT Act 67/67B) | 3 |
+| Murder | 6 |
+| CSAM / obscenity (IT Act 67/67B) | 4 |
+| POCSO / sexual offences | 4 |
 | Corruption (PC Act) | 3 |
-| Murder | 3 |
-| POCSO / sexual offences | 2 |
+| NIA case (offence not stated in order) | 3 |
+| Not a criminal case (RTI) | 2 |
 | Abetment of suicide | 1 |
+| Cheating / forgery / cyber fraud | 1 |
 | Cheating / online betting | 1 |
+| Criminal breach of trust / data confidentiality | 1 |
 | Customs / tax evasion | 1 |
 | Dowry death / cruelty | 1 |
 | Extortion / criminal intimidation | 1 |
+| Income tax (civil/tax) | 1 |
 | Kidnapping / missing person | 1 |
 | Narcotics (NDPS) | 1 |
-| Not a criminal case (RTI) | 1 |
+| Offence not stated in order | 1 |
+| Official Secrets / forgery (espionage-related) | 1 |
+| Rape (IPC 376) | 1 |
 | Sexual harassment (IPC 354A etc.) | 1 |
 | Terrorism (UAPA) | 1 |
-| **Total** | **21** |
+| **Total** | **37** |
 
 ### By agency / lab type
 
 | type | Orders |
 |---|---|
-| State FSL | 12 |
-| State police cyber forensic lab | 2 |
+| FSL (state, Delhi or not further identified) | 20 |
+| State police cyber forensic lab | 4 |
+| NIA | 3 |
 | Tool named but not used | 2 |
 | CFSL | 1 |
 | CFSL (for CBI) | 1 |
+| Cellebrite vendor lab (for FSL Rohini) | 1 |
 | DRI (customs) | 1 |
+| Income Tax Department | 1 |
 | NCFL Dwarka | 1 |
 | Police cyber/CEN station | 1 |
-| **Total** | **21** |
+| Private forensic firm | 1 |
+| **Total** | **37** |
 
 ### By year
 
 | year | Orders |
 |---|---|
-| 2026 | 11 |
-| 2024 | 5 |
-| 2025 | 5 |
-| **Total** | **21** |
+| 2026 | 15 |
+| 2025 | 8 |
+| 2024 | 6 |
+| 2023 | 5 |
+| 2021 | 2 |
+| 2022 | 1 |
+| **Total** | **37** |
 
 ## Orders
 
 | Date | Court | Case | Agency / lab (as written) | Tool and version (as written) | Main offence / order type | Verbatim sentence naming the tool | Note |
 |---|---|---|---|---|---|---|---|
 | 2026-11-03 | Chattisgarh High Court | [Shahib Khan vs State Of Chhattisgarh](https://indiankanoon.org/doc/167999338/) | Cyber Forensic Lab, Police Headquarters, Atal Nagar, Raipur (report dated 18-07-2026, quoted in Hindi in the order) | UFED VER-7.66.1.150 (three phones); UFED VER-7.72.0.45 (one phone) | IPC ss. 420/34 and Chhattisgarh Gambling Prohibition Act 2022 ss. 7, 8 - Mahadev App online betting; CrPC s. 482 petition by non-accused to de-freeze bank account | "01 सीलबंद Oneplus कंपनी का मोबाईल है ... प्रयुक्त साफ्टवेयर UFED VER-7.66.1.150 ... जप्तशुदा मोबाईल का परीक्षण UFED सिस्टम के माध्यम से File System Method से Extraction किया गया [table row, re-flowed from the columns of the lab report reproduced in the order]" | Tool appears in a tabular lab report reproduced in the order; quote is re-assembled from table cells. |
+| 2026-10-08 | Income Tax Appellate Tribunal - Jaipur | [Jadau Jewelles & Mfg. Pvt Ltd,Jaipur vs Assistant Commissioner Of Income Tax, ...](https://indiankanoon.org/doc/119833544/) | Income Tax Department (survey u/s 133A on 09.12.2020; report produced by ACIT, Central Circle-3, Jaipur) - who ran the tool is not stated | Cellebrite extraction report (no version) | Income Tax Act - reassessment u/s 147/148, addition u/s 69A (unexplained money) based on images from a director's iPhone backup; ITAT appeal | "The report encloses the Cellebrite extraction report dated 09.12.2020, the Digital Evidence Collection Form recording the SHA hash value of the backup, and printouts of the two images (image_6854.jpg and image_6852.jpg) found in the Apple iPhone 6 belonging to Shri Prateek Kothari." |  |
 | 2026-09-24 | Delhi District Court | [Cc No. 134/2019 In Fir No. 51/14 State vs . Anil Dutt Sharma Page 1 Of 263](https://indiankanoon.org/doc/80383032/) | FSL, Rohini, Delhi (PW-50, Assistant Director) | Universal Forensic Extraction Device (UFED) of Cell Brite's (no version) | PC Act ss. 7/13(2) and IPC ss. 384/419/120-B - extortion/bribery by persons posing as MCD officials; trial judgment (ACB case) | "The data was extracted with the help of Universal Forensic Extraction Device (UFED) of Cell Brite's." |  |
 | 2026-08-31 | Bangalore District Court | [State By vs Mohammed Ajaruddin](https://indiankanoon.org/doc/132681838/) | Not used - Nandini Layout Police Station IO admitted no UFED data was obtained | Universal Forensic Extraction Device (UFED) (no version) | NDPS Act s. 20(b)(i) - ganja; trial judgment | "He also admits that no Universal Forensic Extraction Device (UFED) data relating to the accused was obtained." | Tool is named only as something NOT obtained (defence cross-examination point). |
 | 2026-08-13 | Kerala High Court | [Prasanth T vs State Of Kerala](https://indiankanoon.org/doc/42775239/) | State Forensic Science Laboratory, Thiruvananthapuram (PW40, Assistant Director) | UFED Cellebrite 4PC Physical Analyzer; UFED Cellebrite device; UFED Cellebrite Physical Analyser (no version number) | IPC ss. 302, 364, 404, 201, 297 - murder; criminal appeal against conviction (dismissed) | "She further stated that the examination was conducted using the Laboratory Forensic Work Station (FRED) together with the UFED Cellebrite 4PC Physical Analyzer, that all data extractions were performed using the UFED Cellebrite device, and that the remaining analytical procedures adopted during the examination are detailed in Ext. P-93." |  |
+| 2026-08-05 | Calcutta High Court (Appellete Side) | [Mallik @ Abdul Mallick vs The Union Of India](https://indiankanoon.org/doc/169300947/) | NIA (report filed by NIA) | Cellebrite Report (no version) | Offence not stated in the order - criminal appeal CRA (DB) 324 of 2025 against NIA (Calcutta HC interim order) | "Extracts from the Cellebrite Report filed by NIA, be kept with the records." | One of three interim orders in the same appeal (CRA (DB) 324 of 2025). |
+| 2026-07-28 | Calcutta High Court (Appellete Side) | [Md. Saddam @ Mohammad Saddam @ vs Unknown](https://indiankanoon.org/doc/42899761/) | NIA | Cellebrite Report/Extraction Report (no version) | Offence not stated in the order - criminal appeal CRA (DB) 324 of 2025, NIA respondent (interim order) | "Today learned Senior Counsel for NIA says that the Cellebrite Report/Extraction Report is available." | Same appeal as the 5 Aug 2026 and 29 Jun 2026 orders. |
 | 2026-07-14 | Chattisgarh High Court | [Shahid @ Chishti Ansari vs State Of Chhattisgarh](https://indiankanoon.org/doc/108612536/) | Cyber Forensic Lab, Raipur (PW-14, Inspector) | UFED software of 7.66 version | POCSO Act s. 6 and IPC s. 313 (as listed in the conviction table) - sexual offence against a child; criminal appeal against conviction | "During the evidence, she identified both the mobile phones (article A-3 and A-4) and stated that she examined the mobile phones through UFED software of 7.66 version and file system method." |  |
+| 2026-06-29 | Calcutta High Court (Appellete Side) | [Md. Saddam @ Mohammad Saddam @ vs Unknown](https://indiankanoon.org/doc/184995818/) | NIA | Cellebrite report / Cellebrite report/Extraction report (no version) | Offence not stated in the order - appeal under s. 21(4) National Investigation Agency Act 2008, CRA (DB) 324 of 2025 (interim order) | "Mr. Kabir has argued that the Cellebrite report that is available for Farhan, National Investigation Agency's (NIA) star witness, is not available for the present appellant." | Same appeal as the 28 Jul and 5 Aug 2026 orders. |
 | 2026-05-30 | Delhi District Court | [State vs Prashant Kumar Sinha](https://indiankanoon.org/doc/7122555/) | National Cyber Forensic Lab (NCFL), Dwarka, New Delhi - named as having the tools; phones later sent there | UFED, Oxygen and XRY (no versions) | IPC ss. 498A/304B - dowry death; trial judgment (convicted) | "Further, it had come to his knowledge that National Cyber Forensic ( NCFL) , Dwarka, New Delhi was established in the year 2019 and has more variety of latest updated soft wares/equipment including UFED, Oxygen and XRY etc and there is possibility that the data can be extracted from the 4 phones seized during the investigation of this case and there is a possibility that voices samples of the accused can be analyzed in NCFL, Dwarka as it has latest software/equipment." | Tools named as equipment available at NCFL (reason for supplementary investigation); order does not say which tool was actually run. |
 | 2026-05-14 | Custom, Excise & Service Tax Tribunal | [Ms Uttam Steel Alloys Pvt Ltd vs Principal Commissioner Of ...](https://indiankanoon.org/doc/7487033/) | Directorate of Revenue Intelligence (DRI) investigation; extraction by 'Shri Vishal Digital Forensic Expert' under panchnama | UFED Celebrite 7.60 forensic software | Customs Act 1962 - duty evasion / fake certificates of origin on steel imports (s. 114A penalty; s. 138C evidence issue); CESTAT appeal | "Shri Vishal informed panchas and Shri Puneet that he us using UFED Celebrite 7.60 forensic software installed in his laptop for back up of data of the Mobile Phone and for imaging back up data he will be using FTK software," | 'magnet' hit in this order is 'magnetic storage' - false hit. |
 | 2026-04-28 | Bangalore District Court | [East Cen Crime Police Station vs Yash Kumar](https://indiankanoon.org/doc/161758866/) | East CEN Crime Police Station, Bengaluru (investigating officer, P.W.4) | UFED Celebrate device (sic; no version) | IT Act s. 67B - circulating child sexual abuse material; trial judgment (acquitted) | "She has further stated that on 12-10-2022, she has extracted the data from the seized mobile from UFED Celebrate device in the presence of C.w.3 and 4 under a panchanama." | 'magnet' hit is 'magnetic media' (s. 65B text) - false hit. |
@@ -67,8 +101,20 @@ _PARTIAL - work in progress_
 | 2025-11-10 | Delhi District Court | [State vs Ravinder Kumar](https://indiankanoon.org/doc/115944887/) | FSL (report sealed 'FSL CFD DELHI') | Universal Forensic Extraction Device (UFED) v7.69.0.1397; Physical Analyzer v7.67.0.15 | IPC ss. 387/506 - extortion by threatening messages; trial judgment (acquitted) | "The exhibits "MP1" & "SCI" were extracted by using Universal Forensic Extraction Device (UFED) v7.69.0.1397 and extracted data were analysed by using Physical Analyzer v7.67.0.15." |  |
 | 2025-10-13 | Kerala High Court | [Shinoj vs State Of Kerala](https://indiankanoon.org/doc/60778611/) | State Forensic Science Laboratory, Thiruvananthapuram (PW15, Assistant Director) | universal forensic mobile phone data extraction device (UFED) (no version) | IPC s. 376 (incl. 376(2)(k),(l),(n)) and POCSO Act ss. 4, 6, 10, 12 - rape of a child; criminal appeal against conviction | "She deposed that Q1 and Q2 were subjected to forensic mobile phone analysis using the universal forensic mobile phone data extraction device (UFED)." | 'magnet' hits are 'magnetic media/tape' - false hits. |
 | 2025-09-27 | Delhi District Court | [State vs Rishi Kumar Mishra](https://indiankanoon.org/doc/126782228/) | FSL Rohini (PW-42, Sr. Scientific Officer) | UFED of M/s Cellebrite Mobile Synchronization LTD version 7.3.0.809, Israel | IPC s. 302 - murder; trial judgment (acquitted) | "He examined the exhibits and on examination, the data of mobile phone and sim card was extracted with UFED of M/s Cellebrite Mobile Synchronization LTD version 7.3.0.809, Israel." |  |
+| 2025-08-02 | Bangalore District Court | [Sit, Cid, Bengaluru vs Prajwal Revanna](https://indiankanoon.org/doc/167219511/) | Scientific Officer of Mobile Forensic Division (PW.21; other witnesses in the judgment are from FSL, Bengaluru) for SIT, CID, Bengaluru | cellebrite UFED4PC 7.69.0.1397; Oxygen / Oxygen Forensic Detective - 15.3.0.86 | IPC ss. 376(2)(n), 376(2)(k), 354-A, 354-B, 354-C, 201, 506 and IT Act s. 66E - rape (former MP Prajwal Revanna); trial judgment (found guilty) | "It is his evidence that he had conducted forensic examination using Cellebrite UFED 4 PC 7.69.0.1397 and digital data was analyzed by using forensic software by name Oxygen Forensic Detective - 15.3.0.86 and he has deposed that the videos were not captured from the Samsung Mobile Phone and he has stated that the 4 video files were present in download path, the source of transferred, shared/received details and further the video files consisted of Metadata of the captured, created, date and time of the videos." | 'magnet' hits are 'magnetic media/tape' - false hits. Genuine Oxygen Forensic mention. |
+| 2025-07-15 | Calcutta High Court (Appellete Side) | [Vineeta Burman & Ors vs The State Of West Bengal & Anr](https://indiankanoon.org/doc/42573768/) | Cyber Forensic & Digital Evidence Examiners Laboratory, CID, West Bengal (Senior scientific examiner, CF & DEEL) | cellebrite physical analysed version 7.44.2.10 (sic) | IPC ss. 490/471/120B (as written) and ss. 418/419/420/465/468/471/506/120B/34 with IT Act ss. 66/66C - forgery / impersonation by e-mail in a company dispute; quashing petition (CrPC revision) | "the memory card marked Ex-1A has been analysed by using cellebrite physical analysed version 7.44.2.10." | Same order also published as docs 179410258 and 51287776 (duplicate copies). |
+| 2025-07-11 | Central Information Commission | [Amarpal Singh vs Forensic Science Laboratory](https://indiankanoon.org/doc/75101249/) | FSL Delhi (Rohini) - as purchaser of the equipment, not in a criminal case | UFED physical pro-ruggedized Kit; 06 UFED with cloud analyzers | No offence - RTI second appeal about FSL Delhi's purchase files/logbooks for UFED equipment (Central Information Commission, show-cause decision) | "please provide me certified copies of notings & correspondence of the file pertaining to purchase of UFED physical pro-ruggedized Kit (File no F.3(21)/FSL/Pur/2009)." | Earlier order in the same RTI matter as the 24 Dec 2025 order; also published as doc 172460680 (duplicate copy). |
 | 2024-12-24 | Bangalore District Court | [Pulakeshi Nagara P.S vs Syed Ismail Afaaq](https://indiankanoon.org/doc/138113227/) | FSL (PW.49 Dr. Kumuda Rani; articles received from 'the FSL registration counter') for Pulakeshi Nagar PS / CCB Bengaluru | Cellbrite, FTK (Forensic Tool Kit); UFED Software and Encase Software | UAPA ss. 16, 20, 38 and Explosive Substances Act s. 6 (among charges) - terrorism case tried by Special Court for NIA cases; trial judgment | "Dr. Kumuda Rani further testified that the articles were subjected to forensic acquisition using Cellbrite, FTK (Forensic Tool Kit), and the digital data were analyzed with UFED Software and Encase Software." |  |
 | 2024-11-18 | Delhi District Court | [Cbi vs Vinay Kumar](https://indiankanoon.org/doc/124186714/) | CFSL, New Delhi (Computer Forensic Division assistant) at CBI's request | UFED mobile forensic software (no version) | PC Act s. 7 - bribery by Ministry of Civil Aviation official; CBI trial judgment | "He has deposed that a sealed parcel was opened in his presence and in the presence of independent witness and I-phone without Sim was found therein, which was connected with the system and the data of the mobile phone was extracted with the help of UFED mobile forensic software." | 'magnet' hit is 'magnetic tape' - false hit. |
 | 2024-10-28 | Gauhati High Court | [Page No.# 1/14 vs The State Of Assam](https://indiankanoon.org/doc/198442448/) | Central Forensic Science Laboratory, 'Urput', Kamrup, Assam (PW.15, Assistant Director) - as written in the order | UFED extraction device and physical analyser software | PC Act ss. 7/13(1)(d)/13(2) - bribery (ACB trap case); criminal appeal | "According to this witness, the video was examined using UFED extraction device and physical analyser software." | Examined item was a USB flash drive video, not a phone. |
 | 2024-10-08 | Delhi District Court | [Smt Hemlata Bhardwaj vs Smt Uma Jain](https://indiankanoon.org/doc/110113353/) | FSL (not further identified) - result quoted from police action-taken report, PS Nihal Vihar | Universal Forensic Extraction Device (UFED) (no version) | Abetment of suicide (complaint; IPC section not given in the passages read) - criminal revision against refusal of s. 156(3) CrPC FIR direction | "The exhibit SIM card was forensically analyzed by Universal Forensic Extraction Device (UFED)." | Phone itself could not be unlocked by the lab; only the SIM was analysed. |
 | 2024-09-23 | Supreme Court of India | [Just Rights For Children Alliance vs S. Harish](https://indiankanoon.org/doc/37078038/) | Forensic Science Laboratory (Computer Forensic Analysis Report CF/52/2020; lab not further identified in the passage) | UFED 4 PC | IT Act s. 67B and POCSO Act ss. 14(1)/15 - possession of child pornography; Supreme Court appeal against High Court quashing | "The internal memory of the mobile phone was acquired using file system extraction and examined using the forensic software tool “UFED 4 PC”." |  |
+| 2024-07-29 | Bangalore District Court | [Raghavendra Sr vs Thomas Newton](https://indiankanoon.org/doc/42652810/) | Group Cyber ID Technology Pvt. Ltd. (authorised officer issued the Analysis Report, Ex.P.6) for South-East CEN Crime Police Station, Bengaluru | Cellebrite UFED 4PC (VER. 7.52); Cellebrite UFED Physical Analyzer (VER. 7.52); Cellebrite SIM card adaptor | IT Act s. 67B - uploading child sexual abuse video (NCRB Cyber Tipline); trial judgment (acquitted) | "The Ex.P.6 Analysis Report clearly speaks that, the exhibit mobile phone 'Vivo: marked as '01' was extracted using forensic software 'Cellebrite UFED 4PC (VER. 7.52) and analysed using 'Cellebrite UFED Physical Analyzer (VER. 7.52) and the data of the SIM card marked as '01a' and '01b' was extracted using forensic software 'Cellebrite UFED 4 PC (VER. 7.52) by connecting it to the Cellebrite SIM card adaptor." |  |
+| 2023-07-12 | Punjab-Haryana High Court | [Raghbir Singh @ Shingara Singh vs State Of Punjab](https://indiankanoon.org/doc/195169609/) | FSL ('Mobile Forensics Lab' / 'Cyber Team'; lab not further identified) - report produced by State of Punjab | UFED Cellebrite Mobile Forensics Tool (no version) | IPC ss. 302, 34 (recommended for s. 306) - death after refused marriage (murder / abetment of suicide); pre-arrest (anticipatory) bail | "The data from this exhibit has been extracted through supported extraction method i.e. Advanced Logical & File System extraction method with the UFED Cellebrite Mobile Forensics Tool." |  |
+| 2023-06-26 | Delhi High Court | [Parveen Rana vs State](https://indiankanoon.org/doc/69267873/) | Laboratory report Ex.PW-43/E (lab not named in the passage; the companion voice report is sealed 'FSL-V.L.N.-DELHI') | Universal Forensic Extraction Device (UFED) of M/s CelleBrite Mobile synchronization Ltd. (no version) | IPC s. 302 - murder of wife; criminal appeal against conviction | "The exhibit Mobile Phone marked as Ext. "MP1" and exhibit SIM Cards marked as Ext. "SC1", Ex. "SC2" were analyzed by using Universal Forensic Extraction Device (UFED) of M/s CelleBrite Mobile synchronization Ltd." |  |
+| 2023-04-24 | Calcutta High Court (Appellete Side) | [Riki Das @ Babai @ Goutam Das vs The State Of West Bengal & Anr](https://indiankanoon.org/doc/17493364/) | Laboratory of PW-10 (report folder marked '05-20-CFDEEL'; lab name not spelled out in the passage) | Cellebrite UFED 4PC Ultimate Version:7.40.0.85 & Cellebrite Physical Analyzer Version: 7.45.0.96 | POCSO Act s. 12 and IT Act s. 66E - sexual harassment of a child / privacy violation; criminal appeal against conviction | "Data of the Mobile phone marked Exhibit-A has been extracted and analyzed by using Cellebrite UFED 4PC Ultimate Version:7.40.0.85 & Cellebrite Physical Analyzer Version: 7.45.0.96 the soft copy of the UFE report containing Device information, Contacts, Calender, Call Log, Chat history, Location, Image, Videos, Audio, sim data, Application, Text, Instant messages is given in the file named "REPORT-EX-A.PDF" under the folder named "05-20-CFDEEL" which is provided in HP Pendrive (64GB) Serial no.KGK64GS-IB marked as 05/20/CFDEEL." | Agency type inferred only from the 'CFDEEL' folder label matching the CID West Bengal lab's abbreviation in another order; the order itself does not name the lab in the passage read. |
+| 2023-02-20 | Supreme Court - Daily Orders | [Juli Gupta vs State (Govt. Of Nct Of Delhi)](https://indiankanoon.org/doc/153891363/) | Cellebrite Advanced Access (CAS) Lab - vendor report dated 09.01.2023 addressed to Director, FSL, Rohini, New Delhi | Cellebrite Advanced Access (CAS) Lab | Offence not stated in the order - Supreme Court SLP (Crl.) 2081/2019 dismissed; concerns unlocking an Oppo A-71 phone of a 'suspected accused' | "It was concluded by Cellebrite Advanced Access (CAS) Lab that we may not able to pursue this device any further as it’s an old Chipset." | Names the vendor's unlocking service, which failed to access the device. |
+| 2023-02-09 | Delhi High Court - Orders | [Sunil Mathur vs State & Anr](https://indiankanoon.org/doc/54767778/) | FSL (not further identified) | Universal Forensic Extraction Device (UFED) of Cellebrite (no version) | Rape of a prosecutrix said to be a minor (sections not cited in the order; allegations of rape and threats to publish photographs); bail application | "The exhibit mobile phone marked "MP1" was forensically analyzed on Universal Forensic Extraction Device (UFED) of Cellebrite." | Statute sections are not given in the order; category taken from the described allegation (rape; age of prosecutrix disputed). |
+| 2022-02-15 | Delhi District Court | [State vs . 1) Sahil Mathur](https://indiankanoon.org/doc/138768903/) | FSL (PW-49; exhibits resealed with seal 'FSL, MSN, Delhi') | Universal Forensic Extraction Devise of M/s. Cellebrite Mobile Synchronization Ltd. Israel (no version) | IPC ss. 364/365/302/201/120-B/34 - kidnapping and murder; trial judgment | "He further deposed that he analyzed the mobile phone and the SIM cards by using Universal Forensic Extraction Devise of M/s. Cellebrite Mobile Synchronization Ltd. Israel and also prepared the image copy of MC1, MC2 and MC3 on the strile storage media and analyzed the same by using encase of M/s. Guidance Software Inc. USA." |  |
+| 2021-12-13 | Karnataka High Court | [Sri Chander Rajagopal vs State Of Karnataka](https://indiankanoon.org/doc/23039307/) | Forensic Science Laboratory (not further identified) for Indiranagar Police | Universal Forensic Extraction Device (UFED) of M/s CelleBrite Ltd. (no version) | IPC s. 408 and IT Act ss. 72, 72A - criminal breach of trust / breach of confidentiality (business data); petition to quash | "The SIM card marked A1- SIM (removed from the Mobile Phone marked A1- MOB) was analysed by using Universal Forensic Extraction Device (UFED) of M/s CelleBrite Ltd." | Only the SIM was analysed; lab said its tools did not support the phone. |
+| 2021-09-22 | Uttarakhand High Court | [State Of Uttarakhand vs Abid Ali @ Asad Ali @ Ajit Singh @ Abu Bakar](https://indiankanoon.org/doc/152572760/) | FSL, Chandigarh (report dated 26.04.2010) | CelleBrite (no version) | IPC ss. 419, 420, 467, 468, 469, 471, 120B; Foreigners Act s. 14; Passports Act s. 12(1A)(a); Official Secrets Act s. 3 - forgery/impersonation and espionage-related; Government appeal against acquittal | "The exhibits N1, SIM-1 and SIM-2 have been analysed using CelleBrite." | Order writes 'FSL, Chandigarh'. |

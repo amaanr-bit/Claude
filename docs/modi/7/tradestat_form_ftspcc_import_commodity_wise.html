@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRADESTAT</title>
+      <script type="text/javascript">
+         function noBack() { window.history.forward() }
+         noBack();
+         window.onload = noBack;
+         window.onpageshow = function (evt) { if (evt.persisted) noBack() }
+         window.onunload = function () { void (0) }
+    </script>
+    <script type="text/javascript">
+        window.history.forward(0);
+    </script>
+    <script type="text/javascript">
+        function preventBack() { window.history.forward(); }
+        setTimeout("preventBack()", 0);
+        window.onunload = function () { null };
+    </script> 
+<link rel="shortcut icon" href="https://tradestat.commerce.gov.in/assets/images/favicon.png">  
+  <!-- Bootstrap CSS -->
+<link href="https://tradestat.commerce.gov.in/assets/Bootstrap/all.min.css" rel="stylesheet">
+<link href="https://tradestat.commerce.gov.in/assets/Bootstrap/bootstrap-select.css" rel="stylesheet">
+<link href="https://tradestat.commerce.gov.in/assets/Bootstrap/bootstrap.min.css" rel="stylesheet">
+<link href="https://tradestat.commerce.gov.in/assets/Bootstrap/fonts.min.css" rel="stylesheet">
+<link href="https://tradestat.commerce.gov.in/assets/Bootstrap/select2.min.css" rel="stylesheet">
+<link href="https://tradestat.commerce.gov.in/assets/Bootstrap/stackpathbootstrap.min.css" rel="stylesheet">
+
+ <!-- Javascript CSS --> 
+<script src="https://tradestat.commerce.gov.in/assets/js/jquery.min.js"></script>
+<script src="https://tradestat.commerce.gov.in/assets/js/bootstrap.bundle.min.js"></script>  
+<!-- <script src="https://tradestat.commerce.gov.in/assets/js/select.min.js"></script> -->
+<script src="https://tradestat.commerce.gov.in/assets/js/bundle.min.js"></script>
+
+<script src="https://tradestat.commerce.gov.in/assets/js/select2.min.js"></script>
+<script src="https://tradestat.commerce.gov.in/assets/js/jquery-3.6.3.js"></script>
+<!-- foe export excel -->
+<script src="https://tradestat.commerce.gov.in/assets/js/tableToExcel.js"></script>
+<script src="https://tradestat.commerce.gov.in/assets/js/jquery-3.7.1.min.js"></script>   
+
+
+ 
+  
+  <!-- Livewire Styles --><style >[wire\:loading][wire\:loading], [wire\:loading\.delay][wire\:loading\.delay], [wire\:loading\.list-item][wire\:loading\.list-item], [wire\:loading\.inline-block][wire\:loading\.inline-block], [wire\:loading\.inline][wire\:loading\.inline], [wire\:loading\.block][wire\:loading\.block], [wire\:loading\.flex][wire\:loading\.flex], [wire\:loading\.table][wire\:loading\.table], [wire\:loading\.grid][wire\:loading\.grid], [wire\:loading\.inline-flex][wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.none][wire\:loading\.delay\.none], [wire\:loading\.delay\.shortest][wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter][wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short][wire\:loading\.delay\.short], [wire\:loading\.delay\.default][wire\:loading\.delay\.default], [wire\:loading\.delay\.long][wire\:loading\.delay\.long], [wire\:loading\.delay\.longer][wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest][wire\:loading\.delay\.longest] {display: none;}[wire\:offline][wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}:root {--livewire-progress-bar-color: #2299dd;}[x-cloak] {display: none !important;}[wire\:cloak] {display: none !important;}dialog#livewire-error::backdrop {background-color: rgba(0, 0, 0, .6);}</style>
+</head>
+<style>
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  footer {
+    margin-top: auto;
+    background-color: #FFD580;
+    color: black;
+    text-align: center;
+    padding: 9px;
+    font-weight: bold;
+  }
+
+  p {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+  }
+</style>
+
+<body oncopy="return false" ondrag="return false" onselectstart="return false" ondragstart="return false"  ondragenter="return false" onpaste="return false" oncontextmenu="return false" ondragenter="return false" ondragover="return false" ondragleave="return false">
+  <!-- Header -->
+  <div class="container-fluid" style="background-color:#FEE7CE; border-width: 3px; border-color: #ffe7ce; border-style: solid;">
+  <div class="row" style="background-color:#ffe7ce; padding: 8px; color:black;">
+      <div class="col-lg-1">
+        <img src="https://tradestat.commerce.gov.in/assets/images/logo.png" alt="Logo" style="width: 70px; height: 93px; margin-left: 38px;">
+      </div>
+      <div class="col-lg-3">
+        <h4> Government of India</h4>
+        <h5> Ministry of Commerce and Industry</h5>
+        <h6> DEPARTMENT OF COMMERCE</h6>
+      </div>
+      <div class="col-lg-8">
+        <a class="btn btn-secondary" href="https://tradestat.commerce.gov.in/eidb/commodity_wise_export"><b>EIDB</b></a>
+        <a class="btn btn-secondary" href="https://tradestat.commerce.gov.in/meidb/commoditywise_export"><b>MEIDB</b></a>
+        <a class="btn btn-secondary" href="https://tradestat.commerce.gov.in/ftpa/export_commodity_group_new"><b>FTPA</b></a>
+        <a class="btn btn-primary" href="https://tradestat.commerce.gov.in/ftspcc/export_commodity_wise"><b>FTSPCC</b></a>
+        
+        <br>
+      <a class="btn btn-primary" style="color: white;">System on Monthly Foreign Trade Statistics of India (FTSPCC)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+
+        <!-- <h4 style="padding-top: 7px;">FTSPCC->System on Monthly Foreign Trade Statistics of India (FTSPCC)</h4> -->
+      <p style="margin-bottom: 0px;">Data available from January 2010 to  Oct 2026   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Data last updated on  30/11/2026 </p> 
+        
+      </div>
+      <div class="col-lg-4">
+        
+      </div>
+    </div>
+  </div>
+  <!-- Header -->
+  <section class="border">
+    <div class="container-fluid" >
+      <div class="row">
+        <div class="col-md-7">
+          <label class="mt-2"><h6><b>Trade Type: </b></h6></label> &nbsp; 
+          
+          <a href="https://tradestat.commerce.gov.in/ftspcc/export_commodity_wise" class="btn btn-secondary mt-2">EXPORTS</a>
+          <a href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_wise" class="btn  btn-primary mt-2">IMPORTS</a>
+          <a href="https://tradestat.commerce.gov.in/ftspcc/ttrade_country_wise" class="btn  btn-secondary mt-2">TOTAL TRADE</a>
+        </div>
+        <div class="col-md-3 mt-2" id="importdropdown" style="display: flex;">
+          <label class="mt-2"><h6><b>Reports: </b></h6></label> &nbsp;  &nbsp;
+          <div class="dropdown" style="width: 100%; max-width: 300px; margin-left: 0px; ">
+            
+            <button type="button" class="btn btn-primary btn-md dropdown-toggle d-flex justify-content-between" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false" style="width: 100%;">
+                            Commodity-wise
+                          </button>
+            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_wise">Commodity-wise</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_wise_fiveyears">Commodity-wise 5 years</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_wise_all_countries">Commodity-wise all Countries</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_xcountry_wise_monthly">Commodity x Country wise (Monthly)</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_xcountry_wise_annual">Commodity x Country wise (Annual)</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_Country_wise">Country wise</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_country_wise_all_commodities">Country-wise all Commodities</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_region_wise">Region-wise</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_region_wise_all_commodities">Region-wise all Commodities</a><li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_region_wise_all_countries">Region-wise all Countries</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_predefined_group_of_countries">Predefined Group of countries</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_customised_group_of_countries">Customised Group of countries</a></li>
+              <li><a class="dropdown-item" href="https://tradestat.commerce.gov.in/ftspcc/import_commodity_xCountry_nxn_matrices">Commodity x Country (n x n) Matrices</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4"></div>
+      </div>
+    </div>
+  </section>
+  <br>
+  <div class="container-fluid">
+  <div class="row">
+    <div class="col-md-12 text-center">
+      <h5><b>Imports :: Commodity Wise</b></h5>
+    </div>
+  </div>
+  <form method="POST" action="https://tradestat.commerce.gov.in/ftspcc/import_commodity_wise" onsubmit="openLoader()">
+        <input type="hidden" name="_token" value="pprl7Aoi7fuBaz3BAdlZjixGXQlXhhoY3VeBEJbk" autocomplete="off">  <div class="row">
+     <!-- Month Select -->
+    <div class="col-sm-12 col-md-3 col-lg-3">
+      <label class="mt-2">
+        <b>Month: </b>
+        </label> &nbsp;
+      <select class="form-select" name="ddMonth" id="ddMonth" wire:model="ddMonth"  required>
+        
+                                                            <option value="1" >
+                            January
+                        </option>
+                                                                                <option value="2" >
+                            February
+                        </option>
+                                                                                <option value="3" >
+                            March
+                        </option>
+                                                                                <option value="4" >
+                            April
+                        </option>
+                                                                                <option value="5" >
+                            May
+                        </option>
+                                                                                <option value="6" >
+                            June
+                        </option>
+                                                                                <option value="7" >
+                            July
+                        </option>
+                                                                                <option value="8" >
+                            August
+                        </option>
+                                                                                <option value="9" >
+                            September
+                        </option>
+                                                                                <option value="10"  selected >
+                            October
+                        </option>
+                                                                                <option value="11" >
+                            November
+                        </option>
+                                                                                <option value="12" >
+                            December
+                        </option>
+                                    
+
+              
+       
+      </select>
+    </div>
+
+    <!-- Year Select -->
+    <div class="col-sm-12 col-md-3 col-lg-3">
+      <label class="mt-2">
+        <b>Year: </b>
+      </label> &nbsp;
+      <select class="form-select" name="ddYear" id="ddYear" wire:model="ddYear" required>
+                                                                                <option value="2026" selected>2026</option>
+                                                                                                                                        <option value="2025">2025</option>
+                                                                                                                                        <option value="2024">2024</option>
+                                                                                                                                        <option value="2023">2023</option>
+                                                                                                                                        <option value="2022">2022</option>
+                                                                                                                                        <option value="2021">2021</option>
+                                                                                                                                        <option value="2020">2020</option>
+                                                                                                                                        <option value="2019">2019</option>
+                                                                                                                                        <option value="2018">2018</option>
+                                                                  
+
+       
+        
+        
+        
+          
+      </select>
+    </div>
+    <div class="col-sm-12 col-md-3 col-lg-3">
+      <label class="mt-2">
+        <b>Commodity: </b>
+      </label> &nbsp;
+      <select class="form-select" id="PCommodity" wire:model="PCommodity" name="PCommodity" required>
+                <option value="all">--All--</option>
+                <option value="N1">AC, REFRIGERATION MACHNRY ETC</option>
+                <option value="M5">ACCUMULATORS AND BATTERIES</option>
+                <option value="H9">AGRO CHEMICALS</option>
+                <option value="O4">AIRCRAFT, SPACECRAFT AND PARTS</option>
+                <option value="E6">ALCOHOLIC BEVERAGES</option>
+                <option value="L5">ALUMINIUM, PRODUCTS OF ALUMINM</option>
+                <option value="D6">ANIMAL CASINGS</option>
+                <option value="N7">ATM, INJCTNG MLDING MCHNRY ETC</option>
+                <option value="M3">AUTO COMPONENTS/PARTS</option>
+                <option value="I8">AUTO TYRES AND TUBES</option>
+                <option value="H4">AYUSH AND HERBAL PRODUCTS</option>
+                <option value="N2">BICYCLE AND PARTS</option>
+                <option value="J7">BOOKS, PUBLICATIONS AND PRNTNG</option>
+                <option value="D7">BUFFALO MEAT</option>
+                <option value="H5">BULK DRUGS, DRUG INTERMEDIATES</option>
+                <option value="F2">BULK MINERALS AND ORES</option>
+                <option value="S2">CARPET(EXCL. SILK) HANDMADE</option>
+                <option value="B2">CASHEW</option>
+                <option value="B3">CASHEW NUT SHELL LIQUID</option>
+                <option value="C2">CASTOR OIL</option>
+                <option value="J5">CERAMICS AND ALLIED PRODUCTS</option>
+                <option value="D2">CEREAL PREPARATIONS</option>
+                <option value="J4">CMNT, CLINKR AND ASBSTOS CMNT</option>
+                <option value="F1">COAL,COKE AND BRIQUITTES ETC</option>
+                <option value="D3">COCOA PRODUCTS</option>
+                <option value="A2">COFFEE</option>
+                <option value="R2">COIR AND COIR MANUFACTURES</option>
+                <option value="O9">COMPUTER HARDWARE, PERIPHERALS</option>
+                <option value="P1">CONSUMER ELECTRONICS</option>
+                <option value="L6">COPPER AND PRDCTS MADE OF COPR</option>
+                <option value="I5">COSMETICS AND TOILETRIES</option>
+                <option value="P8">COTTON FABRICS, MADEUPS ETC.</option>
+                <option value="S4">COTTON RAW INCLD. WASTE</option>
+                <option value="P7">COTTON YARN</option>
+                <option value="N3">CRANES, LIFTS AND WINCHES</option>
+                <option value="E2">DAIRY PRODUCTS</option>
+                <option value="H8">DRUG FORMULATIONS, BIOLOGICALS</option>
+                <option value="H6">DYE INTERMEDIATES</option>
+                <option value="H7">DYES</option>
+                <option value="N4">ELECTRIC MACHINERY AND EQUIPME</option>
+                <option value="M4">ELECTRODES</option>
+                <option value="P2">ELECTRONICS COMPONENTS</option>
+                <option value="P3">ELECTRONICS INSTRUMENTS</option>
+                <option value="I6">ESSENTIAL OILS</option>
+                <option value="H2">FERTILEZERS CRUDE</option>
+                <option value="H3">FERTILEZERS MANUFACTURED</option>
+                <option value="F8">FINISHED LEATHER</option>
+                <option value="R8">FLOOR CVRNG OF JUTE</option>
+                <option value="E4">FLORICLTR PRODUCTS</option>
+                <option value="G2">FOOTWEAR OF LEATHER</option>
+                <option value="J1">FOOTWEAR OF RUBBER/CANVAS ETC.</option>
+                <option value="C7">FRESH FRUITS</option>
+                <option value="C8">FRESH VEGETABLES</option>
+                <option value="C6">FRUITS / VEGETABLE SEEDS</option>
+                <option value="J6">GLASS AND GLASSWARE</option>
+                <option value="G6">GOLD</option>
+                <option value="G9">GOLD AND OTH PRECS METL JWLERY</option>
+                <option value="F3">GRANIT, NATRL STONE AND PRODCT</option>
+                <option value="J3">GRAPHITE, EXPLSIVS AND ACCESOR</option>
+                <option value="B6">GROUNDNUT</option>
+                <option value="C1">GUERGAM MEAL</option>
+                <option value="S1">HANDCRFS(EXCL.HANDMADE CRPTS)</option>
+                <option value="R3">HANDLOOM PRODUCTS</option>
+                <option value="M6">HND TOOL, CTTNG TOOL OF METALS</option>
+                <option value="K5">HUMAN HAIR, PRODUCTS THEREO</option>
+                <option value="N5">IC ENGINES AND PARTS</option>
+                <option value="N6">INDL. MACHNRY FOR DAIRY ETC</option>
+                <option value="I2">INORGANIC CHEMICALS</option>
+                <option value="L3">IRON AND STEEL</option>
+                <option value="E8">IRON ORE</option>
+                <option value="R7">JUTE HESSIAN</option>
+                <option value="R6">JUTE YARN</option>
+                <option value="R5">JUTE, RAW</option>
+                <option value="L7">LEAD AND PRODUCTS MADE OF LED</option>
+                <option value="G3">LEATHER FOOTWEAR COMPONENT</option>
+                <option value="G1">LEATHER GARMENTS</option>
+                <option value="F9">LEATHER GOODS</option>
+                <option value="M7">MACHINE TOOLS</option>
+                <option value="P6">MANMADE STAPLE FIBRE</option>
+                <option value="Q3">MANMADE YARN,FABRICS,MADEUPS</option>
+                <option value="E7">MARINE PRODUCTS</option>
+                <option value="M8">MEDICAL AND SCIENTIFIC INSTRUM</option>
+                <option value="E9">MICA</option>
+                <option value="D4">MILLED PRODUCTS</option>
+                <option value="D5">MISC PROCESSED ITEMS</option>
+                <option value="C5">MOLLASES</option>
+                <option value="O5">MOTOR VEHICLE/CARS</option>
+                <option value="K6">MOULDED AND EXTRUDED GOODS</option>
+                <option value="Q2">NATRL SILK YARN,FABRICS,MADEUP</option>
+                <option value="E5">NATURAL RUBBER</option>
+                <option value="J8">NEWSPRINT</option>
+                <option value="L8">NICKEL, PRODUCT MADE OF NICKEL</option>
+                <option value="B5">NIGER SEEDS</option>
+                <option value="N8">NUCLER REACTR, INDL BOILR, PRT</option>
+                <option value="M9">OFFICE EQUIPMENTS</option>
+                <option value="B9">OIL MEALS</option>
+                <option value="K4">OPTICAL ITEMS (INCL.LENS ETC)</option>
+                <option value="I3">ORGANIC CHEMICALS</option>
+                <option value="M2">OTH NON FEROUS METAL AND PRODC</option>
+                <option value="P9">OTH TXTL YRN, FBRIC MDUP ARTCL</option>
+                <option value="A6">OTHER CEREALS</option>
+                <option value="ZZ">OTHER COMMODITIES</option>
+                <option value="N9">OTHER CONSTRUCTION MACHINERY</option>
+                <option value="F6">OTHER CRUDE MINERALS</option>
+                <option value="R9">OTHER JUTE MANUFACTURES</option>
+                <option value="D9">OTHER MEAT</option>
+                <option value="O1">OTHER MISC. ENGINEERING ITEMS</option>
+                <option value="I4">OTHER MISCELLAENIOUS CHEMICALS</option>
+                <option value="B7">OTHER OIL SEEDS</option>
+                <option value="L2">OTHER PLASTIC ITEMS</option>
+                <option value="G8">OTHER PRECIOUS AND BASE METALS</option>
+                <option value="K2">OTHER WOOD AND WOOD PRODUCTS</option>
+                <option value="I9">OTHR RUBBER PRODCT EXCPT FOOTW</option>
+                <option value="K7">PACKAGING MATERIALS</option>
+                <option value="J2">PAINT, VARNISH AND ALLID PRODC</option>
+                <option value="J9">PAPER, PAPER BOARD AND PRODUCT</option>
+                <option value="G5">PEARL, PRECS, SEMIPRECS STONES</option>
+                <option value="S6">PETROLEUM PRODUCTS</option>
+                <option value="S5">PETROLEUM: CRUDE</option>
+                <option value="K9">PLASTC SHT, FILM, PLTS ETC</option>
+                <option value="K8">PLASTIC RAW MATERIALS</option>
+                <option value="K1">PLYWOOD AND ALLIED PRODUCTS</option>
+                <option value="E3">POULTRY PRODUCTS</option>
+                <option value="O2">PRIME MICA AND MICA PRODUCTS</option>
+                <option value="D1">PROCESSED FRUITS AND JUICES</option>
+                <option value="E1">PROCESSED MEAT</option>
+                <option value="F4">PROCESSED MINERALS</option>
+                <option value="C9">PROCESSED VEGETABLES</option>
+                <option value="L4">PRODUCTS OF IRON AND STEEL</option>
+                <option value="P5">PROJECT GOODS</option>
+                <option value="K3">PULP AND WASTE PAPER</option>
+                <option value="A7">PULSES</option>
+                <option value="O3">PUMPS OF ALL TYPES</option>
+                <option value="O6">RAILWY TRNSPRT EQUIPMNTS, PRTS</option>
+                <option value="F7">RAW HIDES AND SKINS</option>
+                <option value="I7">RESIDUL CHEMICL AND ALLED PROD</option>
+                <option value="A3">RICE -BASMOTI</option>
+                <option value="A4">RICE(OTHER THAN BASMOTI)</option>
+                <option value="Q6">RMG COTTON INCL ACCESSORIES</option>
+                <option value="Q8">RMG MANMADE FIBRES</option>
+                <option value="R1">RMG OF OTHR TEXTLE MATRL</option>
+                <option value="Q7">RMG SILK</option>
+                <option value="Q9">RMG WOOL</option>
+                <option value="G4">SADDLERY AND HARNESS</option>
+                <option value="B4">SESAME SEEDS</option>
+                <option value="D8">SHEEP/GOAT MEAT</option>
+                <option value="C3">SHELLAC</option>
+                <option value="O7">SHIP, BOAT AND FLOATING STRUCT</option>
+                <option value="S3">SILK CARPET</option>
+                <option value="R4">SILK WASTE</option>
+                <option value="Q1">SILK,RAW</option>
+                <option value="G7">SILVER</option>
+                <option value="B1">SPICES</option>
+                <option value="H1">SPORTS GOODS</option>
+                <option value="L1">STATIONRY/OFFCE, SCHOOL SUPPLY</option>
+                <option value="C4">SUGAR</option>
+                <option value="F5">SULPHER, UNROASTED IRON PYRITE</option>
+                <option value="I1">SURGICALS</option>
+                <option value="A1">TEA</option>
+                <option value="P4">TELECOM INSTRUMENTS</option>
+                <option value="L9">TIN AND PRODUCTS MADE OF TIN</option>
+                <option value="A9">TOBACCO MANUFACTURED</option>
+                <option value="A8">TOBACCO UNMANUFACTURED</option>
+                <option value="O8">TWO AND THREE WHEELERS</option>
+                <option value="B8">VEGETABLE OILS</option>
+                <option value="A5">WHEAT</option>
+                <option value="Q5">WOLLEN YARN,FABRICS,MADEUPSETC</option>
+                <option value="Q4">WOOL, RAW</option>
+                <option value="M1">ZINC AND PRODUCTS MADE OF ZINC</option>
+                              
+        
+      </select>
+    </div>
+    <div class="col-sm-12 col-md-3 col-lg-3">
+      <label class="mt-2">
+        <b>Values&nbsp;in: </b>
+      </label> &nbsp;
+      <select class="form-select" id="ddReportVal" wire:model="ddReportVal" name="ddReportVal"  required>
+                <option value="2">US $ Million </option>
+        <option value="1">₹ Crore</option>       
+        <option value="3">Quantity</option>
+        <option value="4">₹/Unit</option>
+        <option value="5">US$/ Unit</option>
+                $ddReportVal
+
+
+        
+      </select>
+    </div>
+    <!-- <div class="col-md-1" style="display: flex;">
+        <button type="submit" class="btn" style="background: #29d; color: #fff;">Submit</button>
+        
+        </div> -->
+    <!-- <div class="col-md-3 text-right">
+      <button type="button" class="btn btn-primary mb-1" id="excel" data-kt-menu-trigger="click" data-kt-menu-placement="bottom-end">Excel</button>
+      <button class="btn btn-primary mb-1 mr-0" type="button" onclick="window.print()">Print</button>
+    </div> -->
+  </div>
+  <div class="row text-center">
+            <div class="col-sm-12" >
+                <br>
+                <center>
+                 <button type="submit" class="btn btn-primary" >Submit</button>
+                </center>
+            </div>
+        </div>
+</form>
+  <br>
+  
+
+
+    </div>
+  </div>
+
+</div>
+
+<script>
+    $(document).ready(function() {
+        $("#excel").click(function() {
+            let table = document.getElementsByTagName("table");
+            console.log(table);
+            debugger;
+            TableToExcel.convert(table[0], {
+                name: `ftspcc-commoditywise-import.xlsx`,
+                sheet: {
+                    name: 'ftspcc-commoditywise-import'
+                }
+            });
+        });
+    });
+</script>
+  <div class="container-fluid" style=" margin-top: auto; background-color: white; color: white; text-align: center;padding-top: 10px; padding-bottom: 10px;">
+    <div class="row">
+      <div class="col-md-12">        
+<button type="button" class="btn btn-link"   id="liveAlertBtn">Data Source</button>
+<button type="button" class="btn btn-link"  id="Metadata">Metadata on DGCI&S</button>
+<button type="button" class="btn btn-link"  id="Ownership">Ownership</button>
+<button type="button" class="btn btn-link"  id="feedback">feedback</button>
+<button type="button" class="btn btn-link"  id="Disclaimer">Disclaimer</button>
+<button type="button" class="btn btn-link"  id="help">help</button>
+<div id="liveAlertPlaceholder"></div>
+<script type="text/javascript">
+const alertPlaceholder = document.getElementById('liveAlertPlaceholder');
+
+const appendAlert = (message, type) => {
+  // Clear any existing alert before adding a new one
+  alertPlaceholder.innerHTML = '';
+
+  const wrapper = document.createElement('div');
+  wrapper.innerHTML = `
+    <div style="background-color: white; color: black;" class="alert alert-${type} alert-dismissible" role="alert">
+      <div style="background-color: white; color: black; text-align: left;">${message}</div>
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  `;
+
+  alertPlaceholder.append(wrapper);
+};
+
+const alertTrigger = document.getElementById('liveAlertBtn');
+if (alertTrigger) {
+  alertTrigger.addEventListener('click', () => {
+    appendAlert('<b>Data Source:</b>&nbsp;DGCI&S, Kolkata (<a href="https://www.dgciskol.gov.in" target="_blank">https://www.dgciskol.gov.in)</a>', 'success');
+  });
+}
+
+
+const alertMetadata = document.getElementById('Metadata')
+if (alertMetadata) {
+  alertMetadata.addEventListener('click', () => {
+    appendAlert('<b>Metadata on DGCI&S:</b>&nbsp;(<a href="https://www.dgciskol.gov.in/writereaddata/Downloads/20251010175904NMDS.pdf" target="_blank">https://www.dgciskol.gov.in/writereaddata/Downloads/20251010175904NMDS.pdf </a>)', 'success')
+  })
+}
+const alertOwnership = document.getElementById('Ownership')
+if (alertOwnership) {
+  alertOwnership.addEventListener('click', () => {
+    appendAlert('<b>Ownership :</b> Website belongs to Department of Commerce. Designed ,Developed & Hosted by National Informatics Centre', 'success')
+  })
+}
+const alertfeedback = document.getElementById('feedback')
+if (alertfeedback) {
+  alertfeedback.addEventListener('click', () => {
+    appendAlert('<b>Feedback/Suggestions:</b> itcell-doc[at]gov[dot]in', 'success')
+  })
+}
+
+const alertDisclaimer = document.getElementById('Disclaimer')
+if (alertDisclaimer) {
+  alertDisclaimer.addEventListener('click', () => {
+    appendAlert('<b>Disclaimer:</b> The data refrenced in the system do not have any legal sanctity and is for general refrence only. The user may like to verify official publications for DGCI&S, Kolkata for any further refrence', 'success')
+  })
+}
+
+const alerthelp = document.getElementById('help')
+const note = `NOTE: 1. India’s Imports/Exports include re-imports/re-exports also.<br><br>
+
+           2. Imports/Exports from unspecified country includes<br>
+
+           (a) Trade transactions where country of origin/consignment/destination is not specified or invalid country codes have been assigned in the customs declaration.<br>
+
+           (b) All re-imported/re-exported transactions which fulfill condition (a) above.<br><br>
+
+DGCIS, Kolkata<br>
+
+Note on SEZ data inclusion in March 09 Brochure:<br>
+
+The merchandise exports/imports through Special Economic Zones (SEZ) of India have been included in the 2008-09 data. The data pertaining to the year 2007-08 given in this publication excludes merchandise exports/imports from SEZ, except SEEPZ SEZ of Mumbai and Monikanchan & Falta SEZ of West Bengal , as the detailed transaction-wise commodity by country data were not received during 2007-08.<br><br>
+
+Transaction-wise non-EDI export data from Delhi Air Cargo for 2008-09 have not yet been received, instead month-wise total value of exports of Rs.14871.84crores during 2008-09 have been supplied by Delhi Air Cargo which has been included in this publication against unspecified commodity/country.
+
+`;
+if (alerthelp) {
+  alerthelp.addEventListener('click', () => {
+    appendAlert(note, 'success')
+  })
+}
+</script>
+      </div>
+      
+    </div>
+  </div>
+  
+  <script >
+    console.warn('Livewire: The published Livewire assets are out of date\n See: https://livewire.laravel.com/docs/installation#publishing-livewires-frontend-assets')
+</script>
+<script src="https://tradestat.commerce.gov.in/vendor/livewire/livewire.min.js?id=0f6341c0"   data-csrf="pprl7Aoi7fuBaz3BAdlZjixGXQlXhhoY3VeBEJbk" data-module-url="https://tradestat.commerce.gov.in/livewire-da76d7be" data-update-uri="https://tradestat.commerce.gov.in/livewire-da76d7be/update" data-navigate-once="true"></script>
+  
+</body>
+</html>
+

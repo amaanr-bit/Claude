@@ -696,8 +696,4 @@ These are leads, not findings: nothing below has been obtained or verified. "Not
 | L16 | Court orders beyond the first 400 UFED results | Indian Kanoon with date-filtered searches (reachable from here) | More cases where police used the tools | IFF cites no case records of tool use |
 | L17 | The ~80 unread Nirbhaya answers in Lok Sabha | sansad.in (I can read them from here) | State-wise CCPWC and forensic tables | Nirbhaya: 0 |
 
-For articles A and B (IFF doesn't cover them):
-- Earlier versions of DGFT's licensing-minutes pages in the Internet Archive, to set beside the current pages. This would show the removed company names directly. Fetch from an Indian connection or open the Archive in a browser; the Archive reset connections from here.
-- Israel's import figures for HS 93 from India in UN Comtrade, as a check on the US$122.97 million.
-- Department of Defence Production export authorisations, if listed publicly, and RTIs to DGFT and DDP.
-- SIPRI's arms-transfers database, comparing Israel's share of Indian imports in 2004–14 and 2014–24.
+Articles A and B: the user already has the obvious routes (DGFT archive comparison, UN Comtrade mirror data, DDP authorisations and RTIs, SIPRI), so they are not listed as new leads.

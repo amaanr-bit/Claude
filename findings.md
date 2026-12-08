@@ -558,11 +558,56 @@ Articles read in full (through a web reader; I did not open IFF's linked Google 
 
 ### D. Inconsistencies within IFF's own articles (from the reader's report; not checked against IFF's documents)
 - IFF-1 says "fifteen listings … spread across eleven tenders", but its table has 11 rows.
-- Different Google Drive links are given in the two articles for the same three documents: the Crime Branch bid, the 108-page RFP and the 20 Mar 2025 MHA order.
+- Different Google Drive links are given in the two articles for the same three documents (the Crime Branch bid, the 108-page RFP and the 20 Mar 2025 MHA order). Downloaded and compared: the files are byte-identical, so this is not a discrepancy in substance.
 - MediaNama 2020 list of Dwarka-lab tools differs between IFF-1 (UFED, Physical Analyzer, XRY, Oxygen, MOBILedit) and IFF-2 (Cellebrite, MSAB, Oxygen, Compelson).
 
 ### E. IFF documents we could pull for our own files
 IFF links its source documents on Google Drive, including the Crime Branch bid and RFP, the Rohini MSAB bid, specifications and contract, the SFIO contract, the 20 Mar 2025 and 7 Jan 2026 MHA orders, the NIA certificate and specification, and the Oct 2026 NFSU bid. These would cover most of the Task 5 gaps. They are IFF's copies, so cite them as obtained via IFF.
+
+### F. IFF's linked documents: downloaded and checked (8 Dec 2026)
+All 25 Google Drive links downloaded to `docs/iff/`. Three pairs that IFF links differently in its two articles are **byte-identical files** (Crime Branch bid, 108-page RFP, MHA order of 20 Mar 2025), so the two articles point to the same documents; only the links differ. IFF's NIA bid copy is byte-identical to the one you downloaded (`docs/5/GeM-Bidding-8910062.pdf`).
+
+| IFF claim | Checked in IFF's document | Result |
+|---|---|---|
+| Women Safety Division letter, 7 Jan 2026, 422 items, Home Minister's approval | `docs/iff/MHA_WSD_letter_7Jan2026.pdf` p.1: "to convey the approval of the Competent Authority i.e. Hon'ble Union Home Minister for exemption … for procurement of 422 items (Hardware 274; Software 129; Hardware and Software - 19)"; addressed to "Shri C. D. Jadeja, Executive Registrar, National Forensic Sciences University (NFSU)"; signed "(VikasPrasad) Under Secretary"; para 2: "The above order would also be applicable to all the Central Forensic Science Laboratories." | Confirmed |
+| NFSU Oct 2026 bid gives approval date 7 Sep 2026 | `docs/iff/NFSU_bid_14Oct2026.pdf`: "GEM/2026/B/8053471", "Dated: 14-10-2026", "Department Name Women Safety Division", "Mobile Device Forensic Extraction Software (Q2)", "Estimated Bid Value 1500000", approval number 23011/14/2024-WS-III, "Approval Date 07-09-2026", consignee "Delhi Campus, Sector 3 Rohini" | Confirmed |
+| SFIO contract: ₹21,98,350; Cellebrite from Israel | `docs/iff/SFIO_contract_GEMC-511687772082761.pdf`: "Generated Date : 25-Mar-2026"; "Brand : CELLEBRITE / Model: Cellebrite Digital Collector + Cellebrite Inspector Subscription for 3 years / Country Of Origin: Israel"; "Total Order Value (in INR) 2,198,350" | Confirmed |
+| Rohini MSAB contract ₹4,58,72,000 to Themis | `docs/iff/Rohini_contract_GEMC-511687760885839.pdf`: "Generated Date : 06-Nov-2026"; "MSAB XRY PRO"; "Country Of Origin: Sweden"; "Total Order Value (in INR) 45,872,000"; seller "THEMIS FORENSICS PRIVATE LIMITED" | Confirmed |
+| Crime Branch estimate ₹4,18,02,189 | `docs/iff/CrimeBranch_bid_6087335_a1.pdf`: "Dated : 25-03-2025"; "Estimated Bid Value 41802189" | Confirmed |
+
+Scanned documents that I have **not** read yet: the MHA letter of 20 Jan 2026 (1 page), the NIA proprietary article certificate (1 page), the NIA technical specification (2 pages), the Rohini MSAB and Oxygen specifications.
+
+## Novel material (not in the IFF articles, as far as the articles show)
+
+### N1. The 422-item list shows an earlier exemption that lapsed in October 2025
+`docs/iff/MHA_WSD_letter_7Jan2026.pdf`, NFSU's enclosed list ("Approximate Cost", checked by eye):
+- p.12 (Digital Forensics and Multimedia Forensics, hardware): "34 UFED for PC with Chinex Support … 4,800,000 … Exemption was upto Oct 2025, Hence now added in the list"; "35 UFED Touch 3 with Chinex Support and analytics … 5,600,000 … Exemption was upto Oct 2025, Hence now added in the list".
+- p.19 (software): "64 Cellebrite Inseyets Offline 600,00,000 Proposal Submitted in July 2025"; "66 Mobiledit Forensic Tool 1,500,000 … However exemption was there upto October 2025"; "68 Cellebrite Premium 9,100,000 Exemption was upto Oct 2025, Hence now added in the list".
+- NFSU's covering letter refers to an MHA letter "No. 23011/14/2024-WS-III dated 24.11.2025".
+
+### N2. The earlier exemption: same file number, approved by the Home Minister on 15 Oct 2024
+`docs/novel/NFSU_Title4_document_examination.pdf` (from beta.nfsu.ac.in): bid "GEM/2024/B/5558001", "Dated: 29-10-2024", NFSU, "Advance Document Examination System"; "Name of Competent Authority Ministry of Home Affairs"; "Designation of Competent Authority Hon'ble Home Minister"; "CA Approval Number No. 23011/14/2024-WS-III"; "Competent Authority Approval Date 15-10-2024"; "MII Purchase Preference No".
+- So the **same Women Safety Division file** carried a Home Minister exemption from **15 Oct 2024**. The list says the exemption ran to October 2025, which matches the one-year limit in the 2026 letter (the matching is my inference). The tool list covered by the 2024 approval is not in our files.
+- Note: this bid number, 5558001, is close to the number on your list, GEM/2024/B/5555881. It is **not** the same bid.
+
+### N3. NFSU bought mobile/cloud extraction software in June 2024 *with* Make in India preference
+`docs/novel/NFSU_Title1_mobile_cloud_extraction.pdf`: "GEM/2024/B/5077489", "Dated: 21-06-2024", NFSU, "DIGITAL FORENSIC PLATFORM SOFTWARE (Q3)" (title on NFSU's site: "Forensic Analysis Software for Hard Disk, Mobile and Cloud Data Extraction & Analysis"), "MII Purchase Preference Yes". This is before the Oct 2024 exemption, and the same category as the Mar 2026 NFSU bid that was exempted.
+
+### N4. Women Safety Division's remit covers both the Nirbhaya Fund and NFSU
+MHA web page (`docs/novel/MHA_women_safety_division.html`, https://www.mha.gov.in/women-safety-division) lists among the division's work: "Coordination and implementation of projects under Nirbhaya Fund"; "Matters related to the National Forensic Sciences University"; "National Forensic Infrastructure Enhancement Scheme"; "Scheme for Modernization of Forensic Capacities". This establishes that the **same division** handles both. It does **not** show that any phone-tool purchase was paid from the Nirbhaya Fund. NFSU's own campus building is described in budget documents under a separate line ("strengthening of National Forensic Infrastructure … off campuses of NFSU"), per a search summary I have not checked against the budget PDF.
+
+### N5. NFSU Bhopal ATC (your upload): the Mar 2026 Women Safety Division bid is for a teaching lab, with no brand named
+`docs/5/ATC_PurchaseBhopal.pdf` (21 pp., buyer's ATC for GEM/2026/B/7339828):
+- p.1: "Tender for Mobile Forensics Tool - Comprehensive Academic Lab for Mobile Forensic and Intelligence Solution with Cloud and Chinese Phone support (30 students + 1 instructor Academic license)".
+- p.19, clause 19: "Exemption from Make in India Purchase Preference: As per the No. 23011/14/2024-WS-III dated 07.01.2026 from Women Safety Division, Ministry of Home Affairs".
+- p.18, clause 7: "Minimum Average Annual Turnover of the bidder (For 3 Years): 133 Lac". The GeM bid itself says "15 Lakh (s)". The two figures differ.
+- p.21, Annexure-X: "Make:" and "Model:" are left blank. Features: "Bypass for locked or damaged devices (with lawful access)", "GPU-accelerated password recovery (for PINs, patterns, passcodes)", acquisition from "Chinese phones with customized ROM support".
+- Your copy of the bid (`docs/5/GeM-Bidding-9102262.pdf`) gives bid end "20-03-2026 16:00:00", one hour later than the copy on NFSU's site (15:00). That suggests a later revision.
+
+### N6. Leads that could be obtained from an Indian connection
+- **GeM "View Document" approvals.** Every GeM bid with an exemption carries an approval-document link of the form `bidplus.gem.gov.in/bidding/bid/downloadMseMiiDoc/<id>/<number>.pdf` (seen in a search result for bid 7293674). For the NIA bid this link is "Competent Authority Approval for not opting Make In India Preference : View Document" (p.3). It may hold the approval IFF says it has not seen. Unreachable from here.
+- **The 15 Oct 2024 approval and its item list** (file 23011/14/2024-WS-III): RTI to the MHA Women Safety Division, or the GeM "View Document" link on GEM/2024/B/5558001.
+- **Other NFSU tenders** on beta.nfsu.ac.in (the site is reachable from here) that cite the same file number.
 
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 

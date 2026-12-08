@@ -1,0 +1,1123 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th &amp; 17th January, 2025" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=2093579" /><meta property="og:description" content="Directorate General of Foreign Trade(DGFT), Ministry of Commerce, in partnership with the Ministry of External Affairs (MEA) and other Government Agencies today organized the National Conference on St" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="ubhwufixibyly2yxnjua-f-9a4d7bf40-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"h2","ak.rid":"27a9de49","ak.r":41993,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":49153,"ak.gh":"23.52.43.188","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1796696680","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==vtIhoQYtq6RioKHHmGFN4WaHzm2Q61nuXX2vy8P26Klz9fDcuZLqsjpbyKygVict/NgeoSxkCbXKYuT6Bh6pquuIECctckCW/JSN+pU7at+wXivn4djyVaAko2EBJ1NeTKyVikbLnL4v0TffgiegaczgBR+Y+7aBJDuMKFjQv4TzX/Le9Cu6oGRjI+eTPi/hOPi8LPpy4POAu3w1VS2pmCf/xIr12d/94jwKd34dDGYjgtGS1cBXBIGK/Wh3lf+LQ+2zYps77gaJysLHLi3ymQHTdI8y0cEv5g8YeQOX0/vOT7lBweb1FvZTs+9sApdYfuSAeAhunisrfAUC5Pj62LzbFRHH9klhOxgBKfIsyx1s3Ll4Dt/udp2IvjId+PWc9aDPrwYi8EFIUTOUhkiURQSP3Sc1UCMyd258VE00DBs=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=2093579&amp;reg=3&amp;lang=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="v8zLdApVs2zM0LzVHON2UfP9J1BZm5FUqZ99jGW96uTLZoJOBMrLgFYL0CvRxuLWESZMy+OkhfigjWn8g0e5e9J0XSmGi3RzkLpepDNj5x2m5iAeoawqYnOUXPuftcbzfKp9qdcVPfEqcEM7OHMgSdWF206okzJ4vdPpfvRJjFyZ1/PT9sl4nzZUl7qhrAzN/kdAFZN3yaVqLJMBbAXyf6adjLra2oJa17GpMFemnt85F2KDFZMy6k70YoRVqznSLbeXkmAIHa+r3Obgb9Xk40oOP2M=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="2093579" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Commerce & Industry
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"><br/>The Second edition of the NCSTC, in its new format, held in Bengaluru, focusing on India’s Strategic Trade Control System and International Best Practices</span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              16 JAN 2025 8:30PM by PIB Bengaluru
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Directorate General of Foreign Trade(DGFT), Ministry of Commerce, in partnership with the Ministry of External Affairs (MEA) and other Government Agencies today organized the National Conference on Strategic Trade Controls (NCSTC) 2025 focusing on India&#39;s Strategic Trade Control [related to Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) and Export Controls] system and its International Best Practices, for ensuring compliance related to the export of dual-use (industrial and military) goods, software and technologies. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The second edition of this conference in its new format, unlike the NCSTC held in New Delhi last year, is a two days&rsquo; event and has been organized by DGFT with larger international participation, and wider involvement of various organizations of Government of India, Industry stakeholders across the relevant sectors, Academia &amp; Research Institutions. NCSTC 2025 has sectoral sessions focusing on specific sectors such as Electronics/IT, Biotechnology, Chemicals, Aerospace, Defence and also focuses on compliance by the Industry and the academia and research Institutes. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">As part of India&rsquo;s Strategic Trade Control system and in consonance with the relevant control lists, guidelines and provisions of the international conventions, mechanisms and regimes, India regulates the exports of dual use items, nuclear related items, and military items, including software and technology under the &nbsp;&nbsp;list, which is notified by DGFT under the Foreign Trade Policy. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Conference, which was attended by more than 550 participants from the Government, Industry and foreign delegations, on the first day will be witnessing the engagement of Indian Industry on Strategic Trade Control issues with key Government and Industry speakers as well as International experts in the field of Strategic Trade Controls. The conference is expected to be attended by more than 600 participants across 2 days. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Conference focuses on underscoring the importance of effective strategic trade controls, showcasing India&rsquo;s legal and regulatory system in this context, and exchanging best practices and relevant information on strategic trade controls, towards preventing the proliferation of Weapons of Mass Destruction (WMD) and their delivery systems. Further, it will facilitate dialogue between Government authorities and Industry stakeholders, assessing and mitigating emerging risks associated with the export of sensitive goods and technologies, fostering international collaboration, gathering feedback from the Industry, etc. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In his remarks at the opening session, Shri Santosh Sarangi, Director General of Foreign Trade emphasized the importance of India&#39;s export control system in ensuring a robust, transparent process for high-tech exports. With IT-enabled processes, seamless licensing &amp; wide industry outreach, India is ready to lead in the global economy while maintaining strong regulatory oversight. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">During the keynote address of NCSTC by Ambassador Gyorgy Molnar, Head of Secretariat, Wassenaar Arrangement <span style="color:black">(WA) highlighted the role of the organisation in the international non-proliferation architecture on military and related dual-use items, effectiveness of multilateral controls in the current geo-political environment, and relevance of India&rsquo;s participation in this context.</span> </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In her keynote address, Ms. Sarah Roberts, Australia Group (AG) Chair and Assistant Secretary, Australia&rsquo;s DFAT underscored the regime&rsquo;s contribution to non-proliferation framework of dual-use chemicals and biological items, how its work complements the Chemical Weapons Convention and Biological Weapons Convention, and India&rsquo;s important role in the group considering the scale and compliance of Indian industry.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">During the thematic sessions of the Conference, the Government officials provided detailed presentations and highlighted various aspects of India&rsquo;s Strategic Trade Control system, including the legal and regulatory framework, the steps taken to streamline the SCOMET policy and licensing processes, the enforcement mechanism and supply chain compliance programs related to the export of dual-use goods and technologies. Panel discussions in all the Thematic Sessions focused on India&rsquo;s industrial and technological capacity in specific sectors, Industry Experience and Compliance in those sectors and the sessions witnessed sharing of experiences by the key Industry leaders and experts dealing in export of dual-use goods and technologies in these sectors.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">An updated Handbook on India&rsquo;s Strategic Trade Controls prepared by DGFT was also released during the Conference. <span style="background-color:white"><span style="color:black">The handbook provides clarity to the Industry and other stakeholders regarding the relevant laws and regulations of the Government of India. </span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The inaugural session of the Conference was also addressed by Ms. Shubra, Additional DG, DGFT; Ms Arti Agarwal Srinivas, Chief Commissioner, Bengaluru Customs, Smt. Muanpuii Saiawi, Joint Secretary (D&amp;ISA), Ministry of External Affairs;, Sh. Rakesh Kumar, Additional DGFT, Dr. Ajay Sahay, DG &amp; CEO, Federation of Indian Export Organizations among others. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Foreign Trade Policy 2023 recognizes the critical role of India&rsquo;s Strategic Trade Control system and streamlined the policy and procedures related to SCOMET at one place for ease of understanding and compliance by the Industry. The SCOMET policy emphasizes India&rsquo;s Strategic Trade Controls in line with its commitments under multilateral non-proliferation export control regimes and other international conventions. The focus is on streamlining policies to facilitate export of dual-use, high-end goods and technologies while ensuring the regulatory compliances and our security considerations. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The export of dual-use SCOMET items has seen substantial growth in the last few years with the value of the authorisations issued doubling in 2024 compared to 2023. Under SCOMET, authorisations valued 2.8 Billion USD have been issued by DGFT as compared to&nbsp; authorizations worth 1.4 Billion USD issued in 2023.</span></span></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">*****</span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 2093579)</span>
+                <span id="lblViews">Visitor Counter : 1115</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                
+                
+                
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2093579"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2093579"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2093579"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2093579"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2093579"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Commerce & Industry
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            <div style='height:30px;width:100%;'></div>The Second edition of the NCSTC, in its new format, held in Bengaluru, focusing on India’s Strategic Trade Control System and International Best Practices
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          16 JAN 2025 8:30PM by PIB Bengaluru
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Directorate General of Foreign Trade(DGFT), Ministry of Commerce, in partnership with the Ministry of External Affairs (MEA) and other Government Agencies today organized the National Conference on Strategic Trade Controls (NCSTC) 2025 focusing on India&#39;s Strategic Trade Control [related to Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) and Export Controls] system and its International Best Practices, for ensuring compliance related to the export of dual-use (industrial and military) goods, software and technologies. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The second edition of this conference in its new format, unlike the NCSTC held in New Delhi last year, is a two days&rsquo; event and has been organized by DGFT with larger international participation, and wider involvement of various organizations of Government of India, Industry stakeholders across the relevant sectors, Academia &amp; Research Institutions. NCSTC 2025 has sectoral sessions focusing on specific sectors such as Electronics/IT, Biotechnology, Chemicals, Aerospace, Defence and also focuses on compliance by the Industry and the academia and research Institutes. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">As part of India&rsquo;s Strategic Trade Control system and in consonance with the relevant control lists, guidelines and provisions of the international conventions, mechanisms and regimes, India regulates the exports of dual use items, nuclear related items, and military items, including software and technology under the &nbsp;&nbsp;list, which is notified by DGFT under the Foreign Trade Policy. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Conference, which was attended by more than 550 participants from the Government, Industry and foreign delegations, on the first day will be witnessing the engagement of Indian Industry on Strategic Trade Control issues with key Government and Industry speakers as well as International experts in the field of Strategic Trade Controls. The conference is expected to be attended by more than 600 participants across 2 days. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Conference focuses on underscoring the importance of effective strategic trade controls, showcasing India&rsquo;s legal and regulatory system in this context, and exchanging best practices and relevant information on strategic trade controls, towards preventing the proliferation of Weapons of Mass Destruction (WMD) and their delivery systems. Further, it will facilitate dialogue between Government authorities and Industry stakeholders, assessing and mitigating emerging risks associated with the export of sensitive goods and technologies, fostering international collaboration, gathering feedback from the Industry, etc. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In his remarks at the opening session, Shri Santosh Sarangi, Director General of Foreign Trade emphasized the importance of India&#39;s export control system in ensuring a robust, transparent process for high-tech exports. With IT-enabled processes, seamless licensing &amp; wide industry outreach, India is ready to lead in the global economy while maintaining strong regulatory oversight. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">During the keynote address of NCSTC by Ambassador Gyorgy Molnar, Head of Secretariat, Wassenaar Arrangement <span style="color:black">(WA) highlighted the role of the organisation in the international non-proliferation architecture on military and related dual-use items, effectiveness of multilateral controls in the current geo-political environment, and relevance of India&rsquo;s participation in this context.</span> </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In her keynote address, Ms. Sarah Roberts, Australia Group (AG) Chair and Assistant Secretary, Australia&rsquo;s DFAT underscored the regime&rsquo;s contribution to non-proliferation framework of dual-use chemicals and biological items, how its work complements the Chemical Weapons Convention and Biological Weapons Convention, and India&rsquo;s important role in the group considering the scale and compliance of Indian industry.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">During the thematic sessions of the Conference, the Government officials provided detailed presentations and highlighted various aspects of India&rsquo;s Strategic Trade Control system, including the legal and regulatory framework, the steps taken to streamline the SCOMET policy and licensing processes, the enforcement mechanism and supply chain compliance programs related to the export of dual-use goods and technologies. Panel discussions in all the Thematic Sessions focused on India&rsquo;s industrial and technological capacity in specific sectors, Industry Experience and Compliance in those sectors and the sessions witnessed sharing of experiences by the key Industry leaders and experts dealing in export of dual-use goods and technologies in these sectors.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">An updated Handbook on India&rsquo;s Strategic Trade Controls prepared by DGFT was also released during the Conference. <span style="background-color:white"><span style="color:black">The handbook provides clarity to the Industry and other stakeholders regarding the relevant laws and regulations of the Government of India. </span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The inaugural session of the Conference was also addressed by Ms. Shubra, Additional DG, DGFT; Ms Arti Agarwal Srinivas, Chief Commissioner, Bengaluru Customs, Smt. Muanpuii Saiawi, Joint Secretary (D&amp;ISA), Ministry of External Affairs;, Sh. Rakesh Kumar, Additional DGFT, Dr. Ajay Sahay, DG &amp; CEO, Federation of Indian Export Organizations among others. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Foreign Trade Policy 2023 recognizes the critical role of India&rsquo;s Strategic Trade Control system and streamlined the policy and procedures related to SCOMET at one place for ease of understanding and compliance by the Industry. The SCOMET policy emphasizes India&rsquo;s Strategic Trade Controls in line with its commitments under multilateral non-proliferation export control regimes and other international conventions. The focus is on streamlining policies to facilitate export of dual-use, high-end goods and technologies while ensuring the regulatory compliances and our security considerations. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The export of dual-use SCOMET items has seen substantial growth in the last few years with the value of the authorisations issued doubling in 2024 compared to 2023. Under SCOMET, authorisations valued 2.8 Billion USD have been issued by DGFT as compared to&nbsp; authorizations worth 1.4 Billion USD issued in 2023.</span></span></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">*****</span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 2093579)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579&text=DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579&title=DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579&text=DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2093579&title=DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th & 17th January, 2025&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="DGFT organizes National Conference on Strategic Trade Controls (NCSTC), 2025 at Bengaluru on 16th &amp; 17th January, 2025" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" value="&lt;br/>The Second edition of the NCSTC, in its new format, held in Bengaluru, focusing on India’s Strategic Trade Control System and International Best Practices" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Directorate General of Foreign Trade(DGFT), Ministry of Commerce, in partnership with the Ministry of External Affairs (MEA) and other Government Agencies today organized the National Conference on Strategic Trade Controls (NCSTC) 2025 focusing on India&amp;#39;s Strategic Trade Control [related to Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) and Export Controls] system and its International Best Practices, for ensuring compliance related to the export of dual-use (industrial and military) goods, software and technologies. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The second edition of this conference in its new format, unlike the NCSTC held in New Delhi last year, is a two days&amp;rsquo; event and has been organized by DGFT with larger international participation, and wider involvement of various organizations of Government of India, Industry stakeholders across the relevant sectors, Academia &amp;amp; Research Institutions. NCSTC 2025 has sectoral sessions focusing on specific sectors such as Electronics/IT, Biotechnology, Chemicals, Aerospace, Defence and also focuses on compliance by the Industry and the academia and research Institutes. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>As part of India&amp;rsquo;s Strategic Trade Control system and in consonance with the relevant control lists, guidelines and provisions of the international conventions, mechanisms and regimes, India regulates the exports of dual use items, nuclear related items, and military items, including software and technology under the &amp;nbsp;&amp;nbsp;list, which is notified by DGFT under the Foreign Trade Policy. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Conference, which was attended by more than 550 participants from the Government, Industry and foreign delegations, on the first day will be witnessing the engagement of Indian Industry on Strategic Trade Control issues with key Government and Industry speakers as well as International experts in the field of Strategic Trade Controls. The conference is expected to be attended by more than 600 participants across 2 days. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Conference focuses on underscoring the importance of effective strategic trade controls, showcasing India&amp;rsquo;s legal and regulatory system in this context, and exchanging best practices and relevant information on strategic trade controls, towards preventing the proliferation of Weapons of Mass Destruction (WMD) and their delivery systems. Further, it will facilitate dialogue between Government authorities and Industry stakeholders, assessing and mitigating emerging risks associated with the export of sensitive goods and technologies, fostering international collaboration, gathering feedback from the Industry, etc. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In his remarks at the opening session, Shri Santosh Sarangi, Director General of Foreign Trade emphasized the importance of India&amp;#39;s export control system in ensuring a robust, transparent process for high-tech exports. With IT-enabled processes, seamless licensing &amp;amp; wide industry outreach, India is ready to lead in the global economy while maintaining strong regulatory oversight. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>During the keynote address of NCSTC by Ambassador Gyorgy Molnar, Head of Secretariat, Wassenaar Arrangement &lt;span style=&quot;color:black&quot;>(WA) highlighted the role of the organisation in the international non-proliferation architecture on military and related dual-use items, effectiveness of multilateral controls in the current geo-political environment, and relevance of India&amp;rsquo;s participation in this context.&lt;/span> &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In her keynote address, Ms. Sarah Roberts, Australia Group (AG) Chair and Assistant Secretary, Australia&amp;rsquo;s DFAT underscored the regime&amp;rsquo;s contribution to non-proliferation framework of dual-use chemicals and biological items, how its work complements the Chemical Weapons Convention and Biological Weapons Convention, and India&amp;rsquo;s important role in the group considering the scale and compliance of Indian industry.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>During the thematic sessions of the Conference, the Government officials provided detailed presentations and highlighted various aspects of India&amp;rsquo;s Strategic Trade Control system, including the legal and regulatory framework, the steps taken to streamline the SCOMET policy and licensing processes, the enforcement mechanism and supply chain compliance programs related to the export of dual-use goods and technologies. Panel discussions in all the Thematic Sessions focused on India&amp;rsquo;s industrial and technological capacity in specific sectors, Industry Experience and Compliance in those sectors and the sessions witnessed sharing of experiences by the key Industry leaders and experts dealing in export of dual-use goods and technologies in these sectors.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>An updated Handbook on India&amp;rsquo;s Strategic Trade Controls prepared by DGFT was also released during the Conference. &lt;span style=&quot;background-color:white&quot;>&lt;span style=&quot;color:black&quot;>The handbook provides clarity to the Industry and other stakeholders regarding the relevant laws and regulations of the Government of India. &lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The inaugural session of the Conference was also addressed by Ms. Shubra, Additional DG, DGFT; Ms Arti Agarwal Srinivas, Chief Commissioner, Bengaluru Customs, Smt. Muanpuii Saiawi, Joint Secretary (D&amp;amp;ISA), Ministry of External Affairs;, Sh. Rakesh Kumar, Additional DGFT, Dr. Ajay Sahay, DG &amp;amp; CEO, Federation of Indian Export Organizations among others. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Foreign Trade Policy 2023 recognizes the critical role of India&amp;rsquo;s Strategic Trade Control system and streamlined the policy and procedures related to SCOMET at one place for ease of understanding and compliance by the Industry. The SCOMET policy emphasizes India&amp;rsquo;s Strategic Trade Controls in line with its commitments under multilateral non-proliferation export control regimes and other international conventions. The focus is on streamlining policies to facilitate export of dual-use, high-end goods and technologies while ensuring the regulatory compliances and our security considerations. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The export of dual-use SCOMET items has seen substantial growth in the last few years with the value of the authorisations issued doubling in 2024 compared to 2023. Under SCOMET, authorisations valued 2.8 Billion USD have been issued by DGFT as compared to&amp;nbsp; authorizations worth 1.4 Billion USD issued in 2023.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>*****&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="Y0IA-kJgi34Jv8-ODnN6IW8q7Wyczt_kx31M_E9W5pyO_9ha_2T0el9Q4iB5KtBpPbd_wJxuun9Uc3yaJAE9eYA1tt_yC7LiKQx9Bc_JavzBsmgsy8HP-A=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

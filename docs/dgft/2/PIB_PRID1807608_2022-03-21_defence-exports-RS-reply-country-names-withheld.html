@@ -1,0 +1,1326 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="Defence Exports" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1807608" /><meta property="og:description" content="Many reforms/steps have been taken up by the Government to boost Defence exports and enhance ease of doing business in recent times. These are as follows:
+
+
+	Special Chemicals, Organisms, Materials" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="ubhwueaxibyly2yxnedq-f-a45661d7d-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":18,"ak.ipv":4,"ak.proto":"h2","ak.rid":"27a51c22","ak.r":41993,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":16384,"ak.gh":"23.52.43.188","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1796696327","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==aB81yvW75HMNbyN+bEuqCHfBir9y3GoqapXiL6ddz8tVxcrcXAOQcaz6LAjvSR6TlAG5TppaGcnEr1I6h6XDNgKmDOYqXHVWLJ901uiOgt6V7LuzRCdeThJRqEYjvakpjPozFrCJNT7eoy7byZi1+OXIOtP/T1G9tE6TTTR50HLvShqxQsFS3yAObp3KQRa9N6cX/y5JjoW9nUpqbmuyIrfVYTSo8L+nxgHs8c/UwVRPgYVk1huYwbL2jmrjFoYqcXzdbvJbCSR2TgwsnDbD+xDQcYf8cKHEIre9+VbxuFiSl6J8HP4IJitLTwgE/qUr3Kw56fnNNIKLkvStsUUVVn/jlsq+0HhIzHJNTUv3Uy9xDUG3EVr32VppIz/j9sH2IjfB5daiS2ghSqp+PZBvbcKYWMOGkcqcOPZ/CBffX10=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1807608&amp;reg=3&amp;lang=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="snIe4aA5RQ2zIKpygyOQTYxHsVcXGkImplI0L3u2uoE2PCYZFmsdnxFQvZMXK9qu/fMmfhvk6GstSG0vXAEib7PGvwzAbvBfHQg2W3/ABA3xP8N0FZ/Ghi6WytBODjXj/W+9VRUYNczL4iXVwVHBpAbu54p2Pkf5O8blIAEuw9k0EDqPMIi+0NykXhln/zcC7VC4GxhpE1mU9CmzBlwRLuw2Mz1LjqF7NQTtxIc/uwHXxO13Dma+qoY1N4UMjGrV43kQPmG7kSOtAPlrw3aTQAW69WA=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1807608" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Defence
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        Defence Exports
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              21 MAR 2022 2:42PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Many reforms/steps have been taken up by the Government to boost Defence exports and enhance ease of doing business in recent times. These are as follows:</span></span></p>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) Category 6 titled &ldquo;Munitions List&rdquo; that was hitherto &ldquo;Reserved&rdquo; has been populated and Military Stores list notified vide Notification No.115(RE-2013)/2009-2014 dated 13th March 2015 stands rescinded. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Director General of Foreign Trade (DGFT) vide Public Notice No. 4/2015-20 dated 24th April, 2017 has delegated its authority and notified Department of Defence Production(DDP) as the Licensing Authority for export items in Category 6 of SCOMET. The export of items specified in Category 6 (Munitions List) except those covered under Notes 2 &amp; 3 of Commodity Identification Note (CIN) of the SCOMET is now governed by the Standard Operating Procedure issued by the Department of Defence Production (DDP), Ministry of Defence. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Standard Operating Procedure (SOP) for the export of munitions list items have been simplified and placed on the website of the DDP. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A completely end-to-end online portal for receiving and processing export authorisation permission has been developed. The applications submitted on this portal are digitally signed and the authorisation are also issued digitally, at faster pace. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In repeat orders of same product to the same entity, consultation process has been done away with and permission is issued immediately. For the repeat order of same product to different entity, the consultation earlier done with all stakeholders is now limited only with MEA.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In Intra-Company business (which is especially relevant for outsourcing of work by defence related parent company abroad to its subsidiary in India), the earlier requirement of getting End User Certificate (EUC) from the Government of importing country has been done away with and &lsquo;Buying&rsquo; Company is authorized to issue the EUC.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The requirement of Government signed EUC in cases of providing engineering services (ToT related to Munitions List) to Wassenaar Arrangement (WA) Countries has been dispensed with. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Legitimate export of systems/platforms for civil end use to WA Member countries is considered subject to submission of EUC or import certificate or equivalent document issued by the Government of importing country.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The legitimate export of the parts and components of small arms and body armour for civil use are now being permitted after prior consultation with MEA.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">For export of items for exhibition purposes, the requirement of consultation with stakeholders has been done away with (except for select countries).</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Powers have been delegated to DRDO and CMDs of DPSUs for exploring export opportunities and participation in global tenders. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">New simplified End User Certificate Format for Parts &amp; Components has been provided in SOP.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Validity of Export Authorization for export of parts &amp; components has been increased from 02 years to date of completion of order/component whichever is later.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A new provision for re-exporting parts and components for undertaking repair or rework to provide replacement for a component under warranty obligation is inserted in the SOP as a sub-classification of repeat orders.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">MHA vide Notification dated 1.11.2018 has delegated its powers to Department of Defence of Production to issue export license under Arms Rules 2016 in Form X-A, for parts &amp; components of small arms. With this the Department of Defence Production becomes the single point of contact for exporter for export of parts and components of Small Arms &amp; Ammunitions. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has notified the Open General Export License (OGEL) -&nbsp; one time export license, which permits the industry to export specified items to specified destinations, enumerated in the OGEL, without seeking export authorisation during the validity of the OGEL. OGEL has been integrated with end to end online Portal.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Scheme for Promotion of Defence Exports has been notified to provide an opportunity to the prospective exporters an option to get their product certified by the Govt. and provides access to the testing infrastructure of Ministry of Defence for initial validation of the product and its subsequent field trials. The certificate can be produced by the prospective exporter for marketing their products suitably in the global market. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A separate Cell has been formed in the Department of Defence Production to co-ordinate and follow up on export related action including enquiries received from various countries, sharing the leads with private sector &amp; public sector companies and facilitate exports. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In order to boost defence exports, regular webinars are being organized with Friendly Foreign Countries (FFCs) under the aegis of DDP, MoD through Indian Missions abroad and Industry Associations with active participation from Indian Defence Industries. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A Scheme to provide financial support to Defence Attaches for taking up actions for promoting exports of India made defence products both of public and private sector in the countries to which they are attached has been notified.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To enhance functional autonomy, efficiency and unleash new growth potential and innovation in Ordnance Factories, the Government has corporatized 41 Ordnance Factories into seven Defence Public Sector Units (DPSUs), 100% Government owned corporate entity (ies).</span></span></li>
+</ul>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">India is exporting various defence items including major items to different countries all over the world. At present, India is exporting defence items to about 80 Friendly Foreign Countries (FFCs). India is also involved in negotiations to deepen defence ties with FFCs. However, due to strategic reasons, the names of countries cannot be divulged.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">This information was given by Raksha Rajya Mantri Shri Ajay Bhatt in a written reply to Shri Ram Shakal in Rajya Sabha on March 21, 2022.</span></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>ABB/Savvy</strong></span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 1807608)</span>
+                <span id="lblViews">Visitor Counter : 1328</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1807777' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1807835' target="_blank">
+                            Tamil </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1807608"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1807608"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1807608"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1807608"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1807608"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Defence
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            Defence Exports
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          21 MAR 2022 2:42PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Many reforms/steps have been taken up by the Government to boost Defence exports and enhance ease of doing business in recent times. These are as follows:</span></span></p>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) Category 6 titled &ldquo;Munitions List&rdquo; that was hitherto &ldquo;Reserved&rdquo; has been populated and Military Stores list notified vide Notification No.115(RE-2013)/2009-2014 dated 13th March 2015 stands rescinded. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Director General of Foreign Trade (DGFT) vide Public Notice No. 4/2015-20 dated 24th April, 2017 has delegated its authority and notified Department of Defence Production(DDP) as the Licensing Authority for export items in Category 6 of SCOMET. The export of items specified in Category 6 (Munitions List) except those covered under Notes 2 &amp; 3 of Commodity Identification Note (CIN) of the SCOMET is now governed by the Standard Operating Procedure issued by the Department of Defence Production (DDP), Ministry of Defence. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Standard Operating Procedure (SOP) for the export of munitions list items have been simplified and placed on the website of the DDP. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A completely end-to-end online portal for receiving and processing export authorisation permission has been developed. The applications submitted on this portal are digitally signed and the authorisation are also issued digitally, at faster pace. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In repeat orders of same product to the same entity, consultation process has been done away with and permission is issued immediately. For the repeat order of same product to different entity, the consultation earlier done with all stakeholders is now limited only with MEA.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In Intra-Company business (which is especially relevant for outsourcing of work by defence related parent company abroad to its subsidiary in India), the earlier requirement of getting End User Certificate (EUC) from the Government of importing country has been done away with and &lsquo;Buying&rsquo; Company is authorized to issue the EUC.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The requirement of Government signed EUC in cases of providing engineering services (ToT related to Munitions List) to Wassenaar Arrangement (WA) Countries has been dispensed with. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Legitimate export of systems/platforms for civil end use to WA Member countries is considered subject to submission of EUC or import certificate or equivalent document issued by the Government of importing country.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The legitimate export of the parts and components of small arms and body armour for civil use are now being permitted after prior consultation with MEA.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">For export of items for exhibition purposes, the requirement of consultation with stakeholders has been done away with (except for select countries).</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Powers have been delegated to DRDO and CMDs of DPSUs for exploring export opportunities and participation in global tenders. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">New simplified End User Certificate Format for Parts &amp; Components has been provided in SOP.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Validity of Export Authorization for export of parts &amp; components has been increased from 02 years to date of completion of order/component whichever is later.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A new provision for re-exporting parts and components for undertaking repair or rework to provide replacement for a component under warranty obligation is inserted in the SOP as a sub-classification of repeat orders.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">MHA vide Notification dated 1.11.2018 has delegated its powers to Department of Defence of Production to issue export license under Arms Rules 2016 in Form X-A, for parts &amp; components of small arms. With this the Department of Defence Production becomes the single point of contact for exporter for export of parts and components of Small Arms &amp; Ammunitions. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has notified the Open General Export License (OGEL) -&nbsp; one time export license, which permits the industry to export specified items to specified destinations, enumerated in the OGEL, without seeking export authorisation during the validity of the OGEL. OGEL has been integrated with end to end online Portal.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Scheme for Promotion of Defence Exports has been notified to provide an opportunity to the prospective exporters an option to get their product certified by the Govt. and provides access to the testing infrastructure of Ministry of Defence for initial validation of the product and its subsequent field trials. The certificate can be produced by the prospective exporter for marketing their products suitably in the global market. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A separate Cell has been formed in the Department of Defence Production to co-ordinate and follow up on export related action including enquiries received from various countries, sharing the leads with private sector &amp; public sector companies and facilitate exports. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In order to boost defence exports, regular webinars are being organized with Friendly Foreign Countries (FFCs) under the aegis of DDP, MoD through Indian Missions abroad and Industry Associations with active participation from Indian Defence Industries. </span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">A Scheme to provide financial support to Defence Attaches for taking up actions for promoting exports of India made defence products both of public and private sector in the countries to which they are attached has been notified.</span></span></li>
+</ul>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To enhance functional autonomy, efficiency and unleash new growth potential and innovation in Ordnance Factories, the Government has corporatized 41 Ordnance Factories into seven Defence Public Sector Units (DPSUs), 100% Government owned corporate entity (ies).</span></span></li>
+</ul>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">India is exporting various defence items including major items to different countries all over the world. At present, India is exporting defence items to about 80 Friendly Foreign Countries (FFCs). India is also involved in negotiations to deepen defence ties with FFCs. However, due to strategic reasons, the names of countries cannot be divulged.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">This information was given by Raksha Rajya Mantri Shri Ajay Bhatt in a written reply to Shri Ram Shakal in Rajya Sabha on March 21, 2022.</span></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>ABB/Savvy</strong></span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 1807608)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608&text=Defence Exports' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Defence Exports&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608&title=Defence Exports&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608&text=Defence Exports' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Defence Exports&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1807608&title=Defence Exports&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="Defence Exports" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Many reforms/steps have been taken up by the Government to boost Defence exports and enhance ease of doing business in recent times. These are as follows:&lt;/span>&lt;/span>&lt;/p>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) Category 6 titled &amp;ldquo;Munitions List&amp;rdquo; that was hitherto &amp;ldquo;Reserved&amp;rdquo; has been populated and Military Stores list notified vide Notification No.115(RE-2013)/2009-2014 dated 13th March 2015 stands rescinded. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Director General of Foreign Trade (DGFT) vide Public Notice No. 4/2015-20 dated 24th April, 2017 has delegated its authority and notified Department of Defence Production(DDP) as the Licensing Authority for export items in Category 6 of SCOMET. The export of items specified in Category 6 (Munitions List) except those covered under Notes 2 &amp;amp; 3 of Commodity Identification Note (CIN) of the SCOMET is now governed by the Standard Operating Procedure issued by the Department of Defence Production (DDP), Ministry of Defence. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Standard Operating Procedure (SOP) for the export of munitions list items have been simplified and placed on the website of the DDP. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>A completely end-to-end online portal for receiving and processing export authorisation permission has been developed. The applications submitted on this portal are digitally signed and the authorisation are also issued digitally, at faster pace. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In repeat orders of same product to the same entity, consultation process has been done away with and permission is issued immediately. For the repeat order of same product to different entity, the consultation earlier done with all stakeholders is now limited only with MEA.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In Intra-Company business (which is especially relevant for outsourcing of work by defence related parent company abroad to its subsidiary in India), the earlier requirement of getting End User Certificate (EUC) from the Government of importing country has been done away with and &amp;lsquo;Buying&amp;rsquo; Company is authorized to issue the EUC.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The requirement of Government signed EUC in cases of providing engineering services (ToT related to Munitions List) to Wassenaar Arrangement (WA) Countries has been dispensed with. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Legitimate export of systems/platforms for civil end use to WA Member countries is considered subject to submission of EUC or import certificate or equivalent document issued by the Government of importing country.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The legitimate export of the parts and components of small arms and body armour for civil use are now being permitted after prior consultation with MEA.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>For export of items for exhibition purposes, the requirement of consultation with stakeholders has been done away with (except for select countries).&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Powers have been delegated to DRDO and CMDs of DPSUs for exploring export opportunities and participation in global tenders. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>New simplified End User Certificate Format for Parts &amp;amp; Components has been provided in SOP.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Validity of Export Authorization for export of parts &amp;amp; components has been increased from 02 years to date of completion of order/component whichever is later.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>A new provision for re-exporting parts and components for undertaking repair or rework to provide replacement for a component under warranty obligation is inserted in the SOP as a sub-classification of repeat orders.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>MHA vide Notification dated 1.11.2018 has delegated its powers to Department of Defence of Production to issue export license under Arms Rules 2016 in Form X-A, for parts &amp;amp; components of small arms. With this the Department of Defence Production becomes the single point of contact for exporter for export of parts and components of Small Arms &amp;amp; Ammunitions. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Government has notified the Open General Export License (OGEL) -&amp;nbsp; one time export license, which permits the industry to export specified items to specified destinations, enumerated in the OGEL, without seeking export authorisation during the validity of the OGEL. OGEL has been integrated with end to end online Portal.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Scheme for Promotion of Defence Exports has been notified to provide an opportunity to the prospective exporters an option to get their product certified by the Govt. and provides access to the testing infrastructure of Ministry of Defence for initial validation of the product and its subsequent field trials. The certificate can be produced by the prospective exporter for marketing their products suitably in the global market. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>A separate Cell has been formed in the Department of Defence Production to co-ordinate and follow up on export related action including enquiries received from various countries, sharing the leads with private sector &amp;amp; public sector companies and facilitate exports. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In order to boost defence exports, regular webinars are being organized with Friendly Foreign Countries (FFCs) under the aegis of DDP, MoD through Indian Missions abroad and Industry Associations with active participation from Indian Defence Industries. &lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>A Scheme to provide financial support to Defence Attaches for taking up actions for promoting exports of India made defence products both of public and private sector in the countries to which they are attached has been notified.&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>To enhance functional autonomy, efficiency and unleash new growth potential and innovation in Ordnance Factories, the Government has corporatized 41 Ordnance Factories into seven Defence Public Sector Units (DPSUs), 100% Government owned corporate entity (ies).&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>India is exporting various defence items including major items to different countries all over the world. At present, India is exporting defence items to about 80 Friendly Foreign Countries (FFCs). India is also involved in negotiations to deepen defence ties with FFCs. However, due to strategic reasons, the names of countries cannot be divulged.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>This information was given by Raksha Rajya Mantri Shri Ajay Bhatt in a written reply to Shri Ram Shakal in Rajya Sabha on March 21, 2022.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>ABB/Savvy&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="D1J5qdM4LKs-i0-3eyvyvKHDL9Xn-fWip_1YmzS-f-3y_r9JJ2JIkiC4eM-UCzXx-POYnw_F-aDlD6lUs_6ItLxOxzctuABAyqD0X-2fLtLN9ULxg2Dq-w=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

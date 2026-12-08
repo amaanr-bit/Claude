@@ -1,0 +1,1322 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="DEFENCE EXPORTS" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1906337" /><meta property="og:description" content="Department of Defence Production issues authorisation for export of Munitions List items covered in Category 6 of Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET). The majo" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="ubhwvzixibyly2yxnd5a-f-05b21b9e8-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"h2","ak.rid":"9d516e7","ak.r":41993,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":16384,"ak.gh":"23.52.43.152","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1796696314","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==1rr7hCphmFF0VwUSJjTkuV69nzvGFZ3kvVJcWg52r5Pz/R4o1nvjq1SdcZC7UTXT+RRibHqKe7pIqBHUcZwkGjvrmMhKWfEDKWPjoVNsigJwFKYkgNCrxEtDBE659e8XBtMty8NG80q3MkmFgG8vObM18XZOkCtKVAoEjpiucfJFs6PyOIj5tbL7/uvpXV/P1hbmnf3CdfjWf7nWmCoPRlBh8dnQ2JixdFoH5Ij0erzu43HSy7kPdWcnDRtm3mcjbUbIfyBBL8EW6ut9iMmDfM55XipGBdIIs8Dp3twRLzatu32TebiDbd/5ZnlNMCi0NL3aS5Jy9t6woKCMjhJJZ8XinqLzxDcePx9I3ItO9YACbYzE9K3jBLQPKsUof8N3AjTeZh3VEb+Zlt2UYtQwGl2A1AOPTsGgRO/uHijUtLY=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1906337&amp;reg=3&amp;lang=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="vz+i4NvUE+vwRZ5qJsaWmI2IoTeyYQByfoWJ4qBQ2b2hECJSC9bpV3dRv6T/pc8q5298jbQ8E2BrDFnZVMH/SDamOCclNHstDGnFXMifEptZPJ84gAFQP87lk0tqeWFzuKHGPR3Aj2M3NlwfZ9P5TlmhrFdaQcsZpGJpphbSDzarlwLHVxEd1daaMiRxX/PXZncTTQ6UEXJH4NZc5BAT/5fSU8Pll6iRcYiN5EVf7v7Ot2jYQj4sAybeNi5EhURsJdRhW9dSCjUra+qLmTb5awzkhkE=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1906337" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Defence
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        DEFENCE EXPORTS
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              13 MAR 2023 2:57PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">Department of Defence Production issues authorisation for export of Munitions List items covered in Category 6 of Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET). The major defence equipment exported during last 05 years include Weapon Simulators, Tear Gas Launcher, Torpedo Loading Mechanism, Alarm Monitoring &amp; Control, Night Vision Monocular &amp; Binocular, Light Weight Torpedo &amp; Fire Control Systems, Armoured Protection Vehicle, Weapons Locating Radar, HF Radio, Coastal Surveillance Radar etc. At present, the exports are being made to more than 80 countries all over the world. Names of the countries cannot be divulged due to strategic reasons. The details of export value during the last five years is as under:</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Rs in crores)</span></span></span></span></p>
+
+<div style="-webkit-text-stroke-width:0px">
+<table border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" style="border-collapse:collapse">
+	<tbody>
+		<tr>
+			<td style="height:31.55pt; text-align:justify; width:81.9pt">&nbsp;</td>
+			<td style="width:63pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2017-18</strong></span></span></span></span></p>
+			</td>
+			<td style="width:59.4pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2018-19</strong></span></span></span></span></p>
+			</td>
+			<td style="width:57.95pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2019-20</strong></span></span></span></span></p>
+			</td>
+			<td style="width:54.55pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2020-21</strong></span></span></span></span></p>
+			</td>
+			<td style="width:58.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2021-22</strong></span></span></span></span></p>
+			</td>
+			<td style="width:85.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2022-23 (till 06.03.2023)</strong></span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:81.9pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">Total Export Value</span></span></span></span></p>
+			</td>
+			<td style="width:63pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">4,682</span></span></span></span></p>
+			</td>
+			<td style="width:59.4pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">10,746</span></span></span></span></p>
+			</td>
+			<td style="width:57.95pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">9,116</span></span></span></span></p>
+			</td>
+			<td style="width:54.55pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">8,435</span></span></span></span></p>
+			</td>
+			<td style="width:58.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">12,815</span></span></span></span></p>
+			</td>
+			<td style="width:85.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">13,399</span></span></span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">Government has taken various steps to improve Indian defence products and make them competitive globally as follows:</span></span></span></span></p>
+
+<p style="margin-left:0.75in; margin-right:0in; text-align:justify">&nbsp;</p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Government has given focus on indigenisation of various defence items to achieve &lsquo;Aatmanirbharta&rsquo;.&nbsp; The indigenised items made from local resources become globally cost competitive and it also facilitates integration of MSMEs in global supply chain.</span></span></span></span><br />
+&nbsp;</p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The new technologies developed by DRDO are transferred to the industries regularly without any fees.&nbsp; Industries have been provided free excess to DRDO patents.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DRDO conducts Niche Technology Demonstrations by engaging industries. This provides a dual benefit by assisting industries with user inputs for product improvement and for self-testing and evaluation of their products in field conditions.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Test facilities of MoD establishment have been opened up to the industries for testing.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To foster innovation and technology development in Defence by engaging Industries including MSMEs, start-ups, Individual Innovators, R&amp;D institutes and Academia, iDEX (innovation for defence excellence) was launched. iDEX provides grants/funding and other support to carry out innovations/R&amp;D. So far, 287 problems have been opened, 345 start-ups have been engaged, 208 contracts have been signed.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Technology Development Fund (TDF) scheme has been launched to encourage participation of public/private industries especially Micro, Small and Medium Enterprises (MSMEs)/start-ups and to promote Self- Reliance in Defence Technology by design and development of technologies, indigenisation of imported systems/components and new systems. This year, TDF grant is enhanced to up to Rs 50 crore per project from Rs 10 crore.</span></span></span></span></p>
+
+<p style="margin-left:1.5in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">This information was given by Raksha Rajya Mantri Shri Ajay Bhatt in a written reply to Shri Tiruchi Siva in Rajya Sabha today.</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;*********</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>ABB/Savvy/Nirmit</strong></span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 1906337)</span>
+                <span id="lblViews">Visitor Counter : 3387</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1906511' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1906395' target="_blank">
+                            Marathi </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1906375' target="_blank">
+                            Tamil </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1906337"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1906337"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1906337"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1906337"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1906337"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Defence
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            DEFENCE EXPORTS
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          13 MAR 2023 2:57PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">Department of Defence Production issues authorisation for export of Munitions List items covered in Category 6 of Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET). The major defence equipment exported during last 05 years include Weapon Simulators, Tear Gas Launcher, Torpedo Loading Mechanism, Alarm Monitoring &amp; Control, Night Vision Monocular &amp; Binocular, Light Weight Torpedo &amp; Fire Control Systems, Armoured Protection Vehicle, Weapons Locating Radar, HF Radio, Coastal Surveillance Radar etc. At present, the exports are being made to more than 80 countries all over the world. Names of the countries cannot be divulged due to strategic reasons. The details of export value during the last five years is as under:</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Rs in crores)</span></span></span></span></p>
+
+<div style="-webkit-text-stroke-width:0px">
+<table border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" style="border-collapse:collapse">
+	<tbody>
+		<tr>
+			<td style="height:31.55pt; text-align:justify; width:81.9pt">&nbsp;</td>
+			<td style="width:63pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2017-18</strong></span></span></span></span></p>
+			</td>
+			<td style="width:59.4pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2018-19</strong></span></span></span></span></p>
+			</td>
+			<td style="width:57.95pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2019-20</strong></span></span></span></span></p>
+			</td>
+			<td style="width:54.55pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2020-21</strong></span></span></span></span></p>
+			</td>
+			<td style="width:58.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2021-22</strong></span></span></span></span></p>
+			</td>
+			<td style="width:85.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>2022-23 (till 06.03.2023)</strong></span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:81.9pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">Total Export Value</span></span></span></span></p>
+			</td>
+			<td style="width:63pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">4,682</span></span></span></span></p>
+			</td>
+			<td style="width:59.4pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">10,746</span></span></span></span></p>
+			</td>
+			<td style="width:57.95pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">9,116</span></span></span></span></p>
+			</td>
+			<td style="width:54.55pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">8,435</span></span></span></span></p>
+			</td>
+			<td style="width:58.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">12,815</span></span></span></span></p>
+			</td>
+			<td style="width:85.5pt">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">13,399</span></span></span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">Government has taken various steps to improve Indian defence products and make them competitive globally as follows:</span></span></span></span></p>
+
+<p style="margin-left:0.75in; margin-right:0in; text-align:justify">&nbsp;</p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Government has given focus on indigenisation of various defence items to achieve &lsquo;Aatmanirbharta&rsquo;.&nbsp; The indigenised items made from local resources become globally cost competitive and it also facilitates integration of MSMEs in global supply chain.</span></span></span></span><br />
+&nbsp;</p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The new technologies developed by DRDO are transferred to the industries regularly without any fees.&nbsp; Industries have been provided free excess to DRDO patents.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DRDO conducts Niche Technology Demonstrations by engaging industries. This provides a dual benefit by assisting industries with user inputs for product improvement and for self-testing and evaluation of their products in field conditions.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Test facilities of MoD establishment have been opened up to the industries for testing.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To foster innovation and technology development in Defence by engaging Industries including MSMEs, start-ups, Individual Innovators, R&amp;D institutes and Academia, iDEX (innovation for defence excellence) was launched. iDEX provides grants/funding and other support to carry out innovations/R&amp;D. So far, 287 problems have been opened, 345 start-ups have been engaged, 208 contracts have been signed.</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:58.5pt; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Technology Development Fund (TDF) scheme has been launched to encourage participation of public/private industries especially Micro, Small and Medium Enterprises (MSMEs)/start-ups and to promote Self- Reliance in Defence Technology by design and development of technologies, indigenisation of imported systems/components and new systems. This year, TDF grant is enhanced to up to Rs 50 crore per project from Rs 10 crore.</span></span></span></span></p>
+
+<p style="margin-left:1.5in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">This information was given by Raksha Rajya Mantri Shri Ajay Bhatt in a written reply to Shri Tiruchi Siva in Rajya Sabha today.</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;*********</span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><strong>ABB/Savvy/Nirmit</strong></span></span></span></span></p>
+
+<p style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff">&nbsp;</span></span></span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 1906337)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337&text=DEFENCE EXPORTS' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DEFENCE EXPORTS&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337&title=DEFENCE EXPORTS&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337&text=DEFENCE EXPORTS' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DEFENCE EXPORTS&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1906337&title=DEFENCE EXPORTS&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="DEFENCE EXPORTS" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>Department of Defence Production issues authorisation for export of Munitions List items covered in Category 6 of Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET). The major defence equipment exported during last 05 years include Weapon Simulators, Tear Gas Launcher, Torpedo Loading Mechanism, Alarm Monitoring &amp;amp; Control, Night Vision Monocular &amp;amp; Binocular, Light Weight Torpedo &amp;amp; Fire Control Systems, Armoured Protection Vehicle, Weapons Locating Radar, HF Radio, Coastal Surveillance Radar etc. At present, the exports are being made to more than 80 countries all over the world. Names of the countries cannot be divulged due to strategic reasons. The details of export value during the last five years is as under:&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (Rs in crores)&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;div style=&quot;-webkit-text-stroke-width:0px&quot;>
+&lt;table border=&quot;1&quot; bordercolor=&quot;#ccc&quot; cellpadding=&quot;5&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse&quot;>
+	&lt;tbody>
+		&lt;tr>
+			&lt;td style=&quot;height:31.55pt; text-align:justify; width:81.9pt&quot;>&amp;nbsp;&lt;/td>
+			&lt;td style=&quot;width:63pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>2017-18&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:59.4pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>2018-19&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:57.95pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>2019-20&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:54.55pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>2020-21&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:58.5pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>2021-22&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:85.5pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>2022-23 (till 06.03.2023)&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td style=&quot;width:81.9pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>Total Export Value&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:63pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>4,682&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:59.4pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>10,746&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:57.95pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>9,116&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:54.55pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>8,435&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:58.5pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>12,815&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:85.5pt&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>13,399&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/tbody>
+&lt;/table>
+&lt;/div>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>Government has taken various steps to improve Indian defence products and make them competitive globally as follows:&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0.75in; margin-right:0in; text-align:justify&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;middot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;The Government has given focus on indigenisation of various defence items to achieve &amp;lsquo;Aatmanirbharta&amp;rsquo;.&amp;nbsp; The indigenised items made from local resources become globally cost competitive and it also facilitates integration of MSMEs in global supply chain.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;br />
+&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;middot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;The new technologies developed by DRDO are transferred to the industries regularly without any fees.&amp;nbsp; Industries have been provided free excess to DRDO patents.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;middot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;DRDO conducts Niche Technology Demonstrations by engaging industries. This provides a dual benefit by assisting industries with user inputs for product improvement and for self-testing and evaluation of their products in field conditions.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;middot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Test facilities of MoD establishment have been opened up to the industries for testing.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;middot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;To foster innovation and technology development in Defence by engaging Industries including MSMEs, start-ups, Individual Innovators, R&amp;amp;D institutes and Academia, iDEX (innovation for defence excellence) was launched. iDEX provides grants/funding and other support to carry out innovations/R&amp;amp;D. So far, 287 problems have been opened, 345 start-ups have been engaged, 208 contracts have been signed.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:58.5pt; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;middot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Technology Development Fund (TDF) scheme has been launched to encourage participation of public/private industries especially Micro, Small and Medium Enterprises (MSMEs)/start-ups and to promote Self- Reliance in Defence Technology by design and development of technologies, indigenisation of imported systems/components and new systems. This year, TDF grant is enhanced to up to Rs 50 crore per project from Rs 10 crore.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:1.5in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>This information was given by Raksha Rajya Mantri Shri Ajay Bhatt in a written reply to Shri Tiruchi Siva in Rajya Sabha today.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;*********&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;strong>ABB/Savvy/Nirmit&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="-ZKs53xZoEqnKrNd8eJPl3rOzxeWOLtiZnkbCdui5B4_PGlVPfqVzBlTsa4kjZ0l3EzbeXclmPkXGpRxvA-UJNIQmfV_8kqH"/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

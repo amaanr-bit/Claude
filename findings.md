@@ -479,8 +479,29 @@ Notes:
 - The status lines still read "Bid Status: Active" and "RA Status: Active" on the day of the screenshots.
 - The pages do not show the bid PDF, the ATC/annexures or any funding source. The contract (behind "View Contract") and the bid document would be needed for scheme, fund and head of account.
 
+### 5b. Bid document for GEM/2026/B/7172473 (`docs/5/GeM-Bidding-8910062.pdf`, 12 pages, read in full; you downloaded it on 8 Dec 2026)
+
+| Fact | Exact quote | Page |
+|---|---|---|
+| Bid number, date | "Bid Number : GEM/2026/B/7172473" / "Dated: 06-02-2026" | 1 |
+| Item, proprietary purchase | "Item Category Software Based Solution for Mobile Phone Forensic and Photo Recognizer (Q2) ( PAC Only )" | 1 |
+| Estimated value | "Estimated Bid Value 49815000" | 2 |
+| Payee | "Beneficiary : ACCOUNT OFFICER National Investigation Agency (NIA), Ministry of Home Affairs … (Pao Nia Hqrs New Delhi)" | 3 |
+| Make in India waiver: Home Minister | "MII Purchase Preference No" … "Name of Competent Authority Shri Amit Shah" … "Designation of Competent Authority Hon'ble Home Minister of India" … "CA Approval Number 232" … "Competent Authority Approval Date 13-08-2025" … "Brief Description of the Approval Granted by Competent Authority As no other Company is manufacturing the software with same name and specifications" | 3 |
+| Proprietary-article (PAC) approval | "Name of Competent Authority Ms Aparna N, IPS" … "Designation of Competent Authority SP(I&O)" … "NIA Hqrs New Delhi" … "CA Approval Number 232" … "2025-08-13" … "As no other Company is manufacturing the product with same name and specifications." | 4 |
+| Brand fixed in the bid | "Make cellebrite" / "Model cellebriteunlockingtoolforunlimitedactionswith1yearsubscriptionlicense" | 5 |
+| Features asked for | "Supported Files/Images 5. Cellebrite UFDR"; "Supported Features 1. Physical Data Analysis for Mobile Phone Data, 11. iOS Passcode Bypass, 13. OEM Cable Kit, 14. Phone connection wizard, 3. Password Recovery features to decrypt the devices" | 6 |
+| Additional specification | "3. CLB Unlocking Tool 4. Unlimited Action 5. Cellebrite 6. Subscription 3 years 7. 3 years" … "12. … cellebrite.com" | 7 |
+| Scope in the buyer's extra terms | "Scope of Work of Cellebrite Premium Tool Software has been uploaded. Bidder must have comply the scope of work and submit the supporting documents." The uploaded scope-of-work file itself is behind a link ("Click here to view the file") and is not in this PDF. | 10 |
+
+What the bid document does **not** contain: any scheme, fund or head of account. "Nirbhaya" does not appear. The payee is the NIA's own accounts office.
+
+Internal difference (as printed): the GeM category specification says support for "1" year (p. 6) and the model name says "1 Year Subscription", but the additional specification says "03 Years" and "Subscription 3 years" (p. 7).
+
+**Already published:** this bid, the Home Minister's waiver and the ₹4,97,99,515 award have been reported by the Internet Freedom Foundation ("The Home Minister signed off on it…", internetfreedom.in), and then by The Wire and Al Jazeera (12 Nov 2026). I have not read those articles in full or compared them line by line with this PDF.
+
 ### Task 5: Not obtained
-- **GeM bid document PDF and contract for GEM/2026/B/7172473 (only the status pages above were captured), and GeM bids GEM/2025/B/6087335, GEM/2026/B/8069531, GEM/2024/B/5555881, and the GeM contract search for the seven sellers:** bidplus.gem.gov.in and gem.gov.in drop the connection from this machine during the secure handshake (the proxy itself connects). A second, separate web-fetch service got HTTP 503 for every bid page. A web search for the four bid numbers found no copies on other sites.
+- **GeM contract for GEM/2026/B/7172473 ("View Contract" returns 404 for you) and the buyer-uploaded scope-of-work file; GeM bids GEM/2025/B/6087335, GEM/2026/B/8069531, GEM/2024/B/5555881, and the GeM contract search for the seven sellers:** bidplus.gem.gov.in and gem.gov.in drop the connection from this machine during the secure handshake (the proxy itself connects). A second, separate web-fetch service got HTTP 503 for every bid page. A web search for the four bid numbers found no copies on other sites.
 - **Karnataka (kppp.karnataka.gov.in), Himachal (hptenders.gov.in), Kerala (etenders.kerala.gov.in):** same as GeM. The connection is dropped from this machine, and the web-fetch service gets HTTP 503. No CAPTCHA was reached.
 - Likely cause (my inference): these Indian government sites refuse connections from non-Indian addresses. They would need to be opened from an Indian connection, by you or through a trusted Indian proxy added to this environment.
 

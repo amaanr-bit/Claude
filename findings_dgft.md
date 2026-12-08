@@ -380,3 +380,166 @@ None found directly. The company figures are in rupees by entity, not by HS code
 - MIL's cumulative export orders appear as ₹9,216 crore in the CMD's message and ₹9,141 crore in the directors' report (2023-24 report).
 - MIL's 2024-25 exports appear as ₹3,076.08 crore in the accounts and "3,081 Cr." in the directors' report.
 - KSSL's FY25 revenue is ₹12,470.29 million (Outside India 12,007.88) in the 2024-25 accounts. The 2025-26 accounts restate it as ₹14,044.97 million (Outside India 11,884.65), after the transfer of Bharat Forge's defence business to KSSL.
+
+
+## Task 6: Israel's own import data for HS Chapter 93 from India, 2022-2025, with India's mirror data
+
+**Method.** Searched on 8 Dec 2026. Fetches were spaced at least 4 seconds apart.
+- **Israel CBS (cbs.gov.il):** tried four times: www.cbs.gov.il English home, the Foreign Trade subject page, apis.cbs.gov.il, and http://www.cbs.gov.il. Every attempt was unreachable (see Not obtained).
+- **Israel Tax Authority (gov.il):** blocked by a Cloudflare challenge.
+- **UN Comtrade:** the Israeli-reported data came from the public API at comtradeapi.un.org. It needs no key. Comtrade's metadata says it gets Israel's data from the Israel Central Bureau of Statistics. Endpoints used:
+  - `/public/v1/preview/C/A/HS` for annual HS (H6) data by calendar year;
+  - `/getMetadata` for reporter notes;
+  - `/getDA` for data availability.
+- **Queries run (2022-2025):**
+  - (a) Israel imports from India (reporter 376, partner 699, flow M). Codes asked for: chapter 93 total and every HS 6-digit code 9301xx-9307xx.
+  - (b) Mirror: India exports to Israel (reporter 699, partner 376, flow X), same codes.
+  - (c) Israel imports of codes 93, 9305 and 9306 from all partners.
+  - (d) Israel imports of 93 and 9301-9307 from World.
+- **URL template for (a):** `https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=376&period=<YEAR>&partnerCode=699&flowCode=M&cmdCode=930100,930120,930190,930200,930310,930320,930330,930380,930400,930510,930520,930521,930529,930591,930599,930610,930621,930629,930630,930690,930700,93&includeDesc=true`
+  - (b) is the same with `reporterCode=699&partnerCode=376&flowCode=X`.
+- **Values** are US dollars. Comtrade field `primaryValue` is CIF for Israeli imports and FOB for Indian exports. Net weight is in kg. Comtrade years are calendar years, not Indian financial years.
+- **WITS:** the "Israel Product Imports from India 2023" page was saved, but its table loads by JavaScript and the saved HTML contains no figures. ITC Trade Map was not used because it needs a login.
+- **Quote format:** each quote below is the Comtrade data row as given, cut down to the named JSON fields and values.
+
+### A. Israel-reported imports from India (source: Israel CBS via UN Comtrade)
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| 2022 Israel imports from India, HS 93 total: US$2,128,000 | `"refYear":2022, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"93", "cmdDesc":"Arms and ammunition; parts and accessories thereof", "primaryValue":2128000.0, "netWgt":0.0, "qtyUnitAbbr":"N/A", "qty":0.0, "isReported":false` | docs/dgft/6/comtrade_preview_Israel_imports_from_India_HS93_AG6_2022.json | n/a (JSON) | comtradeapi.un.org URL (a), period=2022 |
+| 2022 HS 930510: US$1,956,000; 11,220.094 kg | `"refYear":2022, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"930510", "cmdDesc":"Firearms; parts and accessories, of revolvers or pistols", "primaryValue":1956000.0, "netWgt":11220.094, "qtyUnitAbbr":"kg", "qty":11220.094, "isReported":true` | same file | n/a | same |
+| 2022 HS 930599: US$167,000; 1,651.963 kg (the only year Israel reports 930599 from India) | `"refYear":2022, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"930599", "cmdDesc":"Firearms; parts and accessories, of firearms other than the military weapons of heading 9301", "primaryValue":167000.0, "netWgt":1651.963, "qtyUnitAbbr":"kg", "qty":1651.963, "isReported":true` | same file | n/a | same |
+| 2022 HS 930700: US$5,000; 124.471 kg | `"refYear":2022, ... "cmdCode":"930700", "cmdDesc":"Arms; swords, cutlasses, bayonets, lances and the like, parts thereof and scabbards and sheaths therefor", "primaryValue":5000.0, "netWgt":124.471, "qtyUnitAbbr":"kg", "qty":124.471, "isReported":true` | same file | n/a | same |
+| 2023 HS 93 total: US$2,060,000 | `"refYear":2023, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"93", ..., "primaryValue":2060000.0, "netWgt":0.0, "qtyUnitAbbr":"N/A", "qty":0.0, "isReported":false` | docs/dgft/6/comtrade_preview_Israel_imports_from_India_HS93_AG6_2023.json | n/a | URL (a), period=2023 |
+| 2023 HS 930510: US$2,036,000; 10,999.544 kg | `"refYear":2023, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"930510", "cmdDesc":"Firearms; parts and accessories, of revolvers or pistols", "primaryValue":2036000.0, "netWgt":10999.544, "qtyUnitAbbr":"kg", "qty":10999.544, "isReported":true` | same file | n/a | same |
+| 2023 HS 930700: US$24,000; 608.496 kg | `"refYear":2023, ... "cmdCode":"930700", ..., "primaryValue":24000.0, "netWgt":608.496, "qtyUnitAbbr":"kg", "qty":608.496, "isReported":true` | same file | n/a | same |
+| 2024 HS 93 total: US$2,782,000 | `"refYear":2024, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"93", ..., "primaryValue":2782000.0, "netWgt":0.0, "qtyUnitAbbr":"N/A", "qty":0.0, "isReported":false` | docs/dgft/6/comtrade_preview_Israel_imports_from_India_HS93_AG6_2024.json | n/a | URL (a), period=2024 |
+| 2024 HS 930510: US$2,777,000; 14,038.538 kg | `"refYear":2024, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"930510", "cmdDesc":"Firearms; parts and accessories, of revolvers or pistols", "primaryValue":2777000.0, "netWgt":14038.538, "qtyUnitAbbr":"kg", "qty":14038.538, "isReported":true` | same file | n/a | same |
+| 2024 HS 930700: US$5,000 (no weight) | `"refYear":2024, ... "cmdCode":"930700", ..., "primaryValue":5000.0, "netWgt":null, "qtyUnitAbbr":"N/A", "qty":0.0, "isReported":true` | same file | n/a | same |
+| 2025 HS 93 total: US$1,241,000 | `"refYear":2025, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"93", ..., "primaryValue":1241000.0, "netWgt":0.0, "qtyUnitAbbr":"N/A", "qty":0.0, "isReported":false` | docs/dgft/6/comtrade_preview_Israel_imports_from_India_HS93_AG6_2025.json | n/a | URL (a), period=2025 |
+| 2025 HS 930510: US$1,228,000; 6,578.656 kg | `"refYear":2025, "reporterDesc":"Israel", "flowDesc":"Import", "partnerDesc":"India", "cmdCode":"930510", "cmdDesc":"Firearms; parts and accessories, of revolvers or pistols", "primaryValue":1228000.0, "netWgt":6578.656, "qtyUnitAbbr":"kg", "qty":6578.656, "isReported":true` | same file | n/a | same |
+| 2025 HS 930700: US$13,000 (no weight) | `"refYear":2025, ... "cmdCode":"930700", ..., "primaryValue":13000.0, "netWgt":null, "qtyUnitAbbr":"N/A", "qty":0.0, "isReported":true` | same file | n/a | same |
+| Israel reported no 9301, 9306 or 930599 imports from India in 2023-2025 | All codes 9301xx-9307xx were requested. The API returned only the rows above: count 3 for each of 2023, 2024 and 2025, and count 4 for 2022. | the four files above | n/a | URL (a) |
+
+### B. Israel-reported Chapter 93 imports from all partners and from World (context for possible suppression)
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| Israel HS 93 imports from World, 2022: US$30,307,000 | `refYear 2022, cmdCode "93", partnerDesc "World", primaryValue 30307000.0` | docs/dgft/6/comtrade_preview_Israel_imports_HS93_all_partners_2022.json | n/a | `.../preview/C/A/HS?reporterCode=376&period=2022&flowCode=M&cmdCode=93,9305,9306&includeDesc=true` |
+| 2023 from World: US$50,491,000 (India US$2,060,000; USA US$23,736,000) | `refYear 2023, cmdCode "93", partnerDesc "World", primaryValue 50491000.0` / `partnerDesc "USA", primaryValue 23736000.0` / `partnerDesc "India", primaryValue 2060000.0` | ..._all_partners_2023.json | n/a | same, period=2023 |
+| 2024 from World: US$67,881,000 (USA US$37,098,000; Panama US$19,021,000; India US$2,782,000) | `refYear 2024, cmdCode "93", partnerDesc "World", primaryValue 67881000.0` | ..._all_partners_2024.json | n/a | same, period=2024 |
+| 2025 from World: US$28,581,000 (USA US$14,646,000; India US$1,241,000) | `refYear 2025, cmdCode "93", partnerDesc "World", primaryValue 28581000.0` | ..._all_partners_2025.json | n/a | same, period=2025 |
+| Israel reports no 9301 (military weapons) or 9306 (ammunition) imports from any partner, 2022-2025. World rows exist only for 9302, 9303, 9304, 9305 and 9307. | 2023 example: `9302 World 33646000; 9303 World 251000; 9304 World 1264000; 9305 World 14736000; 9307 World 594000`. No row for 9301 or 9306 in any year, and no 9306 row for any partner in queries (c). | docs/dgft/6/comtrade_preview_Israel_imports_HS9301-9307_4digit_World_2022.json ... _2025.json | n/a | `.../preview/C/A/HS?reporterCode=376&period=<Y>&partnerCode=0&flowCode=M&cmdCode=93,9301,9302,9303,9304,9305,9306,9307&includeDesc=true` |
+| Israel's Comtrade data come from the Israel CBS, under the "Special" trade system, with imports valued CIF and partner recorded as origin | `"reporterDescription":"Israel", ... "tradeSystem":"Special", ... "importValuation":"CIF", ... "importPartnerCountry":"Origin", ... "publicationNote":"Revised Data: Data for this period was published before; the revised data was collected from Israel Central Bureau of Statistics on 27 Aug 24."` | docs/dgft/6/comtrade_metadata_Israel_2023.json (also _2022, _2024, _2025) | n/a | `https://comtradeapi.un.org/public/v1/getMetadata/C/A/HS?reporterCode=376&period=2023` |
+| A secondary aggregator carries an IMF IFS series for Israeli imports labelled "excluding Military Goods". This is a lead only. It is not a CBS document and does not mention HS 93. | `"name":"Israel IL: Imports: cif: excluding Military Goods", "description":"IL: Imports: cif: excluding Military Goods data was reported at 65.805 USD bn in 2016. ... IL: Imports: cif: excluding Military Goods data remains active status in CEIC and is reported by International Monetary Fund.` | docs/dgft/6/ceic_israel_trade_statistics_annual.html | n/a | https://ceicdata.com/en/israel/trade-statistics-annual |
+
+No Comtrade metadata note for Israel mentions confidential or suppressed Chapter 93 data. None of the downloaded files contains an explicit official statement that Israel suppresses Chapter 93 data.
+
+### C. MIRROR (for comparison): India-reported exports to Israel, as shown in UN Comtrade (source: India Ministry of Commerce and Industry via Comtrade). These are calendar years, valued FOB.
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| MIRROR 2022 India to Israel, HS 93 total: US$93,729,515 | `"refYear":2022, "reporterDesc":"India", "flowDesc":"Export", "partnerDesc":"Israel", "cmdCode":"93", ..., "primaryValue":93729515.359` | docs/dgft/6/comtrade_preview_India_exports_to_Israel_HS93_AG6_2022_MIRROR.json | n/a | URL (b), period=2022 |
+| MIRROR 2022 930599: US$79,214,110.613; 46,210 kg | `"cmdCode":"930599", "cmdDesc":"Firearms; parts and accessories, of firearms other than the military weapons of heading 9301", "primaryValue":79214110.613, "netWgt":46210.0, "qtyUnitAbbr":"kg"` | same | n/a | same |
+| MIRROR 2022 930510: US$10,199,033.274; 65,750 kg | `"cmdCode":"930510", ..., "primaryValue":10199033.274, "netWgt":65750.0` | same | n/a | same |
+| MIRROR 2022, other codes | `930690 "Ammunition; n.e.c. in chapter 93" primaryValue 3684146.877`; `930591 primaryValue 354634.709, netWgt 2018.0`; `930700 primaryValue 47086.389`; `930520 primaryValue 28919.616, netWgt 316.0` | same | n/a | same |
+| MIRROR 2023 HS 93 total: US$130,159,979 | `"refYear":2023, "reporterDesc":"India", "flowDesc":"Export", "partnerDesc":"Israel", "cmdCode":"93", ..., "primaryValue":130159979.299` | ..._2023_MIRROR.json | n/a | URL (b), period=2023 |
+| MIRROR 2023 930599: US$110,825,948.345; 59,623 kg | `"cmdCode":"930599", ..., "primaryValue":110825948.345, "netWgt":59623.0, "qtyUnitAbbr":"kg"` | same | n/a | same |
+| MIRROR 2023, other codes | `930510 primaryValue 10313643.021, netWgt 78579.0`; `930690 primaryValue 6628819.014`; `930629 "Ammunition; parts of shotgun cartridges" primaryValue 2391276.368, netWgt 19556.0` | same | n/a | same |
+| MIRROR 2024 HS 93 total: US$56,538,204 | `"refYear":2024, ... "cmdCode":"93", ..., "primaryValue":56538204.216` | ..._2024_MIRROR.json | n/a | URL (b), period=2024 |
+| MIRROR 2024, codes | `930599 primaryValue 25449024.576, netWgt 24859.0`; `930690 primaryValue 14976008.91`; `930510 primaryValue 10239981.649, netWgt 56703.0`; `930629 primaryValue 5059648.16, netWgt 47377.0`; `930591 primaryValue 741023.715, netWgt 766.0`; `930520 primaryValue 64865.979, netWgt 60.0`; `930700 primaryValue 7651.226` | same | n/a | same |
+| MIRROR 2025 HS 93 total: US$48,451,872 | `"refYear":2025, ... "cmdCode":"93", ..., "primaryValue":48451872.015` | ..._2025_MIRROR.json | n/a | URL (b), period=2025 |
+| MIRROR 2025, codes | `930690 primaryValue 20426238.847`; `930599 primaryValue 12562330.38, netWgt 220439.0`; `930510 primaryValue 5840789.649, netWgt 36233.0`; `930629 primaryValue 5567319.605, netWgt 49363.0`; `930630 "Ammunition; cartridges and parts thereof n.e.c. in heading no. 9306" primaryValue 4055193.534, netWgt 100252.006` | same | n/a | same |
+| India's Comtrade source and trade system | `"tradeSystem":"General" ... "exportValuation":"FOB" ... "exportPartnerCountry":"Last Known Destination" ... "the new data was collected from Ministry of Commerce and Industry on 29 May 24."` (2023) | docs/dgft/6/comtrade_metadata_India_2023.json (also 2022, 2024, 2025) | n/a | `https://comtradeapi.un.org/public/v1/getMetadata/C/A/HS?reporterCode=699&period=2023` |
+
+Note: in the India mirror files for 2023-2025, every row is flagged `"isReported":false, "isAggregate":true`. In the 2022 file, the 6-digit rows are `"isReported":true`.
+
+### Not obtained
+- **Israel CBS (cbs.gov.il) foreign trade tables, "Imports by country and commodity":**
+  - The site was unreachable from this environment. https://www.cbs.gov.il/en/Pages/default.aspx and .../subjects/Pages/Foreign-Trade.aspx gave curl exit 52 (empty reply) on two attempts.
+  - https://apis.cbs.gov.il gave exit 52.
+  - http://www.cbs.gov.il/ gave HTTP 503.
+  - No CBS document was obtained, so there is no CBS statement on confidentiality or exclusion of Chapter 93 or military imports.
+- **Israel Tax Authority (gov.il):** HTTP 403, a Cloudflare "Attention Required!" challenge. I stopped there, per the rules.
+- **The customs tariff site** (shaarolami-query.customs.mof.gov.il) was reachable but holds tariff rates only, not trade values. It was not pursued.
+- **WITS:** the page loaded, but the HS-level table is rendered by JavaScript and the saved HTML has no figures. WITS draws on Comtrade data in any case.
+- **ITC Trade Map:** needs a login, so it was not used.
+- **Israel's national 8-digit detail and monthly 2025 data:** not obtained. The Comtrade preview returns HS 6-digit only.
+- **Any official statement that Israel suppresses or confidentialises Chapter 93:** not found in any document obtained. The only related item is the secondary CEIC/IMF "excluding Military Goods" series label above.
+
+### Contradictions with "already held" figures
+- **Israel's own figures fit the journalist's US$1.2-2.8m under one code.** Israel's reported imports from India under 930510 ("parts and accessories, of revolvers or pistols") were US$1,956,000 (2022), US$2,036,000 (2023), US$2,777,000 (2024) and US$1,228,000 (2025). Israel reported 930599 from India only in 2022 (US$167,000) and nothing under 9306 in any year. So the large 9305.99 flow India reports is absent from Israel's reported data.
+- **Comtrade mirror vs TradeStat.** These are not true contradictions: Comtrade uses calendar years and TradeStat uses April-March financial years.
+  - HS 93: Comtrade CY2022 US$93.73m and CY2023 US$130.16m, against TradeStat FY2022-23 US$100.61m and FY2023-24 US$122.97m.
+  - HS 9305.10: Comtrade 10.20, 10.31, 10.24 and 5.84 (US$m, CY2022-2025), against TradeStat 11.39, 11.12 and 7.88 (FY2022-23 to 2024-25).
+  - Comtrade CY2025 HS 93 (`48451872.015`) equals, to two decimals in US$m, the journalist's TradeStat FY2025-26 figure of 48.45. This is recorded as given, with no interpretation.
+- None found that directly conflicts.
+
+
+## Task 7: Who ships the HS 9305.99 goods (about US$1,600/kg) to Israel?
+
+**Method.** On 8 Dec 2026 I searched the web for exporters of HS 9305 / 9305.91 / 9305.99 ("parts and accessories of articles of headings 9301 to 9304", including "of military weapons of heading 9301") to Israel. Search terms included HS codes, "parts of military weapons", PLR Systems, Indo-MIM, Kalyani Rafael (KRAS), Adani-Elbit/Hermes, shipment-data sites, tariff notes and the Exim Bank study. Documents were fetched with curl (`-A "Mozilla/5.0" -L`) with 4-second waits, and PDFs were read with pdftotext. One Amnesty page (p.28) was checked visually against the rendered page image. I did not log in, pay or try to get around any block.
+
+**Bottom line.** No document I found gives an exporter-level breakdown of the TradeStat figure of **US$102.80m for HS 9305.99 to Israel in 2023-24**. No document gives a value per kg for any named exporter either. The closest is Amnesty's shipment-level analysis, which ties two named exporters (PLR Systems and Indo-MIM) to HS **93059100** and HS 9305 shipments to Israel (IWI). It gives counts of items, not values. **Classification caveat:** in the Indian tariff, 93059100 is "Other: Of military weapons of heading 9301" and 93059900 is plain "Other". Amnesty's "military weapons" shipments are therefore coded 9305.91, not 9305.99 (see Contradictions).
+
+### (a) Documents that tie a NAMED exporter to HS 9305 / 93059100 shipments to Israel
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| PLR Systems (Adani–IWI JV) shipped bolt carriers to IWI under HS 93059100 | "During the reporting period, PLR Systems exported 33,033 bolt carriers and associated subassemblies to IWI. All the shipments are categorized under HS 93059100 which refers to "Parts and accessories of military weapons"." | docs/dgft/7/amnesty_au_ASA2013272026EN_made_in_india.pdf | 28 (checked on page image) | https://www.amnesty.org.au/wp-content/uploads/2026/07/ASA2013272026EN.pdf |
+| PLR Systems: Negev parts to IWI; one shipment coded "military weapons" | "the Indian company PLR Systems Private Limited, a joint venture between the Adani Group and the Israeli weapons manufacturer Israel Weapon Industries (IWI), exported 10,571 parts for IWI Negev machine guns used by Israeli forces units." … "One single shipment, from PLR Systems to IWI and categorized as "military weapons", actually includes a direct reference to the Negev, with the product description labelled as "barrel case for Negev"." | same | 27 | same |
+| Reporting period of the shipment data | "between 7 October 2023 and 30 November 2025 (the reporting period)" | same | 27 | same |
+| Indo-MIM: sears to IWI; 1,273 weapons-parts shipments to Israel | "Over the reporting period, Indo-MIM Private Limited exported more than 59,637 automatic sears to IWI." … "Indo-MIM Private Limited exported 1,273 shipments of weapons parts to Israel after 7 October 2023, representing hundreds of thousands of components. Based on the product description, 54 of these shipments were identified as destined for military use. The remaining 1,219 shipments, almost all shipped to IWI, have both civilian and military applications." | same | 29 | same |
+| The only weight figure Amnesty gives for a named exporter's 9305 goods | "This figure does not include two shipments (totalling 28 kilograms) where the number of items is unspecified." | same | 29 | same |
+| Shipment counts by 8-digit code (all exporters combined) | Table 4: "354 … 93059100 "Military weapons, other than revolver or pistol" … Military use; 39 of these shipments included parts of missile interceptors for air defence (to Rafael Advanced Defense Systems)"; "1,838 … 93051000 "Parts and accessories for revolvers or pistols"" | same | 26 | same |
+| Interceptor parts to Rafael are inside 93059100 (exporter not named) | "Thirty-nine of these shipments of military weapons consisted of various parts of interceptors used in missile defence systems exported to Rafael Advanced Defense Systems. The remaining 315 shipments of military weapons mostly consisted of small arms parts." | same | 27 | same |
+| Source of Amnesty's data (commercial, not TradeStat) | "Amnesty International relied primarily on commercially available, shipment-level trade data … Two different providers were consulted regarding items categorized under Harmonized System (HS) codes 9301-9307 and 8710" | same | 7 | same |
+| Amnesty's list of exporters, with roles | Table 3: "PLR Systems Private Limited … Manufacture and export of small arms parts"; "Indo-MIM Private Limited … Manufacture and export of small arms parts" | same | 18 | same |
+
+**What (a) does not give:** values in US$ or ₹, weights (apart from the 28 kg above), or a split between 9305.91 and 9305.99. The exporter of the 39 Rafael interceptor-parts shipments is not named.
+
+### (b) Documents that only say a company exports defence parts or goods to Israel or an Israeli firm (no HS 9305 link)
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| Indo-MIM lists Israel among its export destinations | "We have, in the last three Fiscals, exported our products to several countries, including the United States of America, Canada, the Netherlands, Germany, Bosnia, Hungary, France, Romania, the United Kingdom, Philippines, Vietnam, Singapore, Thailand, Israel, Turkey, China, Australia, Mexico and Hong Kong." | docs/dgft/7/indo-mim_prospectus_2026-07-27_FP_INE084101034_28JUL2026.pdf | 216 | https://nsearchives.nseindia.com/corporate/FP_INE084101034_28JUL2026.pdf |
+| Indo-MIM's defence products | "Defence Products Group ("DPG"): We manufacture firearm components with applications in the defence industry such as triggers, hammers and sights." | same | 197 | same |
+| Indo-MIM DPG product list | "Defence Products Group  Magazine catch  Assault rifle / Slide stop  Pistol / Safety  Sub-machine gun / Sear  Revolver / Sight  Machine gun" (table, product / application columns) | same | 206 | same |
+| Indo-MIM defence export revenue (all destinations, not split by country) | "DPG (Export) 7,623.51 18.18 8,775.98 26.36% 7,751.26 27.00%" (₹ million and % of revenue from operations; Fiscal 2026 / 2025 / 2024) | same | 359 | same |
+| Indo-MIM's largest customer is a defence (DPG) customer | "Customer 1  DPG  Fiscal 2010  17 years" (top five customers by Fiscal 2026 revenue; customer not named) | same | 200 | same |
+| Adani-Elbit delivered Hermes 900 UAVs to Israel (UAVs, not 9305) | "The first private UAV manufacturing facility in India has delivered more than 20 Hermes 900 medium-altitude, long-endurance (MALE) UAVs to Israel, Shephard has learnt." "The UAVs were delivered complete with carbon composite aerostructures manufactured at the 50,000 sq. ft Adani facility in Hyderabad." | docs/dgft/7/shephard_india_sends_newly_assembled_MALE_UAVs_to_israel.html | web page (rest paywalled) | https://www.shephardmedia.com/news/uv-online/india-sends-newly-assembled-male-uavs-to-israel |
+| The Wire on the same Adani-Elbit export (already held) | Page saved; body text is not in the static HTML. Metadata reads: "Hermes drones – similar to what Adani-Elbit Advanced Systems India Ltd has just delivered – are being extensively used in the Israeli Defence Forces' military campaign in Gaza" | docs/dgft/7/thewire_adani_jv_exported_drones_to_israel.html | web page | https://thewire.in/business/adani-jv-just-exported-lethal-drones-to-israel-same-model-being-used-in-genocide-tainted-gaza-war |
+| KRAS "HEAVY FRAG" to Rafael, but under HS 9306 | "Kalyani Rafael Advanced Systems Private Limited (KRAS) … exported a combined total of 554,120 units described as "HEAVY FRAG" components to Rafael Advanced Defense Systems." The documents covered "arms-related shipments to Israel in 2024 under the classification code 93069000." | docs/dgft/7/aljazeera_2026-05-23_51_nations_armed_israel.html | web page | https://www.aljazeera.com/news/longform/2026/5/23/not-just-the-us-india-to-brazil-51-nations-armed-israel-amid-gaza-war |
+| Other named exporters in the same Al Jazeera set, also HS 9306 | "Kalyani Strategic Systems … exported 50 units labelled "155MM PROJECTILE BODY" to IMI Systems." "Economic Explosives Limited (India) exported 99,400 units described as "booster pellet (munitions, defence)" to Reshef Technologies Limited in Israel." "320 units described as "munition metal parts", exported by Ashoka Manufacturing Private Limited to MCT Materials." | same | web page | same |
+| India's share of Israel's military-related imports (Israeli customs data) | "India ranked second, responsible for about 26 percent." | same | web page | same |
+| Premier Explosives / Adani drones (2024) | "the Indian company Premier Explosives Limited makes solid propellants … for MRSAM and LRSAM missiles"; "The Adani Group … told Al Jazeera in a statement that the company exported a small consignment of UAVs for noncombat operations." | docs/dgft/7/aljazeera_2024-06-26_india_exports_rockets_explosives.html | web page | https://www.aljazeera.com/features/2024/6/26/india-exports-rockets-explosives-to-israel-amid-gaza-war-documents-reveal |
+| The Wire (30 Jul 2026) repeats Amnesty's PLR/Indo-MIM figures; no HS code or value added | "PLR Systems Private Limited, a joint venture between the Adani Group and Israel Weapon Industries, exported 10,571 parts for IWI Negev machine guns along with 33,033 bolt carriers. Indo-MIM Private Limited shipped more than 59,637 automatic sears" | docs/dgft/7/thewire_india_israel_defence_supply_chain_warnings.html | web page | https://m.thewire.in/article/trade/india-israel-palestine-defence-supply-chain-clear-public-warnings |
+| MP-IDSA rebuttal (20 Aug 2026): Adani-Elbit Hermes work; offset contracts with Israeli firms (no company or HS data) | "The Adani-Elbit joint venture, for example, has been producing aerostructures and subsystems for Israeli-origin Hermes 900 UAVs long before the Gaza war started." "Nearly half of the offset contracts (by number) are currently being executed by Israeli companies in association with their Indian Offset Partners (IOPs)." | docs/dgft/7/idsa_assessing_amnesty_claims_india_israel.html | web page | https://idsa.in/publisher/issuebrief/assessing-amnestys-claims-on-india-israel-arms-transfers |
+
+Note: the Globes article (3 Aug 2026; docs/dgft/7/globes_1001551220_india_steps_up_arms_supplies.html) only summarises Amnesty and adds nothing on exporters or HS 9305. The Indo-MIM prospectus page numbers above are PDF page indices.
+
+### Context: aggregate HS 9305 data and classification (no exporter named)
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| Exim Bank: Israel's share of India's HS 9305 exports, calendar 2023 (ITC Trade Map) | "Israel is India's top trade partner in parts and accessories for weapons, followed by the USA. In 2023, Israel received the major bulk of India's exports, holding a dominant share of 60.4%, followed by the USA (21.0%)." | docs/dgft/7/eximbank_WP135_india_defence_equipment_210file_0.pdf | PDF 64 (printed 52) | https://www.eximbankindia.in/sites/default/files/2025-07/210file_0.pdf |
+| Exim Bank: India's total HS 9305 exports, 2023 | "India's exports of these commodities increased from US$ 40.3 million in 2014 to US$ 200.7 million in 2023" (p.63). Table 4.9 gives "9305 Parts and accessories for weapons 40.3 201.3" (PDF p.62). The two 2023 figures differ within the same document. | same | PDF 62, 63 (printed 50, 51) | same |
+| Indian tariff lines under 9305 | "93059100 Other: Of military weapons of heading 9301"; "93059900 Other"; "93051000 Of revolvers or pistols" | docs/dgft/7/eximguru_9305_customs_duty.html (third-party copy of the Indian tariff) | web page | https://eximguru.com/indian-customs-duty/9305-parts-and-accessories-of-articles.aspx |
+
+### Not obtained
+- **amnesty.org** report page (https://www.amnesty.org/en/documents/asa20/1327/2026/en/): HTTP 403 to curl. I did not retry. The same report (Index ASA 20/1327/2026) was downloaded from Amnesty International Australia's own site, amnesty.org.au. **Coordinator: please confirm that using this copy from an official Amnesty site is acceptable under the "do not work around" rule. Drop it if not.** The journalist already holds the report.
+- **Seair** (seair.co.in weapons export data page): Cloudflare "Just a moment" challenge, HTTP 403. Search snippets suggested 2016 records of "missile seeker mechanical parts" from Bangalore to Tel Aviv under 93059100, but I could not verify them. Saved: seair_weapons-export-data_403_BLOCKED.html
+- **Volza** (HS 9305 India export summary): Cloudflare block, HTTP 403. Saved: volza_hsn-9305_exports-from-india_403_BLOCKED.html
+- **InfodriveIndia** (HS 9305 export summary): redirected to volza.com, then Cloudflare block (HTTP 403). Saved: infodriveindia_redirect_volza_403_BLOCKED.html
+- **Eurasian Times** article reporting that Indo-MIM is India's top private defence exporter: HTTP 403. Saved: eurasiantimes_indo-mim_403_BLOCKED.html
+- **DGCI&S ITC-HS Chapter 93 PDF** (dgciskol.gov.in/Writereaddata/Downloads/CHP_93.pdf and the 2007 version): the site now returns an HTML app shell, not the PDF. The archive.org copy failed with a connection reset. I used the third-party eximguru tariff page instead.
+- **Shephard** full article: paywalled after the first paragraphs. Only the public teaser was saved.
+- **Shipment-level paid data** (Volza, Seair, Panjiva, etc.): behind login or paywall; not accessed.
+- **Not found:** any document giving US$ value or kg by exporter for HS 9305.99 (or 9305.91) to Israel in FY2023-24. Also not found: any company filing that names Israel as the destination of HS 9305 goods, and any EEPC/SDPS member list that gives HS codes by destination.
+
+### Contradictions with "already held" figures
+- **Code label.** The figure the journalist holds is "HS 9305.99 (parts and accessories of military weapons, other)". In the Indian tariff copy, **93059100 = "Other: Of military weapons of heading 9301"** and **93059900 = "Other"** (eximguru). Amnesty classes its "military weapons" shipments (PLR bolt carriers, Rafael interceptor parts) as **93059100**, i.e. 9305.91. If TradeStat's US$102.80m is under 9305.99, it is a different tariff line from Amnesty's 93059100 shipments. Check the TradeStat code and label before attributing the US$102.80m to PLR/Indo-MIM goods.
+- **Calendar year vs fiscal year.** Exim Bank gives Israel 60.4% of India's HS 9305 exports in **calendar 2023** (ITC Trade Map). The held figure is 95.7% for **9305.99 only, FY2023-24**. These measure different things (4-digit vs 6-digit; CY vs FY), so they are not a direct contradiction.
+- Exim Bank itself gives two figures for 2023 HS 9305 exports: US$201.3m in Table 4.9 (PDF p.62) and US$200.7m in the text (PDF p.63).
+
+**Coordinator note on the Amnesty source.** amnesty.org returned HTTP 403 to a scripted request. The worker then used the same report as hosted on Amnesty Australia's official site (amnesty.org.au). That is the publisher's own copy, not a paywalled or third-party mirror. Even so, the journalist should decide whether this fits the "do not work around blocks" rule. The journalist already holds the report in full, so these rows can be checked against that copy, or dropped.

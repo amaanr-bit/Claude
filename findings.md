@@ -450,7 +450,14 @@ Caveats: two orders name the tool only as not used (an NDPS trial; the Najeeb Ah
 - UFED results beyond the first 400 listed (415 more reported by the site) were not shown by the site; not read.
 - 374 fetched documents without a tool name were searched by script only, not read in full (364 are Andhra Pradesh HC pages where the site matched "UFE"/"UFES", not UFED).
 
-## Task 5. Tender files — NOT STARTED (waiting for go-ahead)
+## Task 5. Tender files — BLOCKED (no portal reachable)
+
+Tried on 8 Dec 2026. Nothing obtained.
+
+### Task 5: Not obtained
+- **GeM bids GEM/2026/B/7172473, GEM/2025/B/6087335, GEM/2026/B/8069531, GEM/2024/B/5555881, and the GeM contract search for the seven sellers:** bidplus.gem.gov.in and gem.gov.in drop the connection from this machine during the secure handshake (the proxy itself connects). A second, separate web-fetch service got HTTP 503 for every bid page. A web search for the four bid numbers found no copies on other sites.
+- **Karnataka (kppp.karnataka.gov.in), Himachal (hptenders.gov.in), Kerala (etenders.kerala.gov.in):** same as GeM. The connection is dropped from this machine, and the web-fetch service gets HTTP 503. No CAPTCHA was reached.
+- Likely cause (my inference): these Indian government sites refuse connections from non-Indian addresses. They would need to be opened from an Indian connection, by you or through a trusted Indian proxy added to this environment.
 
 ## Task 6. Forbes India — DONE
 

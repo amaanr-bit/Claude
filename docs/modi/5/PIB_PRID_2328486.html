@@ -1,0 +1,1103 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=2328486" /><meta property="og:description" content="The Defence Acquisition Council (DAC), chaired by Raksha Mantri Shri Rajnath Singh on October  26, 2026, accorded Acceptance of Necessity (AoN) i.e. in-principle administrative to various capital acqu" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="ubhwvzqxibyjq2yxnumq-f-b6f8a9cd4-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"h2","ak.rid":"27b30b39","ak.r":41993,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":16385,"ak.gh":"23.52.43.188","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1796697369","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==igckIT4i3IEiGPOGNHFNvYv+U441sGviJmJzG7oyBjUvoDj+ODXl3bZurH57ty2xMe8QRIfAvFpfwfbV69LCh5opXzuDjbWEKH89ubfkXELx6wtVNe5tZs9xOjOoLZSn8SfLo/29SrKAlhorChBTKp/dWO9LbTcwDrisagglgVlLgVAfeKJSglgTLrHWxITC+6X64pV9f1FPsUYpY1J13p66aE9FLxUlOuN1Ovl2WgAW+ov2wl1mfo4yo8pF9bYdm1a8rNhU+tnhGLb6LcLsWHGaokElFIihlkLF6wswUZIfOZpT7Av0OXfIL3VdT+BYVz1hi+I8qzicGqEk3Buk2DHE6QIiSfFutJPFxQ03rc4iCSjXjnTMXW0u3UiPFVChQcqUOsvrPkSQnO82CoWhE85krfGvLTlzqzy5KAwwmgc=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=2328486&amp;reg=3&amp;lang=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="95+qHjlgtYYjmsV0Vy/NEv67116HKZzTUIzITCZjN6Jl6d9iH1WFKDHH8ZJ4jPOEDQ+rLPvvVCIgIxOYGBd94kgNA39J7s0HdGcRNlCIeuLe6xh4HRjoGHUPrIEEapJaCTfqkTcw2e5Tl8b1sSrZy2XJIBUcDle6mMsg8g086imWB6paEjwnfrcWmBaSLMRgdCGE9D1DE1hOnEQ/nxMjQRFDDuxVV+qczjPnw7pYu2U6NpfBB6gOqWHx4P4fEQJfXdMJUESY6M6PXhDwjEO4GEj19xI=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="2328486" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Defence
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              26 OCT 2026 4:21PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Defence Acquisition Council (DAC), chaired by Raksha Mantri Shri Rajnath Singh on October&nbsp; 26, 2026, accorded Acceptance of Necessity (AoN) i.e. in-principle administrative to various capital acquisition proposals of the Defence Forces at an estimated cost of about Rs 2,12,000 crore. For the Indian Army, approval was accorded for the procurement of High Mobility Vehicles (HMV), Self-Propelled Tracked Gun System, Gun Shot Response System (GSRS), Light Multi Role Helicopters (LMRH), Very Short-Range Air Defence System (VSHORADS), Platform Based Counter Unmanned Aerial System (C-UAS), Unmanned Aerial System Brick Long Range, Surveillance UAV, Integrated Surveillance and Strike System and Long Range Kamikaze Drone System.&nbsp;</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The HMVs will enhance operational capabilities, logistic support and mobility in challenging terrains. The Self-Propelled Tracked Gun System will provide matching mobility and firepower to mechanised formations. The GSRS will serve as a force multiplier providing real-time situational awareness of the forces. The LMRH will be used by both the Indian Army and the Indian Air Force for Reconnaissance and Surveillance, Combat, Search and Rescue of troops, Humanitarian Assistance and Disaster Relief etc. The VSHORADS will engage new generation small size aerial threats, while C-UAS will enhance survivability of Tanks in the modern battlefield. The Surveillance and Drone Systems will enhance the surveillance and targeting capabilities of the Indian Army.</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">For the Indian Navy, approval was given for the procurement of Active Offboard Decoy System (AODS) and other major Naval platforms. The AODS will enhance the credibility of anti-missiles defence, especially against modern anti-ship missiles of adversaries. The indigenously designed and constructed major Naval platforms will possess modern-day warfare capabilities and enhance the combat capability of the Navy.</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">For the Indian Air Force, approval was accorded for the procurement of Helicopters, Air Defence Systems, Weapons and Mobile X-Band Doppler Weather Radar System to enhance the air defence and war fighting capabilities. The procurement of Special Utility Helicopters will help the Indian Air Force to meet the important air transport requirements. The X-Band Doppler Weather Radar System will provide high-resolution, localised weather surveillance in forward areas.</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Out of the total AoNs accorded, approximately 82% of the procurements will be made from the Indian Industry.</span></span></p>
+
+<p dir="ltr" style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">***</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">VK/Savvy</span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 2328486)</span>
+                <span id="lblViews">Visitor Counter : 7225</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2328611' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2328597' target="_blank">
+                            हिन्दी </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2328639' target="_blank">
+                            Marathi </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2328777' target="_blank">
+                            Assamese </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2328680' target="_blank">
+                            Tamil </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2328823' target="_blank">
+                            Telugu </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2328486"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2328486"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2328486"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2328486"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2328486"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Defence
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          26 OCT 2026 4:21PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Defence Acquisition Council (DAC), chaired by Raksha Mantri Shri Rajnath Singh on October&nbsp; 26, 2026, accorded Acceptance of Necessity (AoN) i.e. in-principle administrative to various capital acquisition proposals of the Defence Forces at an estimated cost of about Rs 2,12,000 crore. For the Indian Army, approval was accorded for the procurement of High Mobility Vehicles (HMV), Self-Propelled Tracked Gun System, Gun Shot Response System (GSRS), Light Multi Role Helicopters (LMRH), Very Short-Range Air Defence System (VSHORADS), Platform Based Counter Unmanned Aerial System (C-UAS), Unmanned Aerial System Brick Long Range, Surveillance UAV, Integrated Surveillance and Strike System and Long Range Kamikaze Drone System.&nbsp;</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The HMVs will enhance operational capabilities, logistic support and mobility in challenging terrains. The Self-Propelled Tracked Gun System will provide matching mobility and firepower to mechanised formations. The GSRS will serve as a force multiplier providing real-time situational awareness of the forces. The LMRH will be used by both the Indian Army and the Indian Air Force for Reconnaissance and Surveillance, Combat, Search and Rescue of troops, Humanitarian Assistance and Disaster Relief etc. The VSHORADS will engage new generation small size aerial threats, while C-UAS will enhance survivability of Tanks in the modern battlefield. The Surveillance and Drone Systems will enhance the surveillance and targeting capabilities of the Indian Army.</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">For the Indian Navy, approval was given for the procurement of Active Offboard Decoy System (AODS) and other major Naval platforms. The AODS will enhance the credibility of anti-missiles defence, especially against modern anti-ship missiles of adversaries. The indigenously designed and constructed major Naval platforms will possess modern-day warfare capabilities and enhance the combat capability of the Navy.</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">For the Indian Air Force, approval was accorded for the procurement of Helicopters, Air Defence Systems, Weapons and Mobile X-Band Doppler Weather Radar System to enhance the air defence and war fighting capabilities. The procurement of Special Utility Helicopters will help the Indian Air Force to meet the important air transport requirements. The X-Band Doppler Weather Radar System will provide high-resolution, localised weather surveillance in forward areas.</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Out of the total AoNs accorded, approximately 82% of the procurements will be made from the Indian Industry.</span></span></p>
+
+<p dir="ltr" style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">***</span></span></p>
+
+<p dir="ltr" style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">VK/Savvy</span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 2328486)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486&text=DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486&title=DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486&text=DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2328486&title=DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p dir=&quot;ltr&quot; style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Defence Acquisition Council (DAC), chaired by Raksha Mantri Shri Rajnath Singh on October&amp;nbsp; 26, 2026, accorded Acceptance of Necessity (AoN) i.e. in-principle administrative to various capital acquisition proposals of the Defence Forces at an estimated cost of about Rs 2,12,000 crore. For the Indian Army, approval was accorded for the procurement of High Mobility Vehicles (HMV), Self-Propelled Tracked Gun System, Gun Shot Response System (GSRS), Light Multi Role Helicopters (LMRH), Very Short-Range Air Defence System (VSHORADS), Platform Based Counter Unmanned Aerial System (C-UAS), Unmanned Aerial System Brick Long Range, Surveillance UAV, Integrated Surveillance and Strike System and Long Range Kamikaze Drone System.&amp;nbsp;&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;ltr&quot; style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The HMVs will enhance operational capabilities, logistic support and mobility in challenging terrains. The Self-Propelled Tracked Gun System will provide matching mobility and firepower to mechanised formations. The GSRS will serve as a force multiplier providing real-time situational awareness of the forces. The LMRH will be used by both the Indian Army and the Indian Air Force for Reconnaissance and Surveillance, Combat, Search and Rescue of troops, Humanitarian Assistance and Disaster Relief etc. The VSHORADS will engage new generation small size aerial threats, while C-UAS will enhance survivability of Tanks in the modern battlefield. The Surveillance and Drone Systems will enhance the surveillance and targeting capabilities of the Indian Army.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;ltr&quot; style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>For the Indian Navy, approval was given for the procurement of Active Offboard Decoy System (AODS) and other major Naval platforms. The AODS will enhance the credibility of anti-missiles defence, especially against modern anti-ship missiles of adversaries. The indigenously designed and constructed major Naval platforms will possess modern-day warfare capabilities and enhance the combat capability of the Navy.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;ltr&quot; style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>For the Indian Air Force, approval was accorded for the procurement of Helicopters, Air Defence Systems, Weapons and Mobile X-Band Doppler Weather Radar System to enhance the air defence and war fighting capabilities. The procurement of Special Utility Helicopters will help the Indian Air Force to meet the important air transport requirements. The X-Band Doppler Weather Radar System will provide high-resolution, localised weather surveillance in forward areas.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;ltr&quot; style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Out of the total AoNs accorded, approximately 82% of the procurements will be made from the Indian Industry.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;ltr&quot; style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>***&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;ltr&quot; style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>VK/Savvy&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="PvVLREZTubrIt9XpWgy1FJEPYyyKwCrkSOQYyAqxrB6o0iMtMdEK5St3wacQfTLmhKiLi8G8JXXcyt6tG9DDIYTrE0rsf8GsvXWeEdrskVJF4DGaPpijvg=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="DGCIS - Department of Government and Consumer Services"
+    />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>DGCIS Application</title>
+    <style>
+      body { margin: 0; background-color: #463E5D; }
+      #pre-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #463E5D;
+        gap: 1.25rem;
+        font-family: sans-serif;
+      }
+      .pl-text {
+        color: #fff;
+        font-size: 0.875rem;
+        letter-spacing: 0.0625rem;
+      }
+      .pl-rings {
+        position: relative;
+        width: 7.5rem;
+        height: 7.5rem;
+      }
+      .pl-ring {
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        border: 0.3125rem solid transparent;
+        animation: pl-spin linear infinite;
+      }
+      .pl-ring-outer  { border-top-color: #ff671f; animation-duration: 2s; }
+      .pl-ring-middle { inset: 1.125rem; border-top-color: #ffffff; animation-duration: 1.5s; }
+      .pl-ring-inner  { inset: 2.25rem; border-top-color: #046a38; animation-duration: 1s; }
+      @keyframes pl-spin { to { transform: rotate(360deg); } }
+    </style>
+    <script type="module" crossorigin src="/assets/index-DBCEBv01.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B4viK8PN.css">
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <div id="pre-loader">
+        <span class="pl-text">Loading ...</span>
+        <div class="pl-rings">
+          <div class="pl-ring pl-ring-outer"></div>
+          <div class="pl-ring pl-ring-middle"></div>
+          <div class="pl-ring pl-ring-inner"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

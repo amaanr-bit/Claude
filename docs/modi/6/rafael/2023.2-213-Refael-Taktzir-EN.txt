@@ -1,0 +1,415 @@
+State Comptroller Report | February 2023
+
+
+
+
+Government-Owned Defense Industries
+
+The Financial
+Statements of Rafael
+Advanced Defense
+Systems Ltd. – State
+of the Company and
+its Risks
+                                                                 State Comptroller Report | February 2023
+
+
+
+
+                                                                                                                              Abstract | The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+The Financial Statements of Rafael
+Advanced Defense Systems Ltd. – State of
+the Company and its Risks
+
+
+
+Rafael Advanced Defense Systems Ltd. (Rafael) is a government-owned company specializing
+in the development of munition and defense systems for air, land, and sea, as well as solutions
+for ICT, intelligence gathering and processing, and cyber warfare. Rafael comprises seven
+divisions; three of which are business divisions − Air Defense Division, Air & Intelligence
+Division, and Land & Naval Division. The consolidated company's financial statements include
+its statements and the statements of its subsidiaries (Rafael Group)1. In 2021, Rafael Group's
+revenue turnover was about NIS 10 billion, 49% of which were from export, and the Group's
+accumulated profit, at the end of 2021, was NIS 4.5 billion. On December 31 st, 2021, 9,517
+employees were employed by Rafael Group; 8,019 of them were employed at Rafael.
+
+In its annual statements, Rafael noted that it is highly dependent on the Defense budget: a
+significant share of the company's activity depends on the State of Israel's Defense budget,
+and erosion of the Defense budget or changes in Defense priorities in the state of Israel might
+compromise the company's engagements and financial results. It should be noted that a
+"continual" state budget was applied in 2019−20202; and by Rafael's annual statements for
+2019 and 2020 in light of this, there was a delay in receiving orders from the Ministry of
+Defense in those years.
+
+The covid-19 global pandemic broke out in the first quarter of 2020. BY Rafael's annual
+statement for 2020 the definition of the company as an essential enterprise enabled it to
+continue functioning in a reasonable manner relative to other companies in the economy since
+it continued to operate and perform optimally considering the circumstances and restrictions;
+and it took measures allowing it to maintain its operating profit. It was further noted that the
+company suffered in 2020 mainly due to receiving new orders from overseas on a scale smaller
+than the budget target and in the operating results of some of the subsidiaries; throughout
+this period, there was no indication to problems related to financing the Company's activities.
+Rafael's annual statement for 2021 states that the spread of Covid-19 brought about
+disruption in the supply chain.
+
+
+
+1    The financial data included in this report refer to the group's activity, unless indicated otherwise. Financial data
+     are presented in nominal terms.
+
+2    The Basic Law: The State Economy states that a "continual budget year" is a fiscal year that by the beginning of
+     which no budget law had been passed. According to this law, in such a year, every month the government is
+     entitled to spend 1/12 of the governmental expenditure of the previous year or of the governmental expenditure
+     ceiling of the previous year.
+
+
+
+                                                                                                                        | 175 |
+                The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+
+
+
+
+      In April 2021, Rafael consolidated Aeronautics Ltd. and Controp Precision Technologies Ltd.
+      in its financial statements3.
+
+
+
+
+          about                                   about
+          NIS 17.9                                NIS 46.5
+          billion                                 billion                                     about 50%
+          Rafael Group's total assets as          Rafael Group's Revenues in                  of Rafael's revenues derive
+          of December 31 st, 2021                 2017−2021                                   from the Defense budget
+
+
+
+
+                                                  NIS
+          13%                                     663 million                                 only 4 directors
+          decline rate in Rafael's                the total current dividends                 served on Rafael's board of
+          operating profit from its sales         declared by Rafael in                       directors as of the end of
+          revenues from 2017 (6.1%) to            2017−2021, compared to                      2021
+          2021 (5.3%)                             cumulative revenues of about
+                                                  NIS 46 billion and accumulated
+                                                  net profit of over NIS 2 billion
+
+
+
+
+      Audit Actions
+              From October 2021 to July 2022, the State Comptroller's Office examined aspects of
+              Rafael's business and financial status, as presented in its Annual Financial Statements
+              for 2017−2021 (the examined period) and in its documents. In addition, corporate
+              governance aspects were also examined. The audit was conducted at Rafael.
+              Supplementary audit actions were conducted at the Government Companies Authority,
+              the Ministry of Defense (IMOD), and Israel Aerospace Industries Ltd. (IAI).
+
+              The sub-committee of the State Control Committee of the Knesset decided not to submit
+              the full report to the Knesset but rather to publish only sections of it, to avoid harm to
+              the state's international commercial relations under article 17 of the State Comptroller
+              Law, 1958 [consolidated version].
+
+
+
+      3       Rafael and Aeronautics hold an equal share (50%) of Controp. Aeronautics and Controp's financial statements
+              were initially consolidated on April 1st, 2021, after Rafael gained control of Aeronautics.
+
+
+
+| 176 |
+                                                              State Comptroller Report | February 2023
+
+
+
+
+                                                                                                                       Abstract | The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+Key Findings
+
+    Revenues & Profitability
+
+    •     In 2020−2021, Rafael Group's sales revenues decreased (Aeronautics and Controp's
+          data excluded) by 3% and 1%, respectively. In those years, Rafael Group did not
+          fully meet the budget targets. Rafael's sales revenues in 2017−2021 were about
+          NIS 9.3 billion a year on average, 38% lower than that of Elbit Systems Ltd., and
+          33% lower than that of IAI (and approx. 10% lower than the military sector of IAI).
+
+    •     About 50% of Rafael's sales revenues derive from the Defense budget. It leads to
+          high dependency on the Defense budget and may compromises the company's
+          business results in case of budgetary instability or a decrease in the Shekel-based
+          Defense budget.
+
+    •     The gross, operating, and net profit of Rafael decreased in 2017−2019 by 1.6%,
+          0.8% and 1.4%, respectively.
+
+    Overseas Order Volume – in 2017−2021, the volume of overseas orders Rafael
+    received (solo) was about 53% on average out of all orders, which is 7% lower than the
+    stabilization targets set in Rafael's strategic plan for 2021−2030 − 60%. In 2021, there
+    was a 12% reduction in the relative rate of overseas orders compared to 2020, and the
+    average rate of overseas orders in 2020−2021 decreased by 9% compared to 2019.
+
+    Profitability Embedded in the Order Backlog – the rate of gross profit embedded
+    in the order backlog of the main projects4 increased in 2017−2020 by 2.6% from 16.7%
+    to 19.3%; in 2021 it decreased by 0.9%. In 2018−2021 there was an evident trend of
+    decrease in the rate of project profitability5 embedded in the order backlog of mixed
+    projects6 and in main development projects (an accumulative reduction of 3.6%), as
+    opposed to a 4% increase in profitability rate of production-based projects. These
+    changes, and the consistent decrease in project profitability in 2020−2021 in particular,
+    present a change in the upward trend that was typical of Rafael's order backlog
+    profitability in 2018−2019. Moreover, the average gross profit rate embedded in the
+    order backlog of the main projects in 2017−2021 is 3.2 percentage points lower than
+    the company's (solo) average gross profit in those years.
+
+
+4   Approx. 150 projects (annual average) between 2017−2021 intended for the local market and export, were
+    ordered on the basis of "fixed price" engagement, the volume of each is over USD 10 million.
+
+5   Project Profitability − gross profit minus general and administrative expenses and minus selling and marketing
+    expenses, not including R&D costs which are calculated in accordance with accounting principles.
+
+6   Mixed Projects − projects that include Development and Production.
+
+
+
+                                                                                                                 | 177 |
+           The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+
+
+
+
+          Change in Multi-Annual Profitability of Main Projects
+
+          •    As of December, 31st, 2021, the accumulative volume of orders deriving from
+               Rafael's 163 main projects at that time was NIS 51 billion; out of this amount NIS
+               28 billion were recognized as revenues in Rafael's solo statements. The forecast of
+               average project profitability and operating profitability rates for December 31st,
+               2021, in mixed projects (projects designated for both the local market and for
+               export) and in export development projects is lower than the forecast of profitability
+               rate of these projects on order date.
+
+          •    About half of the predicted operating loss as of December 31st, 2021, from some of
+               Rafael's projects, originates from several IMOD development projects; the loss is
+               attributed to Rafael's R&D costs (internal R&D).
+
+          Rate of Payroll Cost from Sales – the rate of payroll cost out of sales revenues
+          increased by 4% in 2018−2021. Furthermore, compared to a 5% average increase in
+          the workforce and a 3% average increase in sales revenues in those years, the payroll
+          cost increased by 13% (more than twice of the increase in the workforce), and the
+          average payroll cost per employee increased by 7%. In 2021, the total payroll costs and
+          payroll costs per employee increased by 3.6% and 2.5%, respectively. The increase in
+          the index of wage costs relative to sales revenue directly affects the company's
+          profitability and competitiveness.
+
+          Meeting Contract Milestones – there is a certain gap in meeting milestones in
+          Rafael's projects.
+
+          Investment in Investee Companies – in 2017−2021, Rafael partially implemented
+          the annual budget for acquisitions of company shares. The accumulative net profit of
+          Rafael's investees before amortization 7 in 2017 − 2021 was about NIS 264 million
+          compared with a higher forecast. Regarding accumulative net profit after amortization in
+          2017−2021, the investees lost a cumulative sum of about NIS 16 million as opposed to
+          the profitability forecast.
+
+          Distribution of Dividends
+
+          •    In 2017−2021, Rafael declared NIS 663 million of current dividends out of a net
+               profit of over NIS 2 billion and total revenues of over NIS 46 billion. In 2019−2021,
+               Rafael's board of directors did not carry out a process of determining the sum of
+               the current dividend and date of payment as required by the relevant Authority's
+               circular, and the Government Companies Authority did not insist on the execution
+               of such a process.
+
+
+
+
+      7   Amortization of surplus on investment, goodwill and intangible assets.
+
+
+| 178 |
+                                                    State Comptroller Report | February 2023
+
+
+
+
+                                                                                                       Abstract | The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+  •    Government resolutions on receiving special dividends from governmental
+       companies were not fully implemented.
+
+  Staffing of Rafael's Board of Directors – as of the end of 2021, the number of
+  directors at Rafael (with an annual revenue of NIS 10 billion) was only four. Companies
+  classified by the Government Companies Authority as having a level of complexity similar
+  to that of Rafael (such as Israel Electric Corporation and IAI), a minimum number of
+  directors was defined for the activities of the Board of Directors, while Rafael did not
+  define this number. For comparison, although the date of the directors' first term
+  termination was known in advance, the authorized ministers and the Government
+  Companies Authority had not reappointed the directors or appointed new ones, so at the
+  end of 2021, only four directors served at Rafael's board of directors, as opposed to ten
+  directors at Israel Electric Corporation and nine directors at IAI.
+
+  Appointment of an Auditing Accountant – given the deficient panel of the
+  committee in charge of appointing auditing accountants, auditing accountants have not
+  been replaced on time at governmental companies for an extended period. The same
+  auditing accountant has served at Rafael for over 15 years, contrary to governmental
+  companies' regulations.
+
+
+
+
+  Increase in Order Backlog Volume – in 2017−2021, Rafael Group's order backlog
+  increased by about 19.5%, and by 16%, without Aeronautics and Controp's order
+  backlog. This while contending in 2020 − 2021 with the effects of Covid-19 and a
+  "continual state budget." On December 31st, 2021, the Group's order backlog was about
+  NIS 28.8 billion, which are 2.9 times its annual revenues for the same year. Such order
+  backlog provides the company with income security for the medium term.
+
+
+
+
+Key Recommendations
+  Revenues and Profitability – it is recommended that Rafael's management consider
+  measures necessary to meet sales revenues targets included in the budget; examine the
+  extent and characteristics of the company's dependency on the IMOD, including as its
+  major client, and form an action plan to mitigate the entailed risks. Moreover, it is
+  recommended that Rafael's management review the causes that hinder its operating profit
+  and define the measures necessary for increasing it.
+
+  Change in Main Projects' Multi-Annual Profitability – it is recommended that
+  Rafael's management review the assumptions and estimates used to determine the
+  forecast of profitability rates at the time of ordering. It is further recommended that Rafael's
+  management analyze the causes for the decline in projects' profitability throughout the
+
+
+
+                                                                                                 | 179 |
+           The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+
+
+
+
+          years and present its findings, including the necessary measures to minimize this trend, to
+          the board of directors. As for the company's activities in the local market (especially with
+          regards to the IMOD) about all types of projects – it is recommended that the company's
+          management examine it, present the findings to the board of directors to form guidelines,
+          about, for example, the minimal profitability needed for such activities. Moreover, these
+          guidelines should be anchored in the company's signature authorization policy.
+
+          Meeting Contract Milestones – it is recommended that Rafael's management continue
+          to examine the management and control processes of specific projects, in which there were
+          certain gaps, from the initiation and quoting stage to their current implementation status.
+          It is further recommended that Rafael's management and board of directors get more
+          involved in the issue, particularly in the detailed analysis of the reasons and lessons learned
+          and their assimilation into the company's activities.
+
+          Investment in Investee Companies – given the gap between the forecasted results
+          of the investees and the actual results, it is recommended that Rafael's management
+          examines the quality of its forecasts and form more accurate measures for future
+          estimations. It is further recommended that the company's board of directors continue to
+          follow up on the performance of the investees, including the reasons for the losses from
+          the investments thereof, the added value that they are supposed to provide to Rafael,
+          including income deriving from dividends and profit distribution and the companies value
+          targets.
+
+          Distribution of Dividends
+
+          •    It is recommended that the Government Companies Authority follow up on
+               implementing of its guidelines regarding the dividend distribution and reporting
+               thereof, and if needed, act vis-a-vis the board of directors. In addition, it is
+               recommended that the Authority form a plan for implementing government
+               resolutions regarding special dividend distribution, including guidelines and
+               implementation mechanisms, and have it approved by the government.
+
+          •    Rafael's Board of Directors should hold an annual discussion before the yearly
+               statements are approved on the designation of its profits, and decide whether the
+               company can meet its obligation to distribute current dividends at 50% of its profits.
+
+          Staffing of Rafael's Board of Directors – It is recommended that the Government
+          Companies Authority, in coordination with Rafael, consider changing the Company's articles
+          of association and set a minimal number of board members, considering the size of the
+          company and the complexity of its activity. It is further recommended that the authorized
+          ministers and the Government Companies Authority, according to its role on that matter,
+          ensure that the process of selecting new directors on behalf of the state or extending the
+          term of serving directors starts in time, before the end of the term. Moreover, it is
+          recommended that the Government Companies Authority consider forming an accelerated
+          appointment process for an additional service term of directors in governmental companies;
+
+
+| 180 |
+                                                       State Comptroller Report | February 2023
+
+
+
+
+                                                                                                            Abstract | The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+      that a gradual turnover of directors is implemented, and that the possibility of determining
+      a differential term duration for the company directors is considered, according to the
+      companies' complexity level and classification.
+
+
+
+
+    Rate of Rafael's Gross, Operating and Net Profits, 2017–2021
+
+
+
+
+Acoourding to Rafael Group's financial statements for 2017–2021, processed by the State Comptroller
+Office.
+
+
+
+
+                                                                                                      | 181 |
+            The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+
+
+
+
+          Rate of Operating Profit in Israel's Three Major Defense
+          Industries, 2017–2021
+
+
+
+
+      According to the financial statements of Rafael, IAI, and Elbit Systems Ltd. for 2017−2021, the average
+      annual exchange rate according to the Bank of Israel data, processed by the State Comptroller Office.
+      *    Including data of Aeronautics Ltd. and Controp Precision Technologies Ltd.
+
+
+
+
+| 182 |
+                                                     State Comptroller Report | February 2023
+
+
+
+
+                                                                                                       Abstract | The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+Summary
+Rafael, one of the major governmental companies in Israel, has advanced and unique
+capabilities and technologies, engaged in defense, including the development and
+manufacture of weapons for the IDF and the sale of a range of defense related products
+around the world. Maintaining Rafael's business and financial stability is one of Israel's defense
+and economic interests. Analysis of Rafael's business results in recent years indicates that
+alongside accumulative revenues of NIS 46.5 billion in 2017−2021, and accumulative profits
+of NIS 4.5 billion as of December 31st, 2021, the company faced some difficulties, including a
+decline in revenues (without taking subsidiaries into account) in 2020−2021; a decrease in
+operating profit compared to 2020; operation loss forecasts in several projects; certain gaps
+in the contracts milestones and difficulty in meeting some of its business objectives.
+
+It is recommended that the Company's management update its strategic plan, given the
+findings and recommendations noted in this report and according to the financial targets
+agreed upon with the Government Companies Authority. The plan should be examined and
+approved by the Board of Directors. It is further recommended that the Government
+Companies Authority follows up on the process of devising the strategy and implementing it.
+
+
+
+
+                                                                                                 | 183 |
+          The Financial Statements of Rafael Advanced Defense Systems Ltd. – State of the Company and its Risks
+
+
+
+
+| 184 |
+

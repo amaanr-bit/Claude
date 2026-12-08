@@ -1,0 +1,1171 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1753559" /><meta property="og:description" content="Key Highlights:
+
+
+	MRSAM provides air defence against aerial threats like fighter aircraft, UAVs, guided and unguided munitions &amp; cruise missiles
+	Capable of engaging multiple targets at ranges up" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/userfiles/image/PIC139ZN.jpg" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/userfiles/image/PIC139ZN.jpg" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="ubhwv7qxibyjq2yxnmha-f-ed5ffc249-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"h2","ak.rid":"9dc28cd","ak.r":41993,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":8192,"ak.gh":"23.52.43.152","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1796696846","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==rDM6aL+ZJXeqw/SarLqbiTs0L5JRDnu+zldyfgQ9sQfkpLxkenFaUIoLwiks7rjzDltx1rAFE5rScdd9NkkhkLsPRgfLhgj91UgisfjxEP7E1CJgec7A3sz3sTeWLHiDkdzArVOD4zzEFm+4JFhmaJqnBCTfioDFdkypBaTd8slySQtrnE3i3s3RH6WX39t5kKBDZTs0KdGiRcRsrAWvoXAuHHULZasJZc5VCSk+Xrz5pcb0LAoMk4Xmj6u/uA/kBb5Zo3uIC7ib1wb44Eb5E5KCcq6LBvFX/PxtMSFIao5P4QULSV9nPs5G6Tck7bj+H98odRItqrYwtqwPVktvWb8qemI0HY3l4YVIRBdkgjW3kkzgRIgvAmg5qVuxuOwNrjP1HrW5Oujxe+UJk+RJHSdfl+Higi8H1flfjed2K0Y=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1753559&amp;reg=3&amp;lang=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="wX33gC1SYzf38h3a0qT/+nVVuLk4ppEFBbbyE5Oa5MaKQQrhQttKMi2+wT2OSkqUWsFhssJHcP/UYuLefho4UrQlXP04Rdeomiyg3XC/33CZRfwv8phACU9uzc3UYczCXYMZi7tbD3WHyGWO3L+0hFsdtIXa6zmpAcW4HDstvxlRRkv3EEK6bw9bygMinE8FbInOktbq+EZwM1jsCnfbVngHgt6DotC4OAigzyIbl5+2ELJvENk0zdjcoW32Cw7r8SvmhaQkse68BXmVcWhPt1BpvLw=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1753559" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Defence
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"><br/>MRSAM will prove to be a game changer in the air-defence-system: Raksha Mantri <br/><br/>Terms it as a giant leap towards achieving ‘Aatmanirbhar Bharat’</span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              09 SEP 2021 5:53PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><em>Key Highlights</em>:</span></span></span></p>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>MRSAM provides air defence against aerial threats like fighter aircraft, UAVs, guided and unguided munitions &amp; cruise missiles</strong></span></span></span></li>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>Capable of engaging multiple targets at ranges up to 70 kilometres</strong></span></span></span></li>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>Indigenously developed rocket motor &amp; control system for achieving high manoeuvrability</strong></span></span></span></li>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>State-of-the-art missile system</strong></span></span></span></li>
+</ul>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">In a significant boost to India&rsquo;s defence capabilities, the first deliverable Firing Unit (FU) of Medium Range Surface to Air Missile (MRSAM) System was handed over to Indian Air Force (IAF) in the presence of Raksha Mantri Shri Rajnath Singh at Air Force Station, Jaisalmer in Rajasthan on September 09, 2021. The MRSAM (IAF) is an advanced network centric combat Air Defence System developed jointly by Defence Research and Development Organisation (DRDO) and Israel Aerospace Industries (IAI) in collaboration with the Indian industry comprising of private and public sectors including MSMEs.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">Secretary, Department of Defence R&amp;D &amp; Chairman DRDO Dr G Satheesh Reddy handed over the first deliverable Firing Unit to Chief of Air Staff Air Chief Marshal R K S Bhadauria in the presence of Shri Rajnath Singh. During the event, DRDO and IAI officials demonstrated the capabilities of MRSAM system, as part of On-Site Acceptance Test (OSAT).</span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">In his address, Shri Rajnath Singh lauded the joint efforts of DRDO, IAI, various inspection agencies, public &amp; private industry partners in developing, what he termed, one of the best state-of-the-art missile systems in the world. &ldquo;With the handing over of MRSAM system to IAF, we have taken a giant leap towards achieving &lsquo;Aatmanirbhar Bharat&rsquo; as envisioned by our Prime Minister Shri Narendra Modi. It will prove to be a game changer in the air-defence-system,&rdquo; he said.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">The Raksha Mantri reiterated the Government&rsquo;s resolve to strengthen the security infrastructure of the country to deal with any challenges arising out of the rapidly changing global strategic scenario. He stated that modernisation of the Armed Forces and building a self-reliant defence industry are being accorded top priority. Stressing on the need for a strong military, he said Government is leaving no stone unturned to ensure the security and overall development of the country. He listed out the measures taken by the Government, including setting up of Defence Industrials Corridors in Uttar Pradesh and Tamil Nadu; corporatisation of Ordnance Factory Board; notification of two positive indigenisation lists of over 200 items to increase exports and Transfer of Technology (ToT) by DRDO to the private sector. He expressed confidence that India will soon become self-reliant in defence manufacturing as well as a global manufacturing hub of defence systems. </span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">Shri Rajnath Singh reaffirmed the Government&rsquo;s commitment to bolster the technological base through indigenous research, design and development, with focus on &#39;Make in India, &#39;Make for the world&#39;. He highlighted that close cooperation between technology partners &amp; friendly countries has led to rapid progress towards realising this vision and development of MRSAM is a great example of such collaborative effort. </span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">The Raksha Mantri described the development of MRSAM system as a shining example of the close partnership between India and Israel, adding that handing over of the system to IAF has taken this decades-old friendship to greater heights. It has played an important role in strengthening the defence industrial base of India and Israel, he added. On the creation of new test facilities and infrastructure in the development of this programme, Shri Rajnath Singh said it will be helpful in producing quality products for both the countries in the future. He termed the sub-systems being manufactured for this programme as a great example of synergy between Indian public and private sector companies.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">On the occasion, the Raksha Mantri remembered former President Dr A P J Abdul Kalam, terming him a visionary who paved the way for self-reliance in defence sector, especially in the missile development programme. He said around 30 years ago Dr Kalam initiated the Integrated Missile Development Programme at a time when scientists were facing various restrictions in the field of technology. Despite all this, the Raksha Mantri said, the success of the programme not only ensured self-reliance in missile development, but also thwarted possibility of any cross-border threat.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">The MRSAM system provides point and area air defence for ground assets against a wide range of threats including fighter aircraft, UAVs, helicopters, guided and unguided munitions, sub-sonic &amp; supersonic cruise missiles etc. It is capable of engaging multiple targets at ranges up to 70 kms in severe saturation scenarios. The missile is powered by indigenously developed rocket motor and control system for achieving high manoeuvrability during the terminal phase.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">The firing unit comprises of Missiles, Combat Management System (CMS), Mobile Launcher Systems (MLS), Advanced Long Range Radar, Mobile Power System (MPS), Radar Power System (RPS), Reloader Vehicle (RV) and Field Service Vehicle (FSV).</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">Speaking on the occasion, Chief of Air Staff Air Chief Marshal R K S Bhadauria congratulated the efforts of the entire team of MRSAM (IAF) and stated that the system will bolster the air defence capabilities of the country. DRDO Chairman Dr G Satheesh Reddy complimented the teams involved in the development of MRSAM System.</span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">Chief of Defence Staff General Bipin Rawat, AOC-in-C SWAC Air Marshal Sandeep Singh and President &amp; IAI CEO Mr Boaz Levy and other senior civil &amp; military officials were also present on the occasion.</span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/PIC139ZN.jpg" style="height:520px; width:620px" /></span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/PIC2MDDO.jpg" style="height:520px; width:620px" /></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>ABB/Nampi/DK/Savvy</strong></span></span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 1753559)</span>
+                <span id="lblViews">Visitor Counter : 15298</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1753632' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1753742' target="_blank">
+                            हिन्दी </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1753688' target="_blank">
+                            Punjabi </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1753600' target="_blank">
+                            Tamil </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1753601' target="_blank">
+                            Tamil </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1753559"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1753559"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1753559"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1753559"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1753559"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Defence
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            <div style='height:30px;width:100%;'></div>MRSAM will prove to be a game changer in the air-defence-system: Raksha Mantri <div style='height:30px;width:100%;'></div><div style='height:30px;width:100%;'></div>Terms it as a giant leap towards achieving ‘Aatmanirbhar Bharat’
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          09 SEP 2021 5:53PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><em>Key Highlights</em>:</span></span></span></p>
+
+<ul>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>MRSAM provides air defence against aerial threats like fighter aircraft, UAVs, guided and unguided munitions &amp; cruise missiles</strong></span></span></span></li>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>Capable of engaging multiple targets at ranges up to 70 kilometres</strong></span></span></span></li>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>Indigenously developed rocket motor &amp; control system for achieving high manoeuvrability</strong></span></span></span></li>
+	<li style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>State-of-the-art missile system</strong></span></span></span></li>
+</ul>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">In a significant boost to India&rsquo;s defence capabilities, the first deliverable Firing Unit (FU) of Medium Range Surface to Air Missile (MRSAM) System was handed over to Indian Air Force (IAF) in the presence of Raksha Mantri Shri Rajnath Singh at Air Force Station, Jaisalmer in Rajasthan on September 09, 2021. The MRSAM (IAF) is an advanced network centric combat Air Defence System developed jointly by Defence Research and Development Organisation (DRDO) and Israel Aerospace Industries (IAI) in collaboration with the Indian industry comprising of private and public sectors including MSMEs.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">Secretary, Department of Defence R&amp;D &amp; Chairman DRDO Dr G Satheesh Reddy handed over the first deliverable Firing Unit to Chief of Air Staff Air Chief Marshal R K S Bhadauria in the presence of Shri Rajnath Singh. During the event, DRDO and IAI officials demonstrated the capabilities of MRSAM system, as part of On-Site Acceptance Test (OSAT).</span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">In his address, Shri Rajnath Singh lauded the joint efforts of DRDO, IAI, various inspection agencies, public &amp; private industry partners in developing, what he termed, one of the best state-of-the-art missile systems in the world. &ldquo;With the handing over of MRSAM system to IAF, we have taken a giant leap towards achieving &lsquo;Aatmanirbhar Bharat&rsquo; as envisioned by our Prime Minister Shri Narendra Modi. It will prove to be a game changer in the air-defence-system,&rdquo; he said.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">The Raksha Mantri reiterated the Government&rsquo;s resolve to strengthen the security infrastructure of the country to deal with any challenges arising out of the rapidly changing global strategic scenario. He stated that modernisation of the Armed Forces and building a self-reliant defence industry are being accorded top priority. Stressing on the need for a strong military, he said Government is leaving no stone unturned to ensure the security and overall development of the country. He listed out the measures taken by the Government, including setting up of Defence Industrials Corridors in Uttar Pradesh and Tamil Nadu; corporatisation of Ordnance Factory Board; notification of two positive indigenisation lists of over 200 items to increase exports and Transfer of Technology (ToT) by DRDO to the private sector. He expressed confidence that India will soon become self-reliant in defence manufacturing as well as a global manufacturing hub of defence systems. </span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">Shri Rajnath Singh reaffirmed the Government&rsquo;s commitment to bolster the technological base through indigenous research, design and development, with focus on &#39;Make in India, &#39;Make for the world&#39;. He highlighted that close cooperation between technology partners &amp; friendly countries has led to rapid progress towards realising this vision and development of MRSAM is a great example of such collaborative effort. </span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">The Raksha Mantri described the development of MRSAM system as a shining example of the close partnership between India and Israel, adding that handing over of the system to IAF has taken this decades-old friendship to greater heights. It has played an important role in strengthening the defence industrial base of India and Israel, he added. On the creation of new test facilities and infrastructure in the development of this programme, Shri Rajnath Singh said it will be helpful in producing quality products for both the countries in the future. He termed the sub-systems being manufactured for this programme as a great example of synergy between Indian public and private sector companies.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">On the occasion, the Raksha Mantri remembered former President Dr A P J Abdul Kalam, terming him a visionary who paved the way for self-reliance in defence sector, especially in the missile development programme. He said around 30 years ago Dr Kalam initiated the Integrated Missile Development Programme at a time when scientists were facing various restrictions in the field of technology. Despite all this, the Raksha Mantri said, the success of the programme not only ensured self-reliance in missile development, but also thwarted possibility of any cross-border threat.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">The MRSAM system provides point and area air defence for ground assets against a wide range of threats including fighter aircraft, UAVs, helicopters, guided and unguided munitions, sub-sonic &amp; supersonic cruise missiles etc. It is capable of engaging multiple targets at ranges up to 70 kms in severe saturation scenarios. The missile is powered by indigenously developed rocket motor and control system for achieving high manoeuvrability during the terminal phase.</span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">The firing unit comprises of Missiles, Combat Management System (CMS), Mobile Launcher Systems (MLS), Advanced Long Range Radar, Mobile Power System (MPS), Radar Power System (RPS), Reloader Vehicle (RV) and Field Service Vehicle (FSV).</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><span style="color:#333333">Speaking on the occasion, Chief of Air Staff Air Chief Marshal R K S Bhadauria congratulated the efforts of the entire team of MRSAM (IAF) and stated that the system will bolster the air defence capabilities of the country. DRDO Chairman Dr G Satheesh Reddy complimented the teams involved in the development of MRSAM System.</span></span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">Chief of Defence Staff General Bipin Rawat, AOC-in-C SWAC Air Marshal Sandeep Singh and President &amp; IAI CEO Mr Boaz Levy and other senior civil &amp; military officials were also present on the occasion.</span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/PIC139ZN.jpg" style="height:520px; width:620px" /></span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/PIC2MDDO.jpg" style="height:520px; width:620px" /></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="background-color:white"><strong>ABB/Nampi/DK/Savvy</strong></span></span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 1753559)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559&text=DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559&title=DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559&text=DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1753559&title=DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="DRDO hands over air defence missile (MRSAM) System to Indian Air Force in presence of Raksha Mantri Shri Rajnath Singh at Jaisalmer, Rajasthan" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" value="&lt;br/>MRSAM will prove to be a game changer in the air-defence-system: Raksha Mantri &lt;br/>&lt;br/>Terms it as a giant leap towards achieving ‘Aatmanirbhar Bharat’" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;em>Key Highlights&lt;/em>:&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;ul>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;strong>MRSAM provides air defence against aerial threats like fighter aircraft, UAVs, guided and unguided munitions &amp;amp; cruise missiles&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/li>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;strong>Capable of engaging multiple targets at ranges up to 70 kilometres&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/li>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;strong>Indigenously developed rocket motor &amp;amp; control system for achieving high manoeuvrability&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/li>
+	&lt;li style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;strong>State-of-the-art missile system&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/li>
+&lt;/ul>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>In a significant boost to India&amp;rsquo;s defence capabilities, the first deliverable Firing Unit (FU) of Medium Range Surface to Air Missile (MRSAM) System was handed over to Indian Air Force (IAF) in the presence of Raksha Mantri Shri Rajnath Singh at Air Force Station, Jaisalmer in Rajasthan on September 09, 2021. The MRSAM (IAF) is an advanced network centric combat Air Defence System developed jointly by Defence Research and Development Organisation (DRDO) and Israel Aerospace Industries (IAI) in collaboration with the Indian industry comprising of private and public sectors including MSMEs.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;span style=&quot;color:#333333&quot;>Secretary, Department of Defence R&amp;amp;D &amp;amp; Chairman DRDO Dr G Satheesh Reddy handed over the first deliverable Firing Unit to Chief of Air Staff Air Chief Marshal R K S Bhadauria in the presence of Shri Rajnath Singh. During the event, DRDO and IAI officials demonstrated the capabilities of MRSAM system, as part of On-Site Acceptance Test (OSAT).&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>In his address, Shri Rajnath Singh lauded the joint efforts of DRDO, IAI, various inspection agencies, public &amp;amp; private industry partners in developing, what he termed, one of the best state-of-the-art missile systems in the world. &amp;ldquo;With the handing over of MRSAM system to IAF, we have taken a giant leap towards achieving &amp;lsquo;Aatmanirbhar Bharat&amp;rsquo; as envisioned by our Prime Minister Shri Narendra Modi. It will prove to be a game changer in the air-defence-system,&amp;rdquo; he said.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;span style=&quot;color:#333333&quot;>The Raksha Mantri reiterated the Government&amp;rsquo;s resolve to strengthen the security infrastructure of the country to deal with any challenges arising out of the rapidly changing global strategic scenario. He stated that modernisation of the Armed Forces and building a self-reliant defence industry are being accorded top priority. Stressing on the need for a strong military, he said Government is leaving no stone unturned to ensure the security and overall development of the country. He listed out the measures taken by the Government, including setting up of Defence Industrials Corridors in Uttar Pradesh and Tamil Nadu; corporatisation of Ordnance Factory Board; notification of two positive indigenisation lists of over 200 items to increase exports and Transfer of Technology (ToT) by DRDO to the private sector. He expressed confidence that India will soon become self-reliant in defence manufacturing as well as a global manufacturing hub of defence systems. &lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;span style=&quot;color:#333333&quot;>Shri Rajnath Singh reaffirmed the Government&amp;rsquo;s commitment to bolster the technological base through indigenous research, design and development, with focus on &amp;#39;Make in India, &amp;#39;Make for the world&amp;#39;. He highlighted that close cooperation between technology partners &amp;amp; friendly countries has led to rapid progress towards realising this vision and development of MRSAM is a great example of such collaborative effort. &lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>The Raksha Mantri described the development of MRSAM system as a shining example of the close partnership between India and Israel, adding that handing over of the system to IAF has taken this decades-old friendship to greater heights. It has played an important role in strengthening the defence industrial base of India and Israel, he added. On the creation of new test facilities and infrastructure in the development of this programme, Shri Rajnath Singh said it will be helpful in producing quality products for both the countries in the future. He termed the sub-systems being manufactured for this programme as a great example of synergy between Indian public and private sector companies.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>On the occasion, the Raksha Mantri remembered former President Dr A P J Abdul Kalam, terming him a visionary who paved the way for self-reliance in defence sector, especially in the missile development programme. He said around 30 years ago Dr Kalam initiated the Integrated Missile Development Programme at a time when scientists were facing various restrictions in the field of technology. Despite all this, the Raksha Mantri said, the success of the programme not only ensured self-reliance in missile development, but also thwarted possibility of any cross-border threat.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>The MRSAM system provides point and area air defence for ground assets against a wide range of threats including fighter aircraft, UAVs, helicopters, guided and unguided munitions, sub-sonic &amp;amp; supersonic cruise missiles etc. It is capable of engaging multiple targets at ranges up to 70 kms in severe saturation scenarios. The missile is powered by indigenously developed rocket motor and control system for achieving high manoeuvrability during the terminal phase.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>The firing unit comprises of Missiles, Combat Management System (CMS), Mobile Launcher Systems (MLS), Advanced Long Range Radar, Mobile Power System (MPS), Radar Power System (RPS), Reloader Vehicle (RV) and Field Service Vehicle (FSV).&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;span style=&quot;color:#333333&quot;>Speaking on the occasion, Chief of Air Staff Air Chief Marshal R K S Bhadauria congratulated the efforts of the entire team of MRSAM (IAF) and stated that the system will bolster the air defence capabilities of the country. DRDO Chairman Dr G Satheesh Reddy complimented the teams involved in the development of MRSAM System.&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>Chief of Defence Staff General Bipin Rawat, AOC-in-C SWAC Air Marshal Sandeep Singh and President &amp;amp; IAI CEO Mr Boaz Levy and other senior civil &amp;amp; military officials were also present on the occasion.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;img alt=&quot;&quot; src=&quot;https://static.pib.gov.in/WriteReadData/userfiles/image/PIC139ZN.jpg&quot; style=&quot;height:520px; width:620px&quot; />&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;img alt=&quot;&quot; src=&quot;https://static.pib.gov.in/WriteReadData/userfiles/image/PIC2MDDO.jpg&quot; style=&quot;height:520px; width:620px&quot; />&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;background-color:white&quot;>&lt;strong>ABB/Nampi/DK/Savvy&lt;/strong>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="H5R-wqzfhiVcdyi2Zs6DOqB1ehWh-Qwn6AdLRWmkhZaflrKvVuqOIU_kT8_Lq6B8zX3rNk9IrJu6SOkDKRIS2tTJfPhQa9G8MTKgWu-WBBG2WRFPAUr0kw=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

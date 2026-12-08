@@ -671,3 +671,33 @@ Other points that differ from what you expected:
 - The Amnesty report says nothing about licensing minutes or removed company names.
 - BEL's annual report: a BEL–IAI joint venture (BEL 40%, IAI 60%) incorporated 25 Sep 2024 for MRSAM product support; BEL put in ₹164 lakh; the report says the Israel conflict has "no material financial impact" on its Israeli contracts but lists none.
 - HAL's annual report never names Israel, Elbit or IAI; HALBIT appears only as a 50% joint venture with an unnamed partner.
+
+## Leads you can source yourself (not in either IFF article)
+
+These are leads, not findings: nothing below has been obtained or verified. "Not in IFF" means a text search of both full articles (`docs/iff/articles/`) found no mention. IFF-1 says it has filed an RTI for the Home Minister's note, and IFF-2 describes a GeM tracker (21 Sep to 6 Nov 2026), so do not duplicate those.
+
+| # | What to get | Where / how | What it would show | Not in IFF |
+|---|---|---|---|---|
+| L1 | Tenders titled "Cyber Forensic-cum-Training Laboratory" or carrying "CCPWC" | State e-procurement portals and GeM (Indian connection). Search "CCPWC", "Cyber Forensic cum Training", then UFED, Cellebrite, XRY, Oxygen | Direct link between Nirbhaya money (CCPWC is a Nirbhaya scheme; ₹132.93 cr released per LS U2667) and phone-extraction tools | CCPWC and Nirbhaya: 0 mentions |
+| L2 | Hyderabad Safe City funding | RTI to Telangana Police or MHA Women Safety Division; Telangana e-procurement award notice for our tender | RS U1909 p.3 lists "Safe City (8 cities)" ₹2,840.05 cr under Nirbhaya. If Hyderabad's UFED, XRY and Oxygen tender was paid from Safe City, that is Nirbhaya money | Hyderabad and Safe City: 0 |
+| L3 | Award for Kolkata NIT-413 | wbtenders.gov.in, "Tender Status / AOC" (Indian connection) | Winning vendor, price, and whether the "Nirbhaya Project" line was actually spent | Kolkata: 0 |
+| L4 | GeM "View Document" approval PDFs | On bids 7172473 (NIA), 5558001, 7339828 and 8053471 (Indian connection). Link pattern `bidplus.gem.gov.in/bidding/bid/downloadMseMiiDoc/<id>/<n>.pdf` | The approval file actually uploaded. IFF-1: "We have not seen the note itself" | "View Document": 0 |
+| L5 | Buyer ATC and Annexure on unbranded bids | GEM/2025/B/6087335 and GEM/2024/B/5555881 (Indian connection) | Which brand the specification describes even where no brand is named, as in Bhopal | ATC is mentioned only for the bids IFF used |
+| L6 | Central awards outside GeM | eprocure.gov.in (CPPP), "Results of Tenders / AOC"; search UFED, Cellebrite, mobile forensic | CBI, NCB, ED, BSF and CAPF purchases. IFF names none of NCB, ED or BSF; CBI appears only for its manual | NCB/ED/BSF: 0 |
+| L7 | States IFF doesn't cover for phone unlocking | mahatenders (Maharashtra), etender.up.nic.in (UP), tntenders (TN), govtprocurement.delhi.gov.in (Delhi govt), wbtenders | More buyers and prices. IFF's state list for unlocking tools is Kerala, Himachal and Karnataka | Maharashtra: 0 |
+| L8 | RTI to MHA Women Safety Division, file 23011/14/2024-WS-III | Ask for NFSU's letter NFSU_DC/4209/Prov./2024-25 (09.09.2024), the note sheets behind the 15.10.2024 approval, and items bought under it with vendor and amount | Whether the 2024 list (Cellebrite Premium ₹91 lakh etc.) was bought, and from whom | IFF doesn't identify the 2024 approval |
+| L9 | RTI to NIA | The original Proprietary Article Certificate and specification with their handwritten date (ours appears to read "18/7/24"), and why the bid's approval date (13.08.2025) is earlier than NIA's own request (20.08.2025) | Settles the date question | Our reading only |
+| L10 | RTI to MHA / CFSL on Dr P.V. Jiju | Whether a CFSL officer sits as "External Member" on other State FSL committees | Whether one central officer shapes several specifications | CFSL: 0 |
+| L11 | Utilisation certificates for the Nirbhaya forensic-lab scheme | RTI to MHA (State-wise items bought under the ₹245.29 cr / ₹186.96 cr scheme) and to State FSLs | Whether "strengthening of State FSLs" money bought UFED, XRY or Oxygen. It would also explain the 185.28 / 186.96 / 184.80 differences | Nirbhaya: 0 |
+| L12 | CAG reports | cag.gov.in: audits of Nirbhaya Fund, police modernisation and State FSLs | Audited spending lines | CAG: 0 |
+| L13 | Company filings for the seven sellers | MCA (Task 7, once you log in) | Directors, shareholders, revenue against GeM awards, related parties, and whether any is linked to a vendor | MCA: 0 |
+| L14 | Import records for Cellebrite / MSAB hardware | Paid shipment databases (Volza, Seair, Zauba-type) or Customs RTI | Importer of record, landed value and dates against GeM awards | customs: 0 |
+| L15 | Cellebrite's SEC annual report (Form 20-F) | sec.gov EDGAR (public; I can fetch it from here) | What Cellebrite says about Asia-Pacific sales, customer vetting and banned countries, to set against Indian purchases | "20-F": 0 |
+| L16 | Court orders beyond the first 400 UFED results | Indian Kanoon with date-filtered searches (reachable from here) | More cases where police used the tools | IFF cites no case records of tool use |
+| L17 | The ~80 unread Nirbhaya answers in Lok Sabha | sansad.in (I can read them from here) | State-wise CCPWC and forensic tables | Nirbhaya: 0 |
+
+For articles A and B (IFF doesn't cover them):
+- Earlier versions of DGFT's licensing-minutes pages in the Internet Archive, to set beside the current pages. This would show the removed company names directly. Fetch from an Indian connection or open the Archive in a browser; the Archive reset connections from here.
+- Israel's import figures for HS 93 from India in UN Comtrade, as a check on the US$122.97 million.
+- Department of Defence Production export authorisations, if listed publicly, and RTIs to DGFT and DDP.
+- SIPRI's arms-transfers database, comparing Israel's share of Indian imports in 2004–14 and 2014–24.

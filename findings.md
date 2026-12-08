@@ -586,11 +586,10 @@ All 25 Google Drive links downloaded to `docs/iff/`. Three pairs that IFF links 
 | Rohini Oxygen specification, new licences (`docs/iff/Rohini_Oxygen_spec_10Aug.pdf`, 3 pp.) | "Support is required for 35,450+ device models"; "400+ locked Android devices"; image engine with "18 different categories: pornography, extremism, graphic violence, drugs, alcohol, weapons, gambling, child abuse…"; facial categorisation "faces wearing glasses, hats, and protective masks"; dataset support including "GrayKey"; "Validity 03 years on site". | Signed 10.08.2026 by "Sh. Geetesh Patel JF/ACE, Physics", "Ms. Annu Arora AD, IT", "Dr. P V Jiju DD, Physics **(External Member)**", "Dr. C P Singh DH, Physics (AV)". |
 | Rohini Oxygen renewal specification (`docs/iff/Rohini_Oxygen_renewal_spec_20Aug.pdf`, 3 pp.) | The same specification text, with "Warranty/Subscription For 03 Years Subscription". | Signed 20.08.2026 by "Dr. C.P. Singh DH (CFD)", "Dr. P.V. Jiju DD (Phy), CFSL", "Sh. Ashish Saini Jr. F/ACE(CFD)", "Ms. Anu Arora AD (IT)". |
 
-Points from these scans that the IFF articles do not raise (as far as the articles show):
-- **NIA timeline.** The proprietary-article certificate and the technical specification carry a handwritten date that appears to read 18 Jul 2024 (uncertain). The NIA's request to the Ministry is dated 20 Aug 2025, and its file number contains "2024-25". The bid gives the approval date as 13 Aug 2025. The Home Minister approved on 17 Jan 2026. If the 2024 reading is right, the NIA prepared the proprietary-article paperwork more than a year before asking for the exemption.
-- **Single-tender form, open bid.** The certificate is headed "Rule 166 … Single Tender Enquiry", yet the GeM bid received five bids from resellers, all offering Cellebrite.
-- **Unsigned approvals.** The certificate's finance-wing and DG-approval lines are blank in IFF's copy.
-- **A central official on a Delhi lab's committee.** A CFSL officer ("Dr. P.V. Jiju, DD (Phy), CFSL", marked "External Member") signed all three Rohini specifications: MSAB, Oxygen new licences and Oxygen renewal.
+Novelty, checked against the **full text** of both IFF articles (downloaded and saved to `docs/iff/articles/iff1.txt` and `iff2.txt`; 5,483 and 7,362 words):
+- **Already in IFF-1 (not novel):** the 13 Aug 2025 date being "five months before the Minister's note"; the certificate's blank finance-wing and DG lines; the Police Modernisation Division letter; Rule 166.
+- **Novel:** the certificate's **handwritten date** appears to read 18 Jul 2024 (uncertain). IFF-1 says 13 Aug 2025 is "the date on the Proprietary Article Certificate", but the date written on IFF's own scan does not read 13 Aug 2025. Also novel: 13 Aug 2025 comes *before* the NIA's own request of 20 Aug 2025 (IFF compares it only with the Minister's note).
+- **Novel:** the names of the Rohini committees, and a CFSL officer signing as "External Member" on all three specifications. IFF-2 says only "a four-member committee".
 
 ## Novel material (not in the IFF articles, as far as the articles show)
 
@@ -631,6 +630,28 @@ MHA web page (`docs/novel/MHA_women_safety_division.html`, https://www.mha.gov.i
 - **GeM "View Document" approvals.** Every GeM bid with an exemption carries an approval-document link of the form `bidplus.gem.gov.in/bidding/bid/downloadMseMiiDoc/<id>/<number>.pdf` (seen in a search result for bid 7293674). For the NIA bid this link is "Competent Authority Approval for not opting Make In India Preference : View Document" (p.3). It may hold the approval IFF says it has not seen. Unreachable from here.
 - **The 15 Oct 2024 approval and its item list** (file 23011/14/2024-WS-III): RTI to the MHA Women Safety Division, or the GeM "View Document" link on GEM/2024/B/5558001.
 - **Other NFSU tenders** on beta.nfsu.ac.in (the site is reachable from here) that cite the same file number.
+
+## What is sourceable and new (checked against the full IFF text)
+
+Each item below has a document in this repo. None of it appears in either IFF article (checked by text search of the full articles).
+
+| # | Fact | Source document | IFF? |
+|---|---|---|---|
+| 1 | Home Minister's **first** Make in India exemption for NFSU: 15 Oct 2024, file 23011/14/2024-WS-III, 63 items, "to assist the police and the judiciary"; includes Cellebrite Premium ₹91 lakh, UFED Touch 3 ₹56 lakh, UFED for PC ₹48 lakh, XRY ₹48 lakh, Magnet Axiom ₹42 lakh, Elcomsoft ₹37 lakh, Oxygen ₹32 lakh, MOBILedit ₹24 lakh | `docs/novel/upload_1730186565.pdf` | IFF-2 notes only that an earlier exemption "upto Oct 2025" existed. It does not identify it, give its date or authority, or give the 63-item list. |
+| 2 | NFSU bid citing that approval: GEM/2024/B/5558001, 29 Oct 2024, authority "Hon'ble Home Minister", date 15-10-2024 | `docs/novel/NFSU_Title4_document_examination.pdf`; `docs/5/GeM-Bidding-7082189.pdf` | No |
+| 3 | NFSU mobile/cloud extraction bid of Jun 2024 **with** Make in India preference (GEM/2024/B/5077489) | `docs/novel/NFSU_Title1_mobile_cloud_extraction.pdf` | No |
+| 4 | NFSU bid of **Mar 2026** (GEM/2026/B/7339828, Bhopal) lists **Women Safety Division as the buying department**. Its ATC describes an "Academic Lab … (30 students + 1 instructor Academic license)" with Chinese-phone support and lock bypass. Make/Model are blank. Turnover is 133 lakh in the ATC against 15 lakh in the bid. | `docs/3/NFSU_GeM-Bid-Mobile-Forensic-Tool.pdf`; `docs/5/ATC_PurchaseBhopal.pdf`; `docs/5/GeM-Bidding-9102262.pdf` | No (IFF-2 covers only the Oct 2026 Delhi bid) |
+| 5 | Names of the NIA bid's other four bidders and result; runner-up Lab Systems ₹5,05,66,713 | `docs/5/GEM_2026_*.png` (your screenshots) | No (IFF-1: "Five bidders participated") |
+| 6 | Handwritten date "18/7/24" (uncertain) on the NIA certificate and specification; bid approval date 13 Aug 2025 precedes NIA's 20 Aug 2025 request | `docs/iff/NIA_PAC_Cellebrite.pdf`, `NIA_tech_spec.pdf`, `MHA_letter_20Jan2026_NIA.pdf` | No |
+| 7 | CFSL officer "Dr. P.V. Jiju" signs the Rohini MSAB and Oxygen specifications as "External Member"; the other committee members are named | `docs/iff/Rohini_*spec*.pdf` | No (IFF-2: "a four-member committee") |
+| 8 | MHA's own description: Women Safety Division handles "projects under Nirbhaya Fund" **and** "Matters related to the National Forensic Sciences University" | `docs/novel/MHA_women_safety_division.html` | No (Nirbhaya never mentioned) |
+| 9 | Nirbhaya-funded forensic scheme figures: ₹252.793 cr appraised / ₹245.29 cr approved / ₹186.96 cr released (RS U1909, 11.12.2024); later answers 185.59 and 184.80; CCPWC ₹180.49 cr | `docs/1/RS_266_U1909.pdf`, `docs/1/nirbhaya/` | No |
+| 10 | 37 court orders (2020–2026) naming UFED/Cellebrite (XRY 2, Oxygen 3), with agency, offence, tool version; 3 NIA orders in one Calcutta HC appeal | `docs/4/orders.csv`, `docs/4/orders.md` | No |
+| 11 | Hyderabad Safe City tender: UFED 4PC ×5, Oxygen ×5, MOBILedit ×2, XRY ×1 | `docs/2/Hyderabad-police-tender.pdf` | No |
+| 12 | Kolkata Police NIT-413 with its "Nirbhaya Project" line (in your other chat) | not in repo | No (Kolkata not mentioned) |
+| 13 | Articles A and B material: Parliament answers on Israeli defence contracts (e.g. RS U191, 2018: 9 contracts, ₹6,498.69 cr; RS U2252, 2019: 18 of 93); BEL–IAI joint venture (BEL 40%, IAI 60%, ₹164 lakh, for MRSAM); BEL's "no material financial impact" note on Israeli contracts; HAL report never naming Israel | `docs/1/`, `docs/2/BEL_AR_2024-25.pdf`, `docs/2/HAL_AR_2024-25.pdf` | No (IFF does not cover defence trade) |
+
+Usable but **already published by IFF**, so cite IFF or the document with credit: the NIA bid, Shah's waiver and the ₹4,97,99,515 award; the 20 Jan 2026 letter; blank certificate lines; the 7 Jan 2026 letter (422 items); the Oct 2026 NFSU bid's wrong date; the Crime Branch, Rohini, SFIO, Kerala, Himachal, Karnataka and DMA purchases; the lapsed-Oct-2025 remark.
 
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 

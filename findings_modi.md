@@ -506,3 +506,67 @@ Note on 2014: the 2014-03-20 release ($290m tank upgrade, "customer in the Asia-
 - elbit/6k/ — 157 6-K documents returned by the searches
 - iai/ — IAI FS FY2013 (corporatewatch_41227.pdf), FY2021, FY2022, FY2023, FY2024, FY2025; IAI press releases 2023/2025; State Comptroller summary 2022; iai/sustainability/ — sustainability reports 2019, 2020, 2022, 2024, 2025 (no regional sales found in them)
 - rafael/ — Rafael press releases FY2021, FY2023, FY2024, FY2025; State Comptroller summary 2023
+
+---
+
+## Task 4 — MRSAM split by Service, from official sources only
+
+Method: I searched the full text of 173 Standing Committee on Defence reports (14th to 18th Lok Sabha, saved in `docs/modi/4/standing_committee_defence/`), all 7,208 Defence answers in the Lok Sabha harvest (Task 1), the MoD annual reports (Task 3), and the PIB releases saved in `docs/modi/4/` and `docs/modi/5/`. I searched for "MRSAM", "MR-SAM", "MR SAM" and "Medium Range Surface". Page numbers are PDF pages. PIB releases are single pages.
+
+**Headline:** No official source found gives a count of **launchers** or **missiles** for any Service, and none gives the total number of Army or Navy firing units. The only official counts are: **18 IAF squadrons** being procured (YER 2019), **five IAF firing units and one training centre** commissioned in 2023 (YER 2023), and **two Army regiments** to be operationalised (PIB, 4 Apr 2025). The system names are official: LS 250 (2017) says IAI calls LR-SAM and MR-SAM "Barak-8".
+
+### 4A. Identity of the system and the development contract (Manmohan era)
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| RFP stage for MRSAM firing units, 2007 | "The case for procurement of Firing Units of modern Medium Range Surface to Air Missile (MRSAM) system is at the stage of issue of Request for Proposal (RFP). The contract is likely to fructify by 2008." | `docs/modi/4/standing_committee_defence/14_Defence_11.pdf` | 85 | https://sansad.in/getFile/lsscommittee/Defence/14_Defence_11.pdf?source=loksabhadocs |
+| IAF plan in the 11th Plan | "The Government have planned acquisition of Low Level Quick Reaction Missiles (LLQRMs), Medium Range Surface to Air Missile (MR SAM), Akash Missile, BrahMos Multi Spectral Sensor, and also replacement of IGLA missiles during 11th Plan period for modernizing missile firing units of the IAF." (MoD OM dated 15.2.2007) | `docs/modi/4/standing_committee_defence/14_Defence_15.pdf` | 88 | https://sansad.in/getFile/lsscommittee/Defence/14_Defence_15.pdf?source=loksabhadocs |
+| DRDO–IAI contract date | "The MRSAM contract for development and delivery of Firing Units (FUs) by DRDO in collaboration with IAI, Israel was signed between DRDO and IAI, Israel on Feb 27, 2009." | `docs/modi/3/MoD_AR_2023-24.pdf` | 166 (printed 161) | see Task 3 |
+| IAF project cost (Rs 10,075 cr) and LRSAM (Navy) cost | "Defence Research Development Organization (DRDO) has undertaken joint development of missiles, Long Range Surface-to-Air Missile (LRSAM) for Indian navy and Medium Range Surface to Air Missile (MRSAM) for Indian Air Force with M/s Israel Aircraft Industries (IAI), Israel. The cost of project for LRSAM is Rs. 2606.02 crore and cost of project for MRSAM is Rs. 10075 crore." (LS Unstarred 3865, 14.12.2009) | `docs/modi/1/ls_defence_questions/LS15_ministry18_p4.json` | answer text | sansad.in Lok Sabha questions, LS15 |
+| Cost split: DRDO vs Services | Table of CCS projects: "Medium Range Surface to Air Missile (MR-SAM) Feb 2009 1679.67 8396.01 10075.68". The column headings are "DRDO Share (Rs. in Cr)", "Share of the Services (Rs. in Cr)" and "Total Cost (Rs. in Cr)". | `docs/modi/4/standing_committee_defence/16_Defence_30.pdf` | 49 | https://sansad.in/getFile/lsscommittee/Defence/16_Defence_30.pdf?source=loksabhadocs |
+| Same, restated under Modi | "Medium Range Surface to Air Missile (MR-SAM) is an advanced air defence system being jointly developed / produced by Defence Research and Development Organisation (DRDO) and Israel Aerospace Industries (IAI) at an estimated cost of Rs.10,075.68 Crore. Contract was signed in February 2009." (LS Unstarred 2249, 29.07.2016) | `docs/modi/1/ls_defence_questions/LS16_ministry18_p3.json` | answer text | https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2249.pdf?source=lsapps |
+| Barak-8 = LR-SAM (ship) and MR-SAM (land) | "M/s IAI, Israel refers this missile as Barak-8 missile system (upgraded version of BARAK Missile System) LR-SAM is the Ship Launch Version and Project MR-SAM is the Land Launch Version of Barak-08 Missile system." (LS Unstarred 250, 03.02.2017) | `docs/modi/1/ls_defence_questions/LS16_ministry18_p2.json` | answer text | https://sansad.in/getFile/lsapps/loksabhaquestions/annex/11/AU250.pdf?source=lsapps |
+| Delay | "MR SAM System not yet inducted (Delayed by 48 Months)." (IAF presentation, 2016-17 Demands for Grants) | `docs/modi/4/standing_committee_defence/16_Defence_20.pdf` | 70 | https://sansad.in/getFile/lsscommittee/Defence/16_Defence_20.pdf?source=loksabhadocs |
+| Completion date extended | "Medium Range Surface-to-Air Missile (MRSAM) Feb. 2009 10075.68 Sep. 2016 Sep. 2017 … (Case for PDC ext is in progress)" | `docs/modi/4/standing_committee_defence/16_Defence_43.pdf` | 96 | https://sansad.in/getFile/lsscommittee/Defence/16_Defence_43.pdf?source=loksabhadocs |
+| Army advance payment unfunded | "No funds are available for initial advance payment of medium-range surface-to-air missile (MRSAM) (Rs. 1579 crore) which has been forwarded to Cabinet Committee on Security (CCS) for approval." | `docs/modi/4/standing_committee_defence/16_Defence_31.pdf` | 26 | https://sansad.in/getFile/lsscommittee/Defence/16_Defence_31.pdf?source=loksabhadocs |
+
+### 4B. Air Force
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| **Count: 18 squadrons** | "IAF is procuring 18 Squadrons of Medium Range Surface-to-Air Missile System which has been jointly developed by DRDO and IAI. Induction of the Medium Range Surface to Air Missile System will be from early 2020 onwards." (Year End Review 2019) | `docs/modi/4/PIB_PRID_1597842.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597842 |
+| What a firing unit is; first FU delivered 9 Sep 2021 | "the first deliverable Firing Unit (FU) of Medium Range Surface to Air Missile (MRSAM) System was handed over to Indian Air Force (IAF) in the presence of Raksha Mantri Shri Rajnath Singh at Air Force Station, Jaisalmer in Rajasthan on September 09, 2021." | `docs/modi/4/PIB_PRID_1753559.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753559 |
+| Delivery, 2022 | "During 2022, a number of firing unit of MRSAM were delivered to the Indian Air Force." | `docs/modi/3/MoD_AR_2022-23.pdf` | 110 | see Task 3 |
+| **Count: 5 FUs + 1 training centre, 2023** | "MRSAM : Five Firing Units and one training centre of MRSAM system have been commissioned in IAF in this year. System has been successfully deployed." (Year End Review 2023) | `docs/modi/4/PIB_PRID_1989502.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1989502 |
+| Delivery, 2024 | "A number of firing units of MRSAM (IAF) and MRSAM (IA) have been delivered to User in the year 2024." | `docs/modi/3/MoD_AR_2024-25.pdf` | 228 | see Task 3 |
+| Delivered (DRDO handover list) | "DRDO has already handed over to the users various systems such as … Medium Range Surface-to-Air Missile (MRSAM) for IAF, Medium Range Surface-to-Air Missile (MRSAM) for Navy" | `docs/modi/4/standing_committee_defence/18_Defence_5.pdf` | 26 | https://sansad.in/getFile/lsscommittee/Defence/18_Defence_5.pdf?source=loksabhadocs |
+
+### 4C. Army
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| Army–DRDO MoU | "Memorandum of Understanding (MoU) between Indian Army and DRDO was signed on 14 July, 2017 for Medium Range Surface to Air Missiles (MRSAM) (Army)." (LS Unstarred 869, 20.12.2017) | `docs/modi/1/ls_defence_questions/LS16_ministry18_p2.json` | answer text | https://sansad.in/getFile/lsapps/loksabhaquestions/annex/13/AU869.pdf?source=lsapps |
+| **Value: Rs 1918 cr** DRDO–BDL production contract | "BDL is also lead integrator for Medium Range Surface to Air Missile (MRSAM) for Indian Army. Recently, a contract worth of ₹ 1918 crore has been signed between DRDO, Hyderabad and BDL, Hyderabad for the production and supply to the Indian Army." | `docs/modi/3/MoD_AR_2017-18.pdf` | 70-71 (printed 64) | see Task 3 |
+| Configuration | "The MRSAM Army weapon system comprises multi-function radar, mobile launcher system and other vehicles." (27 Mar 2022; two flight tests) | `docs/modi/4/PIB_PRID_1810241.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1810241 |
+| Firing units developed | "Some Firing Unit (FU) systems have been developed, tested and integrated. Operational training for Army Air Defence Users was completed." | `docs/modi/4/standing_committee_defence/17_Defence_42.pdf` | 36 | https://sansad.in/getFile/lsscommittee/Defence/17_Defence_42.pdf?source=loksabhadocs |
+| **Count: 2 regiments** | "The trials were carried out by the Indian Army from Eastern and Southern Commands under DRDO guidance. These trials have proven the operational capability of both Army Commands and paved the way for operationalisation of weapon systems in two Regiments." (4 Apr 2025) | `docs/modi/4/PIB_PRID_2118918.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118918 |
+| Further Army MRSAM approved, July 2026 (no value for the item) | "For the Indian Army, approval of granted for the procurement of … Medium Range Surface-to-Air Missile (MRSAM) Weapon System …" The round total was "about Rs 52,000 crore". (DAC, 3 Jul 2026) | `docs/modi/5/PIB_PRID_2280728.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2280728 |
+
+### 4D. Navy (ship-launched version, also called LR-SAM in older documents)
+
+| Fact | Exact quote | File | Page | Link |
+|---|---|---|---|---|
+| Fitted on the Kolkata class; built by BDL | "The MRSAM has been manufactured by Bharat Dynamics Limited, India. These Surface to Air Missiles are fitted onboard the Kolkata Class Destroyers and would also be fitted on all future major warships of the Indian Navy." (17 May 2019) | `docs/modi/4/PIB_PRID_1572157.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1572157 |
+| **Count: first batch of 5 missiles, 2017** | "First batch of five LRSAM missiles were handed over to Indian Navy by DRDO in 2017." | `docs/modi/3/MoD_AR_2017-18.pdf` | 88 | see Task 3 |
+| Final development-programme batch, 2021 | "Final production batch of MRSAM for IN (LRSAM) was flagged off in February 2021." / "Final delivery of MRSAM was completed in 2021." | `docs/modi/3/MoD_AR_2020-21.pdf`; `docs/modi/3/MoD_AR_2021-22.pdf` | 158; 183 | see Task 3 |
+| BDL pending order values (Navy) | "MRSAM & MFSTAR-RA FOR SHIVALIK, TALWAR / TEG CLASS OF SHIPS 8621" and "MRSAM FOR NEW GENERATION CORVETTES 8176", under "Product/System Approx. Order Value (Rs. Cr)" | `docs/modi/4/standing_committee_defence/17_Defence_40.pdf` | 49 | https://sansad.in/getFile/lsscommittee/Defence/17_Defence_40.pdf?source=loksabhadocs |
+| **Value: Rs 2,960 cr** MoD–BDL, 16 Jan 2025 | "Ministry of Defence (MoD) has signed a contract with Bharat Dynamics Limited (BDL) for the supply of Medium-Range Surface-to-Air Missiles (MRSAM) for the Indian Navy at a cost of approximately Rs 2,960 crore." The MoD annual report gives "Rs. 2959.63 Cr" (MoD_AR_2024-25 p.57). | `docs/modi/4/PIB_PRID_2093286.html` | — | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2093286 |
+| Late deliveries, BDL | "products like Invar ATGM, Varunastra and MRSAM were delivered beyond scheduled time due to delay in receipt of items from various suppliers including foreign suppliers and OEMs." | `docs/modi/4/standing_committee_defence/18_Defence_1.pdf` | 74 | https://sansad.in/getFile/lsscommittee/Defence/18_Defence_1.pdf?source=loksabhadocs |
+| IAI as designer, supply chain | "MRSAM Project, the designer, IAI, could not qualify additional vendors due to COVID-19 & non receipt of FIMS from RCI and Israel." | `docs/modi/4/standing_committee_defence/17_Defence_26.pdf` | 106 | https://sansad.in/getFile/lsscommittee/Defence/17_Defence_26.pdf?source=loksabhadocs |
+
+### Not obtained (Task 4)
+- **Launcher and missile numbers for any Service:** not found in any Standing Committee report, Lok Sabha answer (LS14–LS18 harvest), MoD annual report or PIB release I checked. Press figures (for example "18 firing units", "40 launchers and 200+ missiles") cite no official document and are not used.
+- **Army and Navy firing-unit totals:** no official count. The Army count is in regiments (two, April 2025). The Navy count is in ships ("Kolkata Class Destroyers") and one batch of five missiles (2017).
+- **The IAI share of any contract:** official sources give only the total project cost (Rs 10,075.68 cr; DRDO 1679.67, Services 8396.01) and the BDL contracts. No document gives the value paid to IAI. Bharat Dynamics' annual reports (already held) should be checked against the BDL figures above.
+- **Rajya Sabha answers:** full-text search not available (see Task 1).
+- **The 2017 IAI–BEL Navy LRSAM order and the 2017 Army MRSAM order with IAI:** no PIB, Lok Sabha or committee text names a value for either. The figures in IAI's own press releases (see Task 6) are company figures, not Indian government figures.

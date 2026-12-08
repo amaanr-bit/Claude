@@ -459,12 +459,28 @@ Caveats: two orders name the tool only as not used (an NDPS trial; the Najeeb Ah
 - UFED results beyond the first 400 listed (415 more reported by the site) were not shown by the site; not read.
 - 374 fetched documents without a tool name were searched by script only, not read in full (364 are Andhra Pradesh HC pages where the site matched "UFE"/"UFES", not UFED).
 
-## Task 5. Tender files — BLOCKED (no portal reachable)
+## Task 5. Tender files — PARTLY DONE (one GeM bid, from your screenshots; the rest blocked)
 
-Tried on 8 Dec 2026. Nothing obtained.
+### 5a. GeM bid GEM/2026/B/7172473 and reverse auction GEM/2026/R/647936 (NIA)
+
+Source: screenshots you took on bidplus.gem.gov.in on 8 Dec 2026, saved as `docs/5/GEM_2026_*.png`. I read every figure off the images. The pages show no scheme, fund or head of account.
+
+| Fact | Exact text on the page | File |
+|---|---|---|
+| Bid number, dates | "Bid Number: GEM/2026/B/7172473" … "Bid Start Date / Time: 06-02-2026 15:58:28" … "Bid End Date / Time: 02-03-2026 15:00:00" … "Bid Opening Date / Time: 02-03-2026 15:30:00" … "Quantity: 1" … "Average Turn Over of Last 3 Years: 245 Lakhs" | `GEM_2026_B_7172473_bid_details_1.png` |
+| Buyer | "Ministry: Ministry Of Home Affairs" … "Department: Central Police Organisation" … "Organisation: National Investigation Agency (Nia)" … "Office: National Investigation Agency"; buyer name "Dushyant Singh", address "NATIONAL INVESTIGATION AGENCY, OPPOSITE CGO COMPLEX, LODHI ROAD, NEW DELHI … 110003" | same |
+| Product offered by all five bidders | "Make : CELLEBRITE" / "Model : Cellebrite Unlocking Tool for Unlimited Actions with 1 Year Subscription License" | `GEM_2026_B_7172473_technical_evaluation_1.png` |
+| Bidders and technical result | 1 CYPHY TECH SECURITY PRIVATE LIMITED (26-02-2026 16:07:20) "Disqualified"; 2 HGM TECHNOLOGIES PRIVATE LIMITED (28-02-2026 11:55:16) "Disqualified"; 3 LAB SYSTEMS (INDIA)PVT LTD (02-03-2026 10:07:04) "Qualified"; 4 NEXTECHNO GEN PRIVATE LIMITED (25-02-2026 15:00:22) "Qualified"; 5 REACH SPIRE PRIVATE LIMITED (02-03-2026 00:25:04) "Disqualified". EMD status for all: "Offline upload"; MSE/MII status for all: "N/A" | same |
+| Reverse auction | "RA has been created for this Bid" … "RA Number: GEM/2026/R/647936" … "RA Start Date / Time: 22-03-2026 20:00:00" … "RA End Date / Time: 23-03-2026 20:00:00"; same NIA buyer | `GEM_2026_R_647936_RA_details.png` |
+| **Winning price** | "List Of Sellers Qualified Financially": "1 NEXTECHNO GEN PRIVATE LIMITED … Item Categories : Software Based Solution for Mobile Phone Forensic and Photo Recognizer … ₹ 49799515.00 … L1"; "2 LAB SYSTEMS (INDIA)PVT LTD … ₹ 50566713.00 … L2" | `GEM_2026_R_647936_financial_evaluation.png` |
+
+Notes:
+- ₹49799515.00 is Rs 4,97,99,515, the NIA Cellebrite award figure you hold. The pages show L1 rank and a "View Contract" button; the contract itself was not captured.
+- The status lines still read "Bid Status: Active" and "RA Status: Active" on the day of the screenshots.
+- The pages do not show the bid PDF, the ATC/annexures or any funding source. The contract (behind "View Contract") and the bid document would be needed for scheme, fund and head of account.
 
 ### Task 5: Not obtained
-- **GeM bids GEM/2026/B/7172473, GEM/2025/B/6087335, GEM/2026/B/8069531, GEM/2024/B/5555881, and the GeM contract search for the seven sellers:** bidplus.gem.gov.in and gem.gov.in drop the connection from this machine during the secure handshake (the proxy itself connects). A second, separate web-fetch service got HTTP 503 for every bid page. A web search for the four bid numbers found no copies on other sites.
+- **GeM bid document PDF and contract for GEM/2026/B/7172473 (only the status pages above were captured), and GeM bids GEM/2025/B/6087335, GEM/2026/B/8069531, GEM/2024/B/5555881, and the GeM contract search for the seven sellers:** bidplus.gem.gov.in and gem.gov.in drop the connection from this machine during the secure handshake (the proxy itself connects). A second, separate web-fetch service got HTTP 503 for every bid page. A web search for the four bid numbers found no copies on other sites.
 - **Karnataka (kppp.karnataka.gov.in), Himachal (hptenders.gov.in), Kerala (etenders.kerala.gov.in):** same as GeM. The connection is dropped from this machine, and the web-fetch service gets HTTP 503. No CAPTCHA was reached.
 - Likely cause (my inference): these Indian government sites refuse connections from non-Indian addresses. They would need to be opened from an Indian connection, by you or through a trusted Indian proxy added to this environment.
 
@@ -495,7 +511,7 @@ In short: the $8.6 billion figure traces back to a Forbes India graphic that its
 | Your figure | What the documents say | Verdict |
 |---|---|---|
 | HS 93 exports to Israel US$122.97 million in 2023-24 | No document collected gives any value for this. Amnesty gives shipment counts only; BEL's report lists Israel among export destinations with no value; HAL's report never mentions Israel. | Not tested. Nothing contradicts it. |
-| NIA Cellebrite award Rs 4,97,99,515 | No document collected mentions it. The court orders show NIA cases using UFED (3 interim orders, Calcutta HC) but give no purchase value. | Not tested. |
+| NIA Cellebrite award Rs 4,97,99,515 | GeM reverse auction GEM/2026/R/647936 (from bid GEM/2026/B/7172473, NIA, Ministry of Home Affairs): "NEXTECHNO GEN PRIVATE LIMITED … ₹ 49799515.00 … L1"; product "Make : CELLEBRITE / Model : Cellebrite Unlocking Tool for Unlimited Actions with 1 Year Subscription License" (your screenshots, 8 Dec 2026). | **Matches.** The award to Nextechno Gen (L1) is shown; the contract document itself was not captured. |
 | CCPWC releases Rs 132.93 crore | LS U2667, 5 Aug 2025: "Rs. 132.93 crores". | Matches. |
 | State forensic labs scheme: Rs 245.29 crore approved | LS starred 201, 10 Dec 2024: "₹245.29 crore". But LS U625, 3 Feb 2026: "Projects worth ₹244.89 crore have been approved for 30 States / Union Territories". | **Two different approved figures in two answers.** The later answer is Rs 0.40 crore lower (my subtraction). RS U1909 (11.12.2024) shows 245.29 as "approved by CFA" against 252.793 "appraised by EC". |
 | State forensic labs scheme: Rs 186.96 crore released | RS U1909, 11.12.2024, Annexure p. 3 (checked by eye): "252.793 245.29 186.96" (appraised / approved by CFA / released-utilised); repeated in RS U2713, 18.12.2024. But LS starred 201, **10.12.2024, one day before U1909**, says "₹185.28 crore have been released so far". Later Lok Sabha answers give 185.59 (02.08.2024) and **184.80 (07.08.2026)**. | **Confirmed** (RS U1909 and U2713). But answers within days of each other give different figures (185.28 vs 186.96), and the 2026 figure is lower than the 2024 one. No answer explains either difference. |

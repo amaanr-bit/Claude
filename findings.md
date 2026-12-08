@@ -188,7 +188,7 @@ What the 146 answers do **not** contain:
 - The released figure for the forensic labs scheme goes **down** from 185.59 (Aug 2024) to 184.80 (Aug 2026). No answer explains why.
 - No answer names Cellebrite, UFED, XRY, Oxygen, Magnet or any vendor. None uses "mobile forensic tool", and none mentions the "Women Safety Division". The nearest is "33 Cyber Forensic cum Training Labs have been established in States/UTs" (LS17 U1055, 08.12.2023, p. 3).
 - From December 2023 the answers give "released and utilized" as one combined figure; before that, released and utilised were two separate numbers.
-- The latest State-wise CCPWC / forensic lab split is LS17 U840 of 05.02.2021, p. 8 (in lakhs, 36 States/UTs, reproduced in the extract). No later answer gives a State-wise split.
+- (Superseded: see R2 and section 1c.) The latest State-wise CCPWC / forensic lab split in the Nirbhaya-title answers is LS17 U840 of 05.02.2021, p. 8 (in lakhs, 36 States/UTs, reproduced in the extract). No later answer gives a State-wise split.
 
 ### 1e. Rajya Sabha December 2024: source of the Rs 186.96 crore figure
 
@@ -653,6 +653,68 @@ Each item below has a document in this repo. None of it appears in either IFF ar
 
 Usable but **already published by IFF**, so cite IFF or the document with credit: the NIA bid, Shah's waiver and the ₹4,97,99,515 award; the 20 Jan 2026 letter; blank certificate lines; the 7 Jan 2026 letter (422 items); the Oct 2026 NFSU bid's wrong date; the Crime Branch, Rohini, SFIO, Kerala, Himachal, Karnataka and DMA purchases; the lapsed-Oct-2025 remark.
 
+
+## Run of 8 Dec 2026: L16 (court orders), mirror test of L1/L2, L17 (State-wise tables)
+
+### R1. RS unstarred Q3117, 20 Aug 2025 — Make in India exemptions for forensic tools (found during L17; not in either IFF article)
+File: `docs/1/statewise/rs/RS_268_U3117.pdf` (text layer; 2 pp.). Link: https://sansad.in/getFile/annex/268/AU3117_UJCXEu.pdf?source=pqars
+
+| Fact | Exact quote | Page |
+|---|---|---|
+| Question (Saket Gokhale) | "(b) whether the Ministry has provided any exemption from Make-in- India clause to purchases of forensic equipment and software by Delhi Police and CAPFs between the period January 2020 till date, if so, the details and the reasons for the exemption?" | 1 |
+| Who answered | "MINISTER OF STATE IN THE MINISTRY OF HOME AFFAIRS (SHRI NITYANAND RAI)" | 1 |
+| Rule | "As per para 14 of the said Order, the administrative department undertaking the procurement (including procurement by any entity under its administrative control), with the approval of their Minister-in-charge, may for reasons to be recorded in writing exempt any particular item or supplying entities from the operation of this order or any part of this order." | 2 |
+| Answer | "Accordingly, exemption for "Make in India(MII) clause" has been provided only in two cases after satisfying the conditions as laid down in the MII order, to Delhi Police, since January 2020. No such exemption has been provided to Central Armed Police Forces (CAPFs) since January' 2020 for procurement of forensic equipment and software." | 2 |
+
+Set against documents already held (dates only; no inference about intent):
+- The answer is dated **20.08.2025**. The MHA letter of 20 Jan 2026 (`docs/iff/MHA_letter_20Jan2026_NIA.pdf`) records NIA's request as a UO of **20.08.2025**, the same day.
+- The question covered only Delhi Police and the CAPFs. It did not ask about NIA or NFSU. The Home Minister's 15 Oct 2024 exemption for NFSU (`docs/novel/upload_1730186565.pdf`) therefore falls outside what was asked, and the answer does not mention it.
+- The answer gives no item, vendor or date for the two Delhi Police exemptions.
+
+### R2. L17 — State-wise CCPWC and State-FSL-scheme tables after 05.02.2021
+Correction to the premise: two later State-wise tables were already in this file (LS U1994 of 11.03.2025, CCPWC to 31.03.2024, section 1c; and RS Q399 of 03.12.2025, State-FSL cyber releases). The search below found five more. Method: Lok Sabha keyword searches (15 terms, LS 17 and 18) and Rajya Sabha title searches (16 terms), answers dated after 05.02.2021 from Home Affairs / WCD (and Commerce, Finance for RS); 133 LS and 268 RS answer files downloaded to `docs/1/statewise/` and `docs/1/statewise/rs/`; every page with 15+ State names was checked for a CCPWC / State FSL heading. One RS file failed (RS 271 Starred 113, "Cyber crime and online financial scams": HTTP 000). All tables below have a text layer; those marked "eye" were also checked on the page image.
+
+| Date, House, Q | Table (title as printed) | Unit | Total as printed | File, page |
+|---|---|---|---|---|
+| 08.02.2022, LS U1014 | "Details of funds released to the States/UTs up to 31.03.2021 under Cyber Crime Prevention against women & Children (CCPWC) Scheme", column "2017-21", 36 States/UTs | ₹ crore | "Total 96.13" | `LS_17_8_U1014.pdf` p.6-7 |
+| 06.04.2022, RS U3892 | "Details of funds released to the States/UTs up to 31.03.2022 under Cyber Crime Prevention against women & Children (CCPWC) Scheme", column "2017-22" | ₹ crore | "Total 99.89" | `rs/RS_256_U3892.pdf` p.6 |
+| 29.07.2025, LS U1483, Annexure-III (eye) | "Funds approved for strengthening of DNA Analysis and Cyber Forensic Capacities in State FSLs under Nirbhaya Funded Scheme", 30 States/UTs | ₹ cr | "Total 245.2954" | `LS_18_5_U1483.pdf` p.6 |
+| 06.08.2025, RS U2078, Annexure-IV (eye) | "Details of funds released under the Cyber Crime Prevention against Women & Children (CCPWC) project under Nirbhaya Fund since inception", 36 States/UTs | Rs. crores | no total printed | `rs/RS_268_U2078.pdf` p.5 |
+| 17.03.2026, LS U4120, Annexure-II (eye) | "List of States / UTs to which assistance has been provided for Cyber Forensics under the Nirbhaya funded scheme for Strengthening of DNA Analysis and Cyber Forensic Capacities in State FSLs", 20 States/UTs | crores; UC column in rupees | no total printed | `LS_18_7_U4120.pdf` p.5 |
+
+Points from these tables (each is as printed):
+- **245.29 has a State-wise breakdown.** LS U1483 Annexure-III lists 30 States/UTs with a printed total of "245.2954". Largest rows: "Maharashtra 53.7"; "Uttar Pradesh 15.51"; "Haryana 14.0564"; "Karnataka 13.96"; "Odisha 12.57"; "Jammu & Srinagar FSL 10.62".
+- **CCPWC, RS U2078 (06.08.2025):** "Chandigarh 23.96" (eye-checked). LS U1994 (section 1c) already shows Chandigarh receiving 22.35 in 2022-23, the whole of that year's release. Other rows include "Lakshadweep 2.45" and "Ladakh Nil".
+- **Lab status against money released.** RS U1189, 30.07.2025 (`rs/RS_268_U1189.pdf` p.2): "In Tamil Nadu the laboratory is only partially functional. In Lakshadweep and Ladakh, the laboratory has not been established." RS U3892 shows "Lakshadweep 1.60" released by 31.03.2022, and RS U2078, one week after U1189, shows "Lakshadweep 2.45" "released and utilised".
+- **LS U4120 vs RS Q399 (same table, three months apart).** The release columns are the same, but several "Amount for which UC received" figures are higher in U4120: Chhattisgarh "3,51,59,931" (Q399: 2,01,61,069); Gujarat "1,15,57,661" (1,08,01,037); Kerala "4,82,93,502" (4,82,72,502); Telangana "1,76,49,403" (0). A & N Islands' "Total release since FY 2018-19" is "2.28" in U4120 against "2.18" in Q399, while its 3-year release stays "2.18". Jharkhand carries an asterisk in U4120 and not in Q399.
+- **Tamil Nadu:** approved "4.87" in LS U1483, but absent from the 20-State cyber-forensics release list in LS U4120. My reading only: the table lists no cyber-forensics release to Tamil Nadu.
+- Other answers in the set give lab counts or names but no money split by State (e.g. LS U2533 of 14.12.2021, LS U3136 of 22.03.2022, LS U1402 of 26.07.2022, RS U1164/U1184 of 08.12.2021: "28 States/Union Territories"). RS U1186 of 29.07.2026 says "Assistance has been provided to 30 States and Union Territories under the Nirbhaya funded scheme for Strengthening of DNA Analysis and/or Cyber Forensic Capacities in State Forensic Science Laboratories" (p.3), with no table.
+- None of these answers names a product, brand or vendor.
+
+### R3. L16 — Indian Kanoon UFED results beyond the first 400
+Full table and method: `docs/4/extra/orders_extra.md` and `orders_extra.csv` (same columns as `docs/4/orders.csv`). 406 further documents fetched; **16 more distinct orders** name a tool (11 dated 2020 or later, 5 earlier); every quote checked against the saved page. Highlights, as written in the orders:
+- **Three tools failed together.** Himachal Pradesh HC, 24.05.2021, rape bail (doc 191614737): "mobile phone of petitioner was found encrypted with PIN Lock and could not decrypted with XRY Version 9.3.0, Oxygen Forensic Detective Version 13.0.1.43 and UFED Version 7.40.0.85".
+- **Raw extraction files demanded by an accused.** Bombay HC, 17.02.2020, death-sentence confirmation case 7 of 2019 (doc 189974748): prayer for "the raw data files from the UFED Touch and Encase software (in .ufd or .ufdr files ...)" from FSL Kalina.
+- **Further CIC orders on FSL Delhi's UFED purchase files.** 28.02.2024 and 12.06.2024, same RTI applicant (Amarpal Singh) and files as the two CIC orders already in Task 4 (docs 186874133, 115077125).
+- **Data volume.** Delhi HC, 17.01.2022 (doc 105872756): FSL Rohini "provide the data extracted from the abovesaid exhibits which is almost 04 TB of data".
+- Others: HP HC 2024 (RFSL Dharamshala, "UFED 7.10.1.1080", POCSO); Kerala HC 2024 common order (UFED report, CSAM); Delhi HC 2020 and 2022; Bengaluru trial courts 2018 and 2021; Delhi trial courts 2013-2020 (FSL Rohini, "UFED of Cell Brite's Israel").
+- No new order names Magnet/Axiom or MSAB. XRY and Oxygen appear once, in the HP order above.
+- Combined with Task 4: 37 + 16 = 53 distinct orders (my addition).
+
+### R4. Mirror test of L1 / L2 (bids.professionalutilities.com)
+Files: `docs/mirror/` (results of every search page as served, in `search_pages.json` with each page's URL, filters, pagination and bid list; detail pages `detail/*.html`, table `forensic_bids.csv` with bid number, dates, ministry, department, organisation, office, title, quantity, estimated value, EMD, ePBG, evaluation method, mirror URL).
+- **What the mirror can search.** Tests showed its search matches the item title, the buyer department and the bid number, not the tender text. A Kerala bid's office "Police Headquarters" and its buyer e-mail were not matched. Its detail pages carry buyer and money fields but no bid-document text ("items": [] for all 139 bids opened).
+- **Result for L1/L2.** "CCPWC", "Nirbhaya", "Safe City", "Cyber Forensic cum Training", "Cyber Crime Prevention", and these combined with "forensic" or "UFED": **0 bids** each. None of the 139 detail pages contains "Nirbhaya", "CCPWC" or "Safe City". Because the tender text is not searchable here, this **does not test** whether any bid is Nirbhaya-funded. L1 and L2 still need the bid documents (Indian connection).
+- Search totals: UFED 2, XRY 4, Cellebrite 5, Mobile Forensic 16, Cyber Forensic 7, Digital Forensic 60, Forensic 328, Extraction 438, Oxygen 1341 (first 600 read; mostly medical oxygen).
+- **NFSU buys as "Women Safety Division".** A search for "Women Safety" returned 621 bids whose department is "Women Safety Division" (start dates 18.11.2025 to 27.11.2026, as far back as the mirror goes). Detail pages for the 33 forensic ones show "ministry": "Ministry of Home Affairs", "department": "Women Safety Division", "organisation": "National Forensic Sciences University" (32 of 33; one blank), office field "382007". Forensic titles among them include "Software Based Solution For Mobile Phone Forensic And Photo Recognizer" (GEM/2026/B/7640681, quantity 60, EMD 180000.00), "Comprehensive Mobile Forensic Tool with Cloud Support" (GEM/2026/B/7797629), "Comprehensive Academic Lab for Mobile Forensic and Intelligence..." (GEM/2026/B/8047243, quantity 2), "Mobile Device Forensic Extraction Software" (GEM/2026/B/8053471, estimate 1500000.00; GEM/2026/B/8149114, EMD 200000.00), and six "Integrated Multi-Source Forensic Extraction and Analysis Suite" bids (Oct 2026). IFF-2 names the Women Safety Division only as the author of the 7 Jan 2026 letter.
+- **Named-brand bids not on your list or in IFF** (titles as the mirror gives them; estimate/EMD blank where shown blank):
+  - GEM/2025/B/6658848, 10.09.2025, Home Department Kerala: "Ufed Cellebrite 4pc Software Renewal Key,Ufed Cellebrite Tou..." (quantity 10).
+  - GEM/2026/B/7475976, 07.05.2026, Indian Railways: "A Set of High- End Forensic Workstation and Mobile Forensic ..." (detail page names XRY).
+  - GEM/2026/B/8125736, 07.10.2026, Vigilance Department Haryana / Anti Corruption Bureau: "RENEWAL OF MSAB MOBILE FORENSIC SOFTWARE".
+  - GEM/2026/B/8232959, 03.11.2026, Department of Higher Education / IIT Kanpur: "MSAB XRY Office Version– Logical & Physical with XAMN Pro" (EMD 40000.00).
+  - GEM/2026/B/8240455, 05.11.2026, Home Department Chhattisgarh / State Forensic Science Laboratory, Directorate Raipur: "MSAB XRY Pro" (EMD 82000.00).
+- Already known (yours or IFF's): Navy Cellebrite Inseyets 7657702 (estimate 17788500.00, EMD 355770.00) and 7953310; Himachal Directorate of Forensic Science Cellebrite Inseyets 7971176 (EMD 500000.00); Rohini 8069531 (EMD 1378000.00); Chhattisgarh SFSL 8208078.
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |
@@ -674,26 +736,27 @@ Other points that differ from what you expected:
 
 ## Leads you can source yourself (not in either IFF article)
 
+**Status (8 Dec 2026, from you):** L15 (Cellebrite 20-F) done and dropped. Left with you: L2 RTI, L4, L5, L8-L11 (L10 worth filing), L13, L14.
+
 These are leads, not findings: nothing below has been obtained or verified. "Not in IFF" means a text search of both full articles (`docs/iff/articles/`) found no mention. IFF-1 says it has filed an RTI for the Home Minister's note, and IFF-2 describes a GeM tracker (21 Sep to 6 Nov 2026), so do not duplicate those.
 
 | # | What to get | Where / how | What it would show | Not in IFF |
 |---|---|---|---|---|
-| L1 | Tenders titled "Cyber Forensic-cum-Training Laboratory" or carrying "CCPWC" | State e-procurement portals and GeM (Indian connection). Search "CCPWC", "Cyber Forensic cum Training", then UFED, Cellebrite, XRY, Oxygen | Direct link between Nirbhaya money (CCPWC is a Nirbhaya scheme; ₹132.93 cr released per LS U2667) and phone-extraction tools | CCPWC and Nirbhaya: 0 mentions |
+| L1 | State-portal tenders citing CCPWC / "Cyber Forensic-cum-Training Laboratory" | State e-procurement portals (Indian connection only) | Nirbhaya money (CCPWC) tied to extraction tools | **Partly done by you:** Sikkim Police tender 01/CB-CID/19 (24 Dec 2019, "under the CCPWC scheme"; Knox bypass, passcode brute-forcing); West Bengal CID cyber lab tender 2019 under CCPWC (cancelled); Assam CID lab opened 28 Jun 2021 under CCPWC, Rs 3,92,99,900. Mirror test: see "Mirror search" below. Open: State-portal searches from India. |
 | L2 | Hyderabad Safe City funding | RTI to Telangana Police or MHA Women Safety Division; Telangana e-procurement award notice for our tender | RS U1909 p.3 lists "Safe City (8 cities)" ₹2,840.05 cr under Nirbhaya. If Hyderabad's UFED, XRY and Oxygen tender was paid from Safe City, that is Nirbhaya money | Hyderabad and Safe City: 0 |
-| L3 | Award for Kolkata NIT-413 | wbtenders.gov.in, "Tender Status / AOC" (Indian connection) | Winning vendor, price, and whether the "Nirbhaya Project" line was actually spent | Kolkata: 0 |
+| L3 | Award for Kolkata NIT-413 | wbtenders.gov.in "Tender Status / AOC" (Indian connection) | Winning vendor, price | **Tender confirmed by you** (other chat). Open: the award only. |
 | L4 | GeM "View Document" approval PDFs | On bids 7172473 (NIA), 5558001, 7339828 and 8053471 (Indian connection). Link pattern `bidplus.gem.gov.in/bidding/bid/downloadMseMiiDoc/<id>/<n>.pdf` | The approval file actually uploaded. IFF-1: "We have not seen the note itself" | "View Document": 0 |
 | L5 | Buyer ATC and Annexure on unbranded bids | GEM/2025/B/6087335 and GEM/2024/B/5555881 (Indian connection) | Which brand the specification describes even where no brand is named, as in Bhopal | ATC is mentioned only for the bids IFF used |
-| L6 | Central awards outside GeM | eprocure.gov.in (CPPP), "Results of Tenders / AOC"; search UFED, Cellebrite, mobile forensic | CBI, NCB, ED, BSF and CAPF purchases. IFF names none of NCB, ED or BSF; CBI appears only for its manual | NCB/ED/BSF: 0 |
-| L7 | States IFF doesn't cover for phone unlocking | mahatenders (Maharashtra), etender.up.nic.in (UP), tntenders (TN), govtprocurement.delhi.gov.in (Delhi govt), wbtenders | More buyers and prices. IFF's state list for unlocking tools is Kerala, Himachal and Karnataka | Maharashtra: 0 |
+| L6 | Central buyers | eprocure.gov.in (CPPP) AOC; GeM | Central agencies buying extraction tools | **Partly done by you:** CBI bids GEM/2026/B/8029075 (3 licences) and GEM/2026/B/8022556 (2 "pinpoint" tools with cloud extraction), from the mirror. Open: NCB, ED, BSF. |
+| L7 | Specs and awards behind the mirror-listed bids | GeM bid PDFs and contracts (Indian connection) | Brand, price, winner per buyer | **Partly done by you:** 20 bids "Mobile Device Forensic Extraction Software", Jul-Nov 2026, 105 licences, 11 buyers (Tamil Nadu, Gujarat, Bihar, Kerala, CBI, Maharashtra, Chhattisgarh, NFSU, Odisha, Assam, Daman and Diu); named Cellebrite bids by Navy (GEM/2026/B/7657702, 7953310), Army (7890943), Chhattisgarh SFSL (8208078). Open: specs and awards. |
 | L8 | RTI to MHA Women Safety Division, file 23011/14/2024-WS-III | Ask for NFSU's letter NFSU_DC/4209/Prov./2024-25 (09.09.2024), the note sheets behind the 15.10.2024 approval, and items bought under it with vendor and amount | Whether the 2024 list (Cellebrite Premium ₹91 lakh etc.) was bought, and from whom | IFF doesn't identify the 2024 approval |
 | L9 | RTI to NIA | The original Proprietary Article Certificate and specification with their handwritten date (ours appears to read "18/7/24"), and why the bid's approval date (13.08.2025) is earlier than NIA's own request (20.08.2025) | Settles the date question | Our reading only |
 | L10 | RTI to MHA / CFSL on Dr P.V. Jiju | Whether a CFSL officer sits as "External Member" on other State FSL committees | Whether one central officer shapes several specifications | CFSL: 0 |
 | L11 | Utilisation certificates for the Nirbhaya forensic-lab scheme | RTI to MHA (State-wise items bought under the ₹245.29 cr / ₹186.96 cr scheme) and to State FSLs | Whether "strengthening of State FSLs" money bought UFED, XRY or Oxygen. It would also explain the 185.28 / 186.96 / 184.80 differences | Nirbhaya: 0 |
-| L12 | CAG reports | cag.gov.in: audits of Nirbhaya Fund, police modernisation and State FSLs | Audited spending lines | CAG: 0 |
+| L12 | CAG audits of the Nirbhaya Fund itself | cag.gov.in | Audited Nirbhaya spending lines | **Partly done by you:** State police modernisation audits (Kerala 2019, Karnataka 2018, UP 2017) name no extraction tool. Open: Nirbhaya Fund audits only. |
 | L13 | Company filings for the seven sellers | MCA (Task 7, once you log in) | Directors, shareholders, revenue against GeM awards, related parties, and whether any is linked to a vendor | MCA: 0 |
 | L14 | Import records for Cellebrite / MSAB hardware | Paid shipment databases (Volza, Seair, Zauba-type) or Customs RTI | Importer of record, landed value and dates against GeM awards | customs: 0 |
-| L15 | Cellebrite's SEC annual report (Form 20-F) | sec.gov EDGAR (public; I can fetch it from here) | What Cellebrite says about Asia-Pacific sales, customer vetting and banned countries, to set against Indian purchases | "20-F": 0 |
-| L16 | Court orders beyond the first 400 UFED results | Indian Kanoon with date-filtered searches (reachable from here) | More cases where police used the tools | IFF cites no case records of tool use |
-| L17 | The ~80 unread Nirbhaya answers in Lok Sabha | sansad.in (I can read them from here) | State-wise CCPWC and forensic tables | Nirbhaya: 0 |
+| L16 | Court orders beyond the first 400 UFED results | Indian Kanoon, date-limited searches | More cases of tool use | **Done** (R3): 16 more orders |
+| L17 | Post-Feb 2021 answers with State-wise CCPWC / SFSL tables | sansad.in | State-wise splits | **Done** (R2); also found RS U3117 (R1) |
 
 Articles A and B: the user already has the obvious routes (DGFT archive comparison, UN Comtrade mirror data, DDP authorisations and RTIs, SIPRI), so they are not listed as new leads.

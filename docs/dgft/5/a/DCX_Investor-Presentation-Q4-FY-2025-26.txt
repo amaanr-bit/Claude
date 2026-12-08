@@ -1,0 +1,688 @@
+Indigenise • Integrate • Manufacture
+
+
+
+
+                                       DCX Systems Limited
+                                          Investor Presentation
+                                               Q4 & FY26
+                                              Disclaimer / Safe Harbor
+This presentation has been prepared by DCX Systems Limited (the “Company”) solely for information purposes and does not constitute any offer,
+recommendation or invitation to purchase or subscribe for any securities and shall not form the basis or be relied on in connection with any contract or
+binding commitment what-so-ever. No offering of securities of the Company will be made except by means of a statutory offering document containing
+detailed information about the Company.
+
+This Presentation has been prepared by the Company based on information and data which the Company considers reliable, but the Company makes no
+representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth, accuracy, completeness, fairness and reasonableness
+of the contents of this Presentation. This Presentation may not be all inclusive and may not contain all of the information that you may consider material. Any
+liability in respect of the contents of, or any omission from, this Presentation is expressly excluded.
+
+Certain matters discussed in this Presentation may contain statements regarding the Company’s market opportunity and business prospects that are
+individually and collectively forward-looking statements. Such forward-looking statements are not guarantees of future performance and are subject to
+known and unknown risks, uncertainties and assumptions that are difficult to predict. These risks and uncertainties include, but are not limited to, the
+performance of the Indian economy and of the economies of various international markets, the performance of the industry in India and world-wide,
+competition, the company’s ability to successfully implement its strategy, the Company’s future levels of growth and expansion, technological implementation,
+changes and advancements, changes in revenue, income or cash flows, the Company’s market preferences and its exposure to market risks, as well as other
+risks. The Company’s actual results, levels of activity, performance or achievements could differ materially and adversely from results expressed in or implied
+by this Presentation. The Company assumes no obligation to update any forward-looking information contained in this Presentation. Any forward-looking
+statements and projections made by third parties included in this Presentation are not adopted by the Company and the Company is not responsible for such
+third party statements and projections.
+                    Table of Contents
+01   FINANCIAL HIGHLIGHTS
+
+
+02   COMPANY OVERVIEW
+
+
+03   BUSINESS OVERVIEW
+
+
+04   INDUSTRY OVERVIEW
+
+
+05   WAY AHEAD
+
+
+06   GLOSSARY
+    Q4 & FY26
+Financial Highlights
+                                            Q4 FY26 Income Statement
+                                                                       Standalone                         Consolidated
+         Particulars (Rs. Crs.)                    Q4 FY26   Q4 FY25   Y-o-Y (%)    Q3 FY26   Q-o-Q (%)     Q4 FY26
+Revenue from Operations                             205.91   495.41     (58.44%)    121.60     69.33%       207.27
+Raw Material Expenses                               187.00   482.82                 108.70                  186.37
+Employee Cost                                         5.12    4.25                   4.67                     9.48
+Other Operating expenses (Incl. FX
+                                                      9.29                           3.44                    11.70
+Gain/Loss)                                                    4.27
+Total Expenditure (Incl. FX
+                                                    201.41                          116.81                  207.55
+Gain/Loss)                                                   491.34
+Other Income                                          9.36    13.68                  8.39                     8.42
+Depreciation                                          1.66    1.64                   1.65                     4.03
+EBIT                                                 12.20    16.11     (24.27%)     11.53     5.81%          4.12
+EBIT Margin                                          5.92%   3.25%      267bps      9.48%     (356bps)       1.99%
+Finance costs                                         0.65    1.44                   0.86                     0.73
+Share in Profit / (Loss) Joint Venture                                                                       (0.05)
+Profit Before Tax                                    11.55    14.67     (21.27%)     10.67     8.25%          3.34
+Tax                                                   3.84    5.37                   3.51                     3.64
+Profit After Tax                                      7.71    9.30      (17.10%)     7.16      7.68%         (0.03)
+PAT Margin                                           3.74%   1.89%      185bps      5.89%     (215bps)      (0.14%)
+Basic EPS*                                            0.69    0.83                   0.64                    (0.03)
+* Weighted average number of Shares after allotment to QIB
+                                          Yearly Income Statement
+                                                                        Standalone               Consolidated
+                Particulars (Rs. Crs.)                        FY26        FY25       Y-o-Y (%)      FY26
+Revenue from Operations                                      739.87      1112.06     (33.47)       743.34
+Raw Material Expenses                                        841.35      1080.33                   832.25
+Changes in Inventory                                         (153.73)       -                      (153.73)
+Employee Cost                                                 18.50       14.70                     40.07
+Other Operating expenses (Incl. FX Gain/Loss)                 17.37       14.14                     41.86
+Total Expenditure (Incl. FX Gain/Loss)                       723.49      1109.17                   760.45
+Other Income                                                  42.90       67.57                     45.13
+Depreciation                                                  6.41         5.72                     15.33
+EBIT                                                          52.88       64.73      (18.31%)       12.69
+EBIT Margin                                                   7.15%       5.82%      113bps         1.71%
+Interest                                                      2.95         9.96                      3.31
+Share in Profit / (Loss) Joint Venture                                                              (0.05)
+Profit Before Tax                                             49.93       54.77      (8.84%)         9.33
+Tax                                                           16.77       19.10                     17.04
+Profit After Tax                                              33.16       35.67      (7.04%)        (7.71)
+PAT Margin                                                    4.48%       3.21%      127bps        (1.04%)
+Basic EPS*                                                    2.98         3.20                     (0.69)
+* Weighted average number of Shares after allotment to QIB
+              Yearly Standalone Balance Sheet
+
+          Rs. in Crores                                            Rs. in Crores
+                                 31st Mar-26 31st Mar-25                                  31st Mar-26   31st Mar-25
+    Total Equity & Liabilities                                     Total Assets
+Shareholders Funds                1187.01      1154.18     Non Current Assets               276.67       196.78
+Share Capital                      22.28        22.28      Property, plant & Equipment       25.41        28.19
+Other Equity                      1164.73      1131.90     Right of use Assets               4.30         4.30
+Non Controlling Interest             -            -        Other Intangible Assets           0.23         0.30
+Non Current Liabilities            3.32         2.72       Capital WIP                         -            -
+Long-Term Borrowings                 -            -        Other Financial Assets            2.21         4.16
+Lease Liabilities                    -            -        Deferred Tax Assets               1.82         1.15
+Other Financial Liabilities          -            -        Other Non-Current Assets          0.05         0.05
+Provisions                         3.32         2.72       Investments                      242.66       158.63
+Current Liabilities               548.21       484.18      Current Assets                  1,461.87      1444.30
+Short term Borrowings                -            -        Inventories                      423.41       173.10
+Lease Liabilities                    -            -        FA - Trade Recievables           132.98       160.36
+Trade Payables – Total            180.51        85.23      FA - Cash & cash equivalents     109.13       131.61
+Other Financial Liabilities        2.41         2.64       FA - Bank balances               555.60       781.07
+Other Current Liabilities         352.04       385.53      FA - Other Financial Assets       1.44         0.20
+Provisions                         0.14         0.11       Other Current Assets             239.31       197.96
+Current Tax Liabilities (Net)      13.11        10.67      Current Tax Asset                   -            -
+Total Equity & Liabilities        1738.54      1641.08     Total Assets                    1738.54       1641.08
+                   Yearly Standalone Cash Flow Statement
+Particulars (Rs. Cr.)                             March ‘26   March ‘25
+Net Profit Before Tax                              49.92       54.77
+Adjustment:-
+Depreciation                                        6.40        5.72
+Interest Expenses                                               6.64
+Interest Income                                    (42.48)     (58.51)
+Remeasurement for defined employee benefit plan    (0.00)         -
+Profit on Sale of Fixed Asset                                  (0.18)
+Operating Profit before Working Capital Changes    13.84        8.44
+Changes In working Capital                         24.11      (336.56)
+Cash Generated from Operations                     37.95      (328.12)
+Tax Paid                                           (14.99)     (9.36)
+Cash From Operating Activities                     22.96      (337.48)
+Cash Flow from Investing Activities                (45.10)     (93.45)
+Cash from Financing Activities                     (0.33)     (272.23)
+Net Cash Inflow / Outflow                          (22.47)    (703.15)
+Opening Cash & Cash Equivalents                    131.60      834.76
+Closing Cash & Cash Equivalent                     109.13      131.61
+                           Key Recent Developments
+DCX received purchase orders of more than Rs.720 Crores from its foreign and domestic customers during this
+quarter.
+
+The significant orders received in this quarter includes the Purchase order from Hindustan Aeronautics
+Limited for supply of Antenna’s and Power Supplies for the Airborne application amounting to Rs.68+ Crores
+and a major order from an Indian entity for manufacture and supply of Maritime Patrol Radar System for the
+Airborne Application amounting to Rs.563+ Crores. These orders paves way for a continuous and improved
+position in converting the healthy pipeline of opportunities into orders.
+
+Our wholly owned subsidiary Raneal Advanced Systems Pvt Ltd, Expands Unique Manufacturing Capabilities
+with Oversized PCB Assembly Facility. This strategic enhancement strengthens DCX/Raneal’s ability to support
+complex, large-format Printed Circuit Board (PCB) requirements across high-reliability industries.
+
+ELTX Systems Private Limited (our joint venture with ELTA Systems Ltd., Israel) made the break ground at the
+Shoolagiri Industrial Area in Tamil Nadu, India for establishing its state-of-the-art defence manufacturing
+facility. The new facility represents a major step in advancing India’s Atmanirbhar Bharat (“Make in India”)
+vision, reinforcing the country’s strategic shift toward self-reliance in defense manufacturing.
+
+With a steady order inflow, consolidated Order book as of March 31st, 2026 stood at about Rs. 2,984 crores.
+Company Overview
+                                                        About Us
+
+
+
+
+                                                                                                                    • State-of-the-art
+• Preferred & largest                                   • Diverse mix of domestic
+                                                                                                                      manufacturing facilities,
+  Indian Partner to                                       & international
+                                                                                                                      strategically located in SEZ
+  Israeli Defence                                         customers across Israel,                                    and Hitech Defence &
+  Company, IAI.                                           US, Korea & India                                           Aerospace Park in
+• Expanding into other                                                                                                Bengaluru
+  geographies for Indian
+  and Export
+  opportunities
+• Collaborating with       • Unique business model
+                                                                                     • Expertise in EMS with focus on
+  prominent OEM’s for        offering end-to-end
+                                                                                       backward integration in PCBA’s
+  Make-In-India projects     solutions – cable & wire
+                                                                                       through subsidiary, Raneal
+                             harness, System
+                                                                                       Advanced Systems – for
+                             Integration & PCB
+                                                                                       captive consumption & other
+                             Assembly for Defence &
+                                                                                       markets
+                             Aerospace sectors
+                                                          Our Journey
+
+   2011-12                     2015                                             2020                                      2022-23
+▪ Incorporated as       ▪ Granted industrial license by                 ▪ Commissioned new             ▪ Raneal Advanced Systems incorporated as wholly-
+  private company         Department of Industrial Policy &               manufacturing facility at Hi- owned subsidiary, for backward integration into EMS
+▪ Fulfilled initial       Promotion, GoI – manufacture items              Tech Defence & Aerospace ▪ Listed on BSE & NSE raising Rs. 400 cr through IPO
+  deemed export           including microwave & electronic                Park SEZ in Bengaluru,       ▪ Started Commercial production at Raneal
+  order                   components, assembly & testing of               Karnataka                    ▪ Incorporated NIART Systems Ltd – WoS of DCX for
+                          microwave modules                                                              Obstacle Detection Solution for railways
+                                                                                                       ▪ 4 Star Export House – Certificate of recognition
+
+
+
+
+                                                                                                           2023-24
+                                                   2018                      ▪ Successfully completed QIP, raised Rs. 500 cr
+                                                                             ▪ Expanded customer base by adding reputed
+                                ▪ Granted authorization to export
+      2013                        Munitions List items to M/s IAI
+                                                                               customers like Lockheed Martin Global Inc, USA,
+                                                                               Ametek Inc, Beam Trial, Larsen & Toubro Limited-
+▪ Completed inaugural deemed      Elta System, Israel, for end use of
+                                                                               INDIA and Collins Aerospace-INDIA
+  export order                    Indian Air Force & Navy
+                                                                             ▪ Bagged Multi-Million Dollar contracts from these
+▪ Awarded AS-9100:2016 & ISO    ▪ Signed lease deed for 6,070 sq.
+                                                                               new customers                                               2024-25
+  9001:2015 certification by      m. of land in Aerospace SEZ
+                                  Sector, Hitech, Defence &                                               ▪ Signed JV agreement with ELTA Systems w.r.t.
+  DQS Inc.
+                                  Aerospace Park.                                                            products for airborne maritime radar system,
+                                                                                                             fire control radar system and other radar
+                                                                                                             systems for airborne and land applications
+                                           Experienced & Dynamic Leadership
+                                                                                         Gopinath Vedaprakash | Whole-Time Director
+
+                 Dr. H.S. Raghavendra Rao | Chairman & Managing Director                     ▪ Holds a bachelor’s degree in Electronics Engineering with
+                                                                                               37 years of rich experience & expertise in Business
+                  ▪ Promoter of Company with over 3 decades of experience in                   Development, Manufacturing Operations & Technical with
+                    electronics manufacturing, defence & aerospace sectors                     multicultural & multinational electronics industries
+                  ▪ Conferred with Business Leader of the Year award by ET                     catering to Defence, Aerospace, Space, Industrial &
+                    Ascent                                                                     Transportation verticals.
+
+
+                                                                                         Shiva Kumara R | Executive Director & Vice President-Operations
+
+“Most Admired Company of      “Business Leader of the Year    “Excellence in Defence &      ▪ Holds Bachelor’s degree in engineering (Electronics &
+        the Year”                       Award”                   Aerospace Award”             Communication) from Visveswaraiah Technological
+                                                                                              University, Belgaum
+       by ET Ascent                  by ET Ascent                by Midday Icons
+                                                                                            ▪ Over 23 years of experience in Electronics Manufacturing
+                                                                                              Industry
+
+
+                                                                                          Prasanna Kumar T S | Chief Financial Officer
+
+“Young Entrepreneur of the       “Excellence Award for       “Mahatma Gandhi Samman          ▪ CA from Institute of Chartered Accountants of India,
+      Year Award”              Industrial Development “             Award”                     having over 15 years of professional experience in
+                                by the Indian Economic
+ at the 10th International                                        by NRI Welfare               financial reporting and statutory compliance, direct and
+                              Development and Research
+     Achievers Summit                                             Society of India             indirect taxation, treasury and working capital and cash
+                                      Association
+                                                                                               flow management.
+                                              Integrated Business Model
+                  Shift to Product Company                                                    Offset / Non-Offset
+    ▪ Focus on transfer of technology from OEM           06                        01        ▪ Strong relationship with Israeli Defence
+      and Make-in-India Product                                                                Companies, built over a Decade
+    ▪ Cater to diverse end applications – defence,                                           ▪ IOP / Non-IOP partner for Israel / US OEMs to
+      medical & other civilian sectors                                                         supply wide range of products for Aerospace
+                                                                                               & Defence
+
+
+
+                                                                 End-to-End
+                Asset Light Model                                                                      Strong Global Procurement
+                                                                 Integrated
+▪ Equipment for testing etc. supplied by     05                                                 02      ▪ Diversified procurement network for
+  OEMs, thus facilitating asset light
+                                                                   Solution                               better cost efficiencies
+  business, despite capital intensive                             Provider                              ▪ Better supply chain management
+  product portfolio                                                                                       supported by captive sources
+
+
+
+
+                         Build to Print Model                                                  Strong Manufacturing Expertise
+     ▪ Domain expertise in developing &                  04                        03       ▪ End-to-end integrated solutions
+       manufacturing     aerospace      &     defence                                       ▪ Catering to various globally acclaimed Defence
+       electronics products on Build to Print Model                                           & Aerospace companies
+
+                                            Focus on Technology tie-ups for new product development
+Strong Manufacturing base with Tech-enabled Product
+Development
+
+  Among preferred Indian                                                      Experienced & qualified
+                                        Core competency &                     Promoters & senior                   Growing Cable & Wire
+  Offset Partners for defence &                                                                                    Harness portfolio with
+  aerospace industry across             experience in electronics             management team supported
+                                        manufacturing                         by competent skilled                 better margins
+  geographies
+                                                                              workforce
+
+
+
+
+                     Focused approach on                   Backward Integration into
+                     Non-Offset order book to                                                 Strategically located in SEZ
+                                                           EMS to manufacture
+                     mitigate risk in business                                                with advanced & state-of-
+                                                           PCBA’s for defence &
+                     model                                                                    the-art modern
+                                                           civilian sectors
+                                                                                              manufacturing facility
+Business Overview
+                                        Diversified Business Structure
+
+                                                                 DCX Systems Limited
+
+
+
+              Manufacturing
+                                                                   System Integration                                         Others
+          (Backward Integration)
+
+
+   Cable & Wire                EMS (PCB
+                                                              IOP                    Non IOP                   Kitting                     MRO
+     Harness                   Assembly)
+
+❑ Focus on growing this   ❑ Core competency of       ❑ Preferred IOP for IAI   ❑ Focusing on            ❑ Supply assembly ready    ❑ Testing &
+  high margin business      Company &                  Group                     expanding non-offset                                maintenance projects
+                                                                                                          kits of electronic and
+                            promoters                ❑ Higher than industry-     order book to reduce                              ❑ Additional revenue
+                          ❑ Backward integration       average yield             dependence on IOP        electro-mechanical         stream
+                            through Raneal           ❑ Strong order book         model                    parts                    ❑ No additional capex
+                            Advanced Systems                                                                                         required
+                          ❑ Captive use to reduce
+                            costs and improve
+                            operational efficiency
+                          ❑ Catering to defence &
+                            other sectors
+Manufacturing                                                Manufacturing
+
+                                                                                              Cables & Wire Harness
+                                                                       ❑ Design & development of complex cables & wire harness
+                                                                       ❑ Cater to electronic warfare & communication systems
+                                                                       ❑ Established product portfolio covering cables & wire harnesses
+                                                                         assemblies, like RF cables, co-axial, mixed signal, power, & data cables
+                                                                       ❑ Focus on expanding this high-margin business
+                                                                       ❑ Exploring inorganic growth opportunities
+
+
+
+                     Backward integration into EMS
+❑   Horizontal integration with PCBA
+❑   Investing in Raneal Advanced Systems to grow PCBA business
+❑   For captive use and other markets beyond defence & aerospace
+❑   Benefits:
+    o Cost control leading to better margins
+    o Optimal utilization of working capital
+    o Better control over supply chain management
+❑   Potential Opportunities
+    o Defence applications
+    o Civilian applications – medical devices, electronics
+              Electronics Manufacturing Services
+
+
+RANEAL ADVANCED SYSTEMS
+
+
+
+
+                             ▪ For                  ▪ Used in Defence,       ▪ Better cost
+                              Manufacturing,          Aerospace,               control
+                              Qualification &         Industrial             ▪ Supply chain
+                              Life cycle support      Electronics, Medical     rationalization &
+                              of high reliability     Electronics etc.         resource planning
+                              electronic            ▪ Captive use as well    ▪ Improved top line
+                              assemblies              as exports               & profitability
+System Integration
+
+                     System integration (SI) services include electronics
+                     and electro-mechanical assemblies
+                     Covers in-house quality testing, e.g. vibration &
+                     environmental stress testing of complex RF products
+                     Used in radar, communication, surveillance & missile
+                     systems
+                     Preferred IOP partner for global OEMs for Classified
+                     products
+                     Focus on penetration into new geographies
+                     Better than Industry average Yield
+                     International quality standards, execution capability,
+                     cost competitiveness, high ethical foundation –
+                     leading to increasing non-IOP projects
+                     Share of non-Offset projects growing from ~15% to
+                     ~40% – reducing dependence on offset projects &
+                     benefiting margins
+                                          Others Business Verticals
+
+                                                                                     MRO
+                                                            ❑   Sizeable opportunity in Maintenance, Repair &
+                                                                Overhaul
+                                                            ❑   DCX would be in better position to offer MRO services
+                                                                as it has in-house testing machinery provided by
+                                                                OEMs
+                                                            ❑   Additional stream of revenue with better margins
+                                                            ❑   Minimal capex involved
+
+
+
+
+                         Kitting
+❑   Supply assembly ready kits of electronic and electro-
+    mechanical parts
+❑   Kitting also reduces inventory levels, space
+    requirements, indirect cost and overhead efficiencies
+                                   Offset Opportunities
+
+                                                             Electronic Assemblies
+
+
+                                                             Automatic missile detection radars
+▪ Among largest IOPs for IAI
+
+
+
+
+                                                                                                                     IOP Capability for
+   Group, Israel, for Indian
+       defence market                                        Unmanned aerial vehicle systems
+  ▪ “Build-to-Print” System
+        Integration and                                      Barak Systems
+  manufacture cable & wire
+      harness assemblies
+                                                             Medium range maritime reconnaissance
+                                                             aircraft
+
+
+                                                             Short range surface to air missile
+
+
+
+           ❖ AS-9100:2016 certification for quality management systems for aviation, space and defense products manufacturing
+           ❖ Defence Industrial License from Ministry of Commerce and Industry for manufacture of key products
+               Strong & Increasing Customer-base Supporting DCX
+                                          Key Customers
+
+
+
+                                                                                                   Working closely with clients:
+                                                                                                   ✓ For timely execution
+
+                                                                                                   ✓ For ‘Just-in-Time’ Inventory
+                                                                                                      Management
+
+                                                                                                   ✓ To improve quality of raw
+                                                                                                      materials supplied
+
+
+
+
+                                                                                                         Customers typically
+                    DCX & its customers         Obsolescence proof –       Customers provide
+                                                                                                         reimburse costs
+Operational         jointly monitor &           technology & IP rights –   equipment for testing
+                                                                                                         incurred to maintain
+Efficiencies        ensure products’            both with OEM              & qualifying
+                                                                                                         all buyer furnished
+                    quality                     customers                  customized products
+                                                                                                         equipment
+                        Joint Ventures
+
+
+
+
+        JV1                                      JV2
+
+
+
+
+NIART Systems, Israel                    ELTX Systems, INDIA
+                       JV1 - NIART Systems – Railways Opportunity
+
+
+
+
+        JV with ELTA Systems
+➢   DCX formed JV with ELTA Systems –
+    named NIART Systems Ltd – to develop                             MOATs / Benefits
+    obstacle detection solutions                            ➢   Company benefits from technical
+➢   JV to obtain ToT from ELTA & leverage                       know-how from ELTA while leveraging
+    DCX’s manufacturing prowess to offer                        own manufacturing facilities
+    radar & optics products                                 ➢   NIART will procure SI, Cables & PCBA
+➢   Higher quality products than present                        from DCX
+    industry standard – almost double track                 ➢   Overseas tie-up to help facilitate
+    visibility upto 1.4 Km                                      access to global markets
+➢   Target domestic as well as export markets
+    in railway sector
+                       JV2 - ELTX Systems – For Radar & EW Systems
+
+
+
+
+        JV with ELTA Systems
+➢   DCX formed JV with ELTA Systems –                                   MOATs / Benefits
+    named ELTX Systems Ltd – to develop
+                                                               ➢   Company benefits from technical
+    Radar & EW Systems
+                                                                   know-how from ELTA while leveraging
+➢   JV to obtain ToT from ELTA which is having                     own manufacturing facilities
+    7 Decades of rich and field proved
+                                                               ➢   ELTX will procure Sub-systems, Cables
+    experience in the Radar & EW Systems &
+                                                                   & PCBA from DCX
+    will leverage DCX’s manufacturing
+    capabilities for its products                              ➢   Overseas tie-up to help facilitate
+                                                                   access to global markets
+➢   Target domestic and export markets in the
+    Defence sector
+Industry Overview
+                     Indigenous Industry Drivers
+
+                                                             Atma Nirbhar Bharat
+
+                                                                        • Positive Indigenization List / Make in
+                                                                          India
+
+                                                                        • Budget Allocation
+
+                                                                        • Corporation of Ordnance Factory
+                                                                          Board (OFBs)
+
+                                                                        • FDI Norms
+
+                                                                        • Indian Offset – Self Reliant
+
+
+                               Industry Tailwinds: • Application of EMS products in civilian & other sectors like medical devices
+                                                      • Transfer of Technology to develop products
+
+
+
+Source: F&S Report
+          Growing Defence Landscape presents key Opportunities
+                                                                                                                         Growth Drivers
+              Global Defence Spending Forecast (in USD billion)
+                                    CAGR: 3.99%                                         Ongoing political tensions and
+                                                                                          geopolitical uncertainty
+                                           2,524   2,600      2,652
+                     2,290      2,427
+      2,181                                                                                                                                  Great power struggle and
+                                                                                                                                             competition amongst nations
+
+                                                                                                 Modernisation
+                                                                                                 of armed forces
+
+                                                                                                                                             Changing technology trends
+                                                                                                                                             and New policy changes
+       CY22          CY23       CY24       CY25     CY26      CY27
+
+
+              Global Defence Electronics Market                       Indian Defence Electronics Market                         Indian Defence Exports
+                       (in USD billion)                                        (in USD million)                                     (in USD million)
+
+
+                                          237                                                 7204                                                   2,630 2,800
+
+                  142                                                                                                                        1,629
+                                                                         2577                                                        1,110
+
+                                                                                                                               200
+
+                 CY22                    CY30                            CY22                 CY30                            FY17 FY21 FY22 FY24 FY25
+Source: F&S Report, MoD – GoI
+                           Well-placed to Capitalize on Industry Tailwinds
+                                               High India market potential for DCX
+                                        USD Mn                      CAGR: 15.4%
+                                                                                                                                 Numerous Government Initiatives
+              Cable & Wire Harness                                                   1,477.3
+                  Industry Size
+                                                            541.2
+                                                                                                                                      Positive Indigenisation List
+                                                            2022                       2029
+
+                                         USD Mn                      CAGR: 49.7%
+                                                                                      4,510.0
+                                                                                                                                    Defence Acquisition Policy 2020
+                 EMS Industry Size
+                                                            400.0
+
+
+                                                            2019                       2025                                       Corporatization of Ordnance Factory
+                                                                                                                                            Board (“OFBs”)
+                                         USD Mn                      CAGR: 8.8%
+                                                                                       165.0
+
+                                                             77.0
+                MRO Industry Size                                                                                                     Indian Offset – Self Reliant
+
+                                                             2022                      2031
+
+
+
+
+                                                                                                                Cable & Wire      Electro-Mechanical
+         Only Indian Company            Capability Matrix               EMS (PCBA)       System Integration                                                      MRO
+                                                                                                              Harness Assembly         Assembly
+        with capability of entire
+           range of products
+                                     DCX Systems Limited                    ✓                   ✓                    ✓                    ✓                          ✓
+
+Source: F&S Report
+Way Ahead
+                                   De-Risking Strategies
+
+             Backward                    New                         Grow Share of                 Grow Cable &
+             Integration                 Geographies                 Non-Offset                    Wire Harness
+             into EMS                    Penetration                 Projects                      Business
+
+
+
+                                                         • Tap into new
+• PCBAs manufacturing        • Expand global presence                                  • Focus on growing this
+                                                           opportunities in
+  through subsidiary,          in aerospace & defence                                    product portfolio
+                                                           Railways through NIART
+  Raneal Advanced
+                                                           Systems
+  Systems                    • Total Offset Obligation                                 • Better margin business
+                               pending with foreign
+                                                         • High quality deliverables
+• Leading to lower costs &     OEMs as per DOMW is ~
+                                                           leading to more
+  bolster supply chain         USD 13.21 bn, of which
+                                                           opportunities with
+                               DCX is targeting
+                                                           OEMs
+• Additional revenue           opportunity size of ~
+  stream                       USD 1 bn
+                                                         • Growing revenue from
+                                                           non-offset projects, full
+                                                           turnkey solutions
+                             Move Towards Product Company
+
+                                 Technology Driven Product Company
+
+
+                                                              ToT also saves        Govt. identified list of indigenous
+  Focus on Transfer of         Save on R&D costs by                                products (cannot be imported, must
+                                                            manpower cost and
+   Technology (ToT),            acquiring ToT from                                be manufactured in India) – DCX aims
+                                                           product development
+especially from Israel, US            OEMs                                        to get ToT for such products & supply
+                                                                   time
+                                                                                       to MoD and export market
+
+
+
+
+                                                      Faster commercialization of Products & Technology
+
+                                                      JV with global OEM’s on Civilian technology to cater to
+                                                      Indian and Global Customers, e.g. NIART Systems
+
+                                                      Establishing ELTX Systems, JV with ELTA Systems Ltd for
+                                                      developing and manufacturing Radar Systems for
+                                                      Airborne and Land applications.
+                                           Glossary
+
+Term   Description                               Term    Description
+
+
+DAP    Defence Acquisition Policy                IPC     Institute for Printed Circuit
+
+                                                 LRSAM   Long Range Surface-to-Air Missiles
+DOMW   Defence Offset Management Wing
+
+                                                 MoD     Ministry of Defence
+EMS    Electronic Manufacturing Services
+                                                 MRO     Maintenance, Repair and Overhaul
+PCBA   Printed Circuit Board Assembly
+                                                 MRSAM   Medium Range Surface-to-Air Missiles
+
+FDI    Foreign Direct Investment
+                                                 OFB     Ordnance Factory Board
+
+IOP    Indian Offset Partner                     T-o-T   Transfer of Technology
+Thank You
+  DCX Systems Limited
+
+   cs@dcxindia.com
+
+
+
+
+   www.dcxindia.com
+
+
+
+
+                        35
+

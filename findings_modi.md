@@ -10,6 +10,8 @@ Notes on method and on this repository:
 
 ---
 
+> Section order follows the order the tasks were done: 1, 2, 6, 4, 5, 3, 7, then the final comparison table.
+
 ## Task 1 — The 2011 vigilance instructions on IAI and Rafael
 
 ### Timeline from official documents
@@ -985,3 +987,106 @@ Observations (from the figures above, no estimates):
 - Form pages: tradestat_root.html, tradestat_form_commodity_wise_all_countries_import.html, tradestat_form_ftspcc_export_commodity_wise.html, tradestat_form_ftspcc_import_commodity_wise.html, tradestat_form_meidb_commoditywise_export.html
 - Results: tradestat_import_HS{93,8802,8806}_allcountries_{2018-19..2025-26}_{USDmn,RsCrore}.html (48 files)
 - dgciskol_home.html
+
+---
+
+## Final table — official figures by year and government, like for like
+
+**Periods (my labels):** Vajpayee (NDA) to 22 May 2004; **Manmohan** (UPA) 22 May 2004 to 26 May 2014; **Modi** (NDA) from 26 May 2014. FY 2014-15 (April–March) straddles the change, so it is marked "Modi*". **Type:** COUNT = number of contracts; VALUE = money. Every figure is quoted in the section or source cited. Nothing is estimated, summed or converted. "Held" = from the user's existing files (findings.md Task 1b), listed only for cross-checking; I did not re-fetch them.
+
+Only Indian government documents are used here (Parliament, MoD, PIB, CAG, DGCI&S). The Elbit and IAI revenue series (Task 6 §3a, §3b) are **regional** (Asia-Pacific / Asia), not India, so they are not comparable with these rows and are left out.
+
+### A. Number of contracts signed with Israeli vendors (COUNT)
+
+| Period (FY) | Government | Figure | Type | Exact words | Source |
+|---|---|---|---|---|---|
+| 2012-13 | Manmohan | 7 (Army 5, Air Force 1, Navy 1) | COUNT | "Major contract signed with foreign countries during 2012-13: ARMY … ISRAEL 5 … AIR FORCE … ISRAEL 1 … NAVY … ISRAEL 1" | LS Unstarred 2621, 26.08.2013 (`docs/modi/1/ls_defence_questions/LS15_ministry18_p1.json`) |
+| 2012-13 to 2014-15 | Manmohan + Modi* (mixed) | 13 of 67 foreign contracts | COUNT | "67 with vendors from foreign countries, including Russia (18), USA (17), Israel (13), France (6) and others (13)" | LS Unstarred 593, 26.02.2016, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/7/AU593.pdf?source=lsapps |
+| 2014-15 (to 5 Dec 2014) | Modi* | 2 | COUNT | "Two contracts have been concluded with Israeli vendors during Current Financial Year in respect of capital procurement of defence equipment." | LS Unstarred 2189, 05.12.2014 (`LS16_ministry18_p5.json`) |
+| 2014-15 to 2016-17 | Modi* | 9 contracts, Rs 6,498.69 crore | COUNT + VALUE | held | RS 191 (2018), held |
+| 2016-17 and 2017-18 (to 28 Jul 2017) | Modi | 5 | COUNT | "During the last year and current year, 5 contracts have been signed with Israeli vendors for capital procurement of defence equipment." | LS Unstarred 2239, 28.07.2017, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/12/AU2239.pdf?source=lsapps |
+| 2017-18 and 2018-19 | Modi | 9 | COUNT | "During the last two financial years (2017-18 & 2018-19), 09 contracts have been signed with Israeli vendors for capital procurement of defence equipment such as missiles, radars, software defined radios, search and rescue equipment (SAR) etc." | LS Unstarred 804, 26.06.2019, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/171/AU804.pdf?source=lsapps |
+| 2014-15 to 2018-19 | Modi* | 18 of 93 foreign contracts | COUNT | held | RS 2252 (2019), held |
+
+Cross-check: RS 191 (9 contracts, 2014-15 to 2016-17) and LS 804 (9 contracts, 2017-18 and 2018-19) add up to the 18 given in RS 2252 for 2014-15 to 2018-19. The three answers are consistent.
+
+Caution: LS 2621 counts "major" contracts in one year. The others count capital-procurement contracts over several years. **No official answer gives a year-by-year count of Israeli contracts for 2004-05 to 2011-12, or for any year after 2018-19.** So the only strictly like-for-like single-year comparison is Manmohan 2012-13 (7 "major") against an average over Modi years, which I have not computed.
+
+### B. Value of purchases from Israel, aggregated (VALUE)
+
+| Period | Government | Figure | Type | Source |
+|---|---|---|---|---|
+| "last three years" as of 2005 | Vajpayee + Manmohan (mixed) | Rs 11,882.54 crore | VALUE | RS 1786 (2005), held |
+| 2002–2007 | Vajpayee + Manmohan (mixed) | over US$ 5 billion | VALUE | RS 4481 (2007), held |
+| 2014-15 to 2016-17 | Modi* | Rs 6,498.69 crore (9 contracts) | VALUE | RS 191 (2018), held |
+
+No other official aggregate value for Israel was found. The 2005 and 2007 figures are spending or import measures over periods that include the Vajpayee years. The 2018 figure is a contract value. They are **not** strictly the same measure; the wording of the held answers should be checked before comparing them.
+
+### C. All-country defence import totals, to give Israel's share (VALUE; not Israel-specific)
+
+These are the answers' own labels. **The labels differ, and some years conflict between answers** (for example 2007-08 is Rs 15,026.68 cr in LS 271 but Rs 10,123.36 cr in LS 3870). Use one series at a time.
+
+| FY | Government | Figure (Rs crore) | Label in the answer | Source |
+|---|---|---|---|---|
+| 2003-04 | Vajpayee | 12652.94 (Revenue 4221.10 + Capital 8431.84) | "expenditure incurred on import of defence equipment" | LS Starred 419, 03.05.2007 |
+| 2004-05 | Manmohan | 19265.24 (Capital 15740.95) | same | LS Starred 419 |
+| 2005-06 | Manmohan | 12101.49 | same | LS 419; LS Unstarred 271, 20.10.2008 |
+| 2006-07 | Manmohan | 10022.00 / 5485.58 | LS 271 "Expenditure incurred on import of defence equipment" / LS 3870 "Total expenditure on import of the equipment" | LS 271; LS Unstarred 3870, 19.04.2010 |
+| 2007-08 | Manmohan | 15026.68 / 10123.36 | same two answers | LS 271; LS 3870 |
+| 2008-09 | Manmohan | 10,184.95 / 10156.98 | LS 2414 "Value of imports" / LS 3870 | LS Unstarred 2414, 27.08.2012; LS 3870 |
+| 2009-10 | Manmohan | 13,411.91 | "Value of imports" / "expenditure made on import of weapons / equipments" | LS 2414; LS Starred 189, 11.03.2013 |
+| 2010-11 | Manmohan | 15,443.01 | same | LS 2414; LS 189 |
+| 2011-12 | Manmohan | 24193.83 | "expenditure made on import of weapons / equipments" | LS 189 |
+| 2012-13 | Manmohan | 26313.00 | "expenditure on capital acquisition in respect of orders placed on foreign vendors" | LS Unstarred 3374, 18.12.2015, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/6/AU3374.pdf?source=lsapps |
+| 2013-14 | Manmohan | 35082.10 | same | LS 3374 |
+| 2014-15 | Modi* | 24992.36 | same | LS 3374; LS Unstarred 1620, 10.03.2017 |
+| 2015-16 | Modi | 22422.12 | "expenditure in respect of orders placed on foreign vendors for capital acquisitions" | LS 1620, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/11/AU1620.pdf?source=lsapps |
+| 2017-18 | Modi | 30,677.29 | "capital expenditure incurred on foreign procurement for Defence Equipment by the Defence Services" | LS Unstarred 351, 03.02.2023, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU351.pdf?source=lsapps |
+| 2018-19 | Modi | 38,115.60 | same | LS 351 |
+| 2019-20 | Modi | 40,330.02 | same | LS 351 |
+| 2020-21 | Modi | 43,916.37 | same | LS 351 |
+| 2021-22 | Modi | 40,839.53 | same | LS 351 |
+
+Contract counts and values with all foreign vendors (Modi): 2014-15: 18 contracts, Rs 11261.72 cr; 2015-16: 17, Rs 29171.75 cr; 2016-17: 23, Rs 81129.62 cr (LS Unstarred 3410, 04.08.2017, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/12/AU3410.pdf?source=lsapps: "The foreign vendors are mainly from USA, Russia, Israel, UK, Germany, France and Sweden.").
+
+### D. Single Israeli contracts or projects with a stated value (VALUE)
+
+| Date | Government | Item | Figure | Type | Source (section) |
+|---|---|---|---|---|---|
+| Dec 2004 | Manmohan | IAI Elta reconnaissance pods | USD 136.61 million (Rs 640.70 crore) | VALUE | CAG 16 of 2010-11 p51 (Task 2) |
+| Dec 2005 | Manmohan | LRSAM (Navy), DRDO–IAI | Rs 2606.02 crore (project cost) | VALUE | LS 3865 (2009); SCD 16_Defence_30 p49 (Task 4) |
+| Sep 2008 | Manmohan | Rafael "Missile System 'M'" (CAG label) | MUSD 260.05 (₹1,161.77 crore) | VALUE | CAG 4 of 2014 p41-42 (Task 2) |
+| Feb 2009 | Manmohan | MRSAM (IAF), DRDO–IAI | Rs 10,075.68 crore (DRDO 1679.67; Services 8396.01) | VALUE | LS 2249 (2016); SCD 16_Defence_30 p49 (Task 4) |
+| Mar 2009 | Manmohan | IMI BMCS plant, Nalanda (later cancelled) | Rs 1175 crore | VALUE | CAG 15 of 2010-11 p5 (Task 2) |
+| Other CAG-audited contracts 2004–2013 | Manmohan | 20 further items | see Task 2 §3 | VALUE | Task 2 |
+| Oct 2014 | Modi | Barak-1 missiles, Rafael | Rs 875.49 crore | VALUE | LS 2819 (2015) (Task 1) |
+| 2017-18 | Modi | MRSAM (Army) DRDO–BDL production (IAI design; Indian vendor) | ₹1918 crore | VALUE | MoD AR 2017-18 p70-71 (Task 4) |
+| 16 Jan 2025 | Modi | MRSAM (Navy) MoD–BDL (Indian vendor) | Rs 2,960 crore (MoD AR: Rs 2959.63 cr) | VALUE | PIB 2093286 (Task 4) |
+| 18 Nov 2026 | Modi | Barak upgrade and obsolescence management, IAI | Rs 1,976.40 crore | VALUE | PIB 2338016 (Task 5) |
+| 29 Dec 2025 | Modi | SPICE-1000 kits (AoN only; the vendor is not named) | no item value; round total about Rs 79,000 crore | — | PIB 2209422 (Task 5) |
+
+These are **not** a complete list for either government. The CAG reports online stop in 2017 (Task 2). Many Modi-era Israeli contracts were not announced with values. Do not compare the two periods by adding up these rows.
+
+### E. Customs imports from Israel (DGCI&S / TradeStat), HS 93 arms and ammunition (VALUE; Modi years only)
+
+| FY | Government | Israel, US$ mn | All countries, US$ mn | Israel share (derived) |
+|---|---|---|---|---|
+| 2017-18 | Modi | 0.15 | 35.41 | 0.42% |
+| 2018-19 | Modi | 2.99 | 65.52 | 4.56% |
+| 2019-20 | Modi | 18.72 | 61.58 | 30.40% |
+| 2020-21 | Modi | 44.29 | 69.10 | 64.10% |
+| 2021-22 | Modi | 99.94 | 130.43 | 76.62% |
+| 2022-23 | Modi | 53.43 | 114.86 | 46.52% |
+| 2023-24 | Modi | 70.89 | 111.37 | 63.65% |
+| 2024-25 | Modi | 62.45 | 118.56 | 52.67% |
+| 2025-26 | Modi | 37.66 | 116.79 | 32.25% |
+
+Source: Task 7 table (₹ crore figures are there too). **No TradeStat data before FY 2017-18 was available**, so there is no Manmohan-era comparison from this source. HS 93 excludes most missiles, aircraft and electronics, so these figures do not measure total arms purchases from Israel.
+
+### F. Offsets (COUNT / VALUE; not Israel-specific totals)
+
+| Date | Government | Figure | Type | Source |
+|---|---|---|---|---|
+| to Dec 2009 | Manmohan | "About 10 offset contracts", vendors "include … M/s Elta Israel, M/s Israel Aerospace Industries Israel and M/s Rafael Israel"; value "over Rs.8909 crores" (all vendors) | COUNT + VALUE | LS Unstarred 3894, 14.12.2009 |
+| to 2012 | Manmohan | "16 offset contracts", ₹18,444.56 crore (all vendors) | COUNT + VALUE | CAG 17 of 2012-13 p27 (Task 2) |
+| to May 2016 | Modi | 29 offset contracts, BUSD 6.13 (all vendors); "HAROP-UAV : … Penalty of 80,500 USD was recovered." | COUNT + VALUE | LS Unstarred 2299, 06.05.2016, https://sansad.in/getFile/lsapps/loksabhaquestions/annex/8/AU2299.pdf?source=lsapps |

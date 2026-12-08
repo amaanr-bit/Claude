@@ -527,6 +527,43 @@ In short: the $8.6 billion figure traces back to a Forbes India graphic that its
 
 ## Task 7. Company registry — NOT STARTED (only on your instruction, after login)
 
+## Comparison with the Internet Freedom Foundation (IFF) articles
+
+Articles read in full (through a web reader; I did not open IFF's linked Google Drive documents):
+- **IFF-1:** Vikram Raj, "The Home Minister signed off on it. Who is cracking India's phones, and whose phones have they cracked?", 07 Nov 2026. https://internetfreedom.in/the-home-minister-signed-off-on-it-who-is-cracking-indias-phones-and-whose-phones-have-they-cracked/
+- **IFF-2:** Vikram Raj, "Your cloud, your chats, even your Tinder. What the Home Minister signed off on before Cellebrite", 11 Nov 2026. https://internetfreedom.in/your-cloud-your-chats-even-your-tinder-what-the-home-minister-signed-off-on-before-cellebrite/
+
+### A. Already published by IFF (our documents agree)
+| Item | IFF | Our document |
+|---|---|---|
+| NIA Cellebrite bid GEM/2026/B/7172473, Amit Shah named as the authority for the Make in India waiver, estimate ₹4,98,15,000, award ₹4,97,99,515 to Nextechno Gen, five bidders | IFF-1 | `docs/5/GeM-Bidding-8910062.pdf` pp. 1–3; screenshots (5a). Match. |
+| 1-year vs 3-year licence inconsistency in the NIA bid | IFF-1 raises it | Bid pp. 5–7 (5b). Match. |
+| MHA Women Safety Division letter No. 23011/14/2024-WS-III, 7 Jan 2026, signed by an Under Secretary (IFF-2: exempts "422 items") | IFF-2 | NFSU bid GEM/2026/B/7339828 p. 3 cites the same number and date, authority "Shri Vikas Prasad, Under Secretary". Match on number and date; IFF does not name the Under Secretary. |
+| Delhi Police Crime Branch bid GEM/2025/B/6087335 (estimate ₹4,18,02,189; award ₹4,98,04,850 to 3rd Eye Techno Solutions) | IFF-1, IFF-2 | On your list; we could not obtain it (portal blocked). |
+| FSL Rohini bid GEM/2026/B/8069531 (MSAB XRY Pro; one bidder, Themis Forensics; contract GEMC-511687760885839, ₹4,58,72,000 for two units) | IFF-2 | On your list; not obtained. |
+| SFIO (TNS Networking Solutions, ₹21,98,350 of which ₹11,99,780 Cellebrite; origin Israel); Kerala (Alibi Global, ₹99,99,910) | IFF-1 | Seller names on your list; contracts not obtained. |
+| Cellebrite DI Ltd, Petah Tikva, Israel, named as sole proprietor in the NIA certificate | IFF-1 | Our bid PDF does not include the certificate; not checked. |
+
+### B. Points where our documents add to or differ from IFF
+1. **NIA approval date (worth checking).** Our bid PDF p. 3 gives the Make in India approval date as "13-08-2025". IFF-1 says the MHA letter of 20 Jan 2026 refers to an NIA note of **20 Aug 2025**, with the Home Minister approving on a note of **17 Jan 2026**. On those dates, the bid's 13 Aug 2025 is earlier than the NIA's own request. IFF-1 mentions the 13 Aug date; from what I read, it does not point out this gap. (Comparison of dates is mine.)
+2. **The NIA bid's four other bidders and the runner-up price.** Your screenshots name all five bidders and the technical result: Cyphy Tech Security, HGM Technologies and Reach Spire disqualified; Lab Systems (India) and Nextechno Gen qualified. They also give the second-lowest auction price, Lab Systems at **₹5,05,66,713**. IFF-1 gives the count "five" and the winner; the report I read named no others.
+3. **An earlier NFSU bid that uses the 7 Jan 2026 letter.** IFF-2 discusses an NFSU bid of **14 Oct 2026** (Delhi campus) and says it gives the approval date wrongly, as 7 Sep 2026. Our NFSU bid **GEM/2026/B/7339828 is dated 10 Mar 2026** (Bhopal campus). It gives the date correctly ("07-01-2026"), and its **buyer department is "Women Safety Division"** (p. 1). IFF-2 names the Women Safety Division only as the issuer of the letter.
+4. **Nirbhaya Fund.** Neither IFF article mentions the Nirbhaya Fund, any scheme or any head of account. Our Parliament answers give the Nirbhaya-funded forensic scheme figures: ₹252.793 cr appraised, ₹245.29 cr approved, ₹186.96 cr released (RS U1909, 11.12.2024). CCPWC was ₹180.49 cr released at that date. None of our documents links a specific phone-tool purchase to Nirbhaya money. That the Women Safety Division handles the Nirbhaya Fund is not stated in any of our documents.
+5. **Court orders.** IFF does not use court records. We have 37 orders from 2020 onward naming UFED/Cellebrite (XRY in 2, Oxygen in 3), with agencies, offences and tool versions (Task 4). Three are NIA orders in one Calcutta HC appeal.
+6. **Other material IFF does not have:** the Hyderabad Safe City tender (UFED 4PC ×5, Oxygen ×5, MOBILedit ×2, XRY ×1, no funding source named); NFSU files 66 and 67; the MHA contradiction between ₹245.29 cr and ₹244.89 cr approved; Kolkata NIT-413 (in your other chat).
+
+### C. On your list but not covered by IFF
+- GeM bid **GEM/2024/B/5555881** and seller **Bhavi Commtech**: not mentioned in either article (based on the report I read).
+- **Pelorus Technologies** appears in IFF-2 only as MSAB's distributor (citing The Wire); no contract.
+
+### D. Inconsistencies within IFF's own articles (from the reader's report; not checked against IFF's documents)
+- IFF-1 says "fifteen listings … spread across eleven tenders", but its table has 11 rows.
+- Different Google Drive links are given in the two articles for the same three documents: the Crime Branch bid, the 108-page RFP and the 20 Mar 2025 MHA order.
+- MediaNama 2020 list of Dwarka-lab tools differs between IFF-1 (UFED, Physical Analyzer, XRY, Oxygen, MOBILedit) and IFF-2 (Cellebrite, MSAB, Oxygen, Compelson).
+
+### E. IFF documents we could pull for our own files
+IFF links its source documents on Google Drive, including the Crime Branch bid and RFP, the Rohini MSAB bid, specifications and contract, the SFIO contract, the 20 Mar 2025 and 7 Jan 2026 MHA orders, the NIA certificate and specification, and the Oct 2026 NFSU bid. These would cover most of the Task 5 gaps. They are IFF's copies, so cite them as obtained via IFF.
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |

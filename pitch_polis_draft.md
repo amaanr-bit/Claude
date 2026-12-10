@@ -27,7 +27,7 @@ The Internet Freedom Foundation (IFF) has reported the 2026 NIA Cellebrite purch
 No document we hold shows a phone-cracking tool bought with Nirbhaya Fund money. The story is that the same desk handles the women's safety fund and the exemptions for these tools. We do not say the fund paid for them. Tender documents for State Cyber Forensic cum Training Labs (CCPWC), and an RTI to the Women Safety Division, are in progress to test the funding question.
 
 **Why Polis**
-This is about accountability: a ministerial waiver of a flagship domestic-manufacturing policy, given more than once for phone-extraction tools, Israel's Cellebrite among them,, through an office set up after the 2012 Delhi gang rape. It also asks whether Parliament was given the full picture.
+This is about accountability: a ministerial waiver of a flagship domestic-manufacturing policy, given more than once for phone-extraction tools, Israel's Cellebrite among them, through the office that runs the fund set up after the 2012 Delhi gang rape. It also asks whether Parliament was given the full picture.
 
 **Sources and documents**
 All primary documents: the MHA letters, GeM bid files, Rajya Sabha and Lok Sabha answers, court orders and MHA web pages. Each figure is tied to a file and page. We can share them with the editor on request.

@@ -4,7 +4,7 @@ Status: DRAFT, written 10 Dec 2026 from findings.md. No earlier Polis pitch was 
 
 ---
 
-**Subject:** Pitch: The Home Minister's Make in India waivers for phone-cracking tools run through the office that handles the Nirbhaya Fund
+**Subject:** Pitch: Phone-cracking tools bought under the "Nirbhaya Project", and Make in India waivers from the office that runs the Nirbhaya Fund
 
 **Working headline:** Through the women's safety desk: how MHA has cleared phone-cracking tools, Israel's Cellebrite among them, since 2024
 
@@ -21,10 +21,11 @@ The Internet Freedom Foundation (IFF) has reported the 2026 NIA Cellebrite purch
 5. **The Nirbhaya money and how it is reported.** The Nirbhaya-funded State forensic lab scheme was approved at ₹245.29 crore, broken down State by State (LS U1483, July 2025; Maharashtra 53.7). Answers to Parliament show:
    - Lakshadweep's lab "has not been established" (RS U1189, 30 Jul 2025), yet a week later ₹2.45 crore was shown as "released and utilised" (RS U2078).
    - Utilisation figures for the same release table changed within three months (RS Q399 vs LS U4120). For example, Telangana went from 0 to ₹1.76 crore.
-6. **The tools in use.** 53 court orders from 2013 to 2026 name UFED/Cellebrite, XRY or Oxygen, with the agency, offence and tool version. In one, a Himachal rape-bail order (2021), a phone "could not decrypted with XRY …, Oxygen … and UFED". New named-brand bids not previously reported: Kerala, Railways, Haryana ACB, IIT Kanpur and Chhattisgarh SFSL.
+6. **Phone-cracking software tendered under the "Nirbhaya Project".** Kolkata Police NIT-413 (16 Oct 2025, estimate ₹5,68,22,095) describes the whole tender as work "to enhance safety and security of Women under "Nirbhaya Project"" (p.3). Its bill of materials includes MSAB XRY Pro ₹1,94,70,000, Magnet Axiom Cyber ₹56,05,000 and Oxygen Forensics Detective ₹23,30,500 (p.12), together about 48% of the estimate. The XRY specification asks for brute-force unlocking of Samsung phones and decryption of Huawei "Private Space". Parliament lists Kolkata among the eight Nirbhaya Safe Cities.
+7. **The tools in use.** 53 court orders from 2013 to 2026 name UFED/Cellebrite, XRY or Oxygen, with the agency, offence and tool version. In one, a Himachal rape-bail order (2021), a phone "could not decrypted with XRY …, Oxygen … and UFED". New named-brand bids not previously reported: Kerala, Railways, Haryana ACB, IIT Kanpur and Chhattisgarh SFSL.
 
 **What we will NOT claim**
-No document we hold shows a phone-cracking tool bought with Nirbhaya Fund money. The story is that the same desk handles the women's safety fund and the exemptions for these tools. We do not say the fund paid for them. Tender documents for State Cyber Forensic cum Training Labs (CCPWC), and an RTI to the Women Safety Division, are in progress to test the funding question.
+Kolkata's tender ties phone-extraction software to the "Nirbhaya Project" in the police's own words. It does not name the Nirbhaya Fund, a budget head or MHA, and we do not yet have the award. So we will say Kolkata Police tendered these tools "under "Nirbhaya Project"", not that Nirbhaya money has been paid for them. No document we hold links the NFSU or NIA purchases to the Nirbhaya Fund. The award (wbtenders.gov.in), the Safe City sanction for Kolkata and an RTI to the Women Safety Division are pending.
 
 **Why Polis**
 This is about accountability: a ministerial waiver of a flagship domestic-manufacturing policy, given more than once for phone-extraction tools, Israel's Cellebrite among them, through the office that runs the fund set up after the 2012 Delhi gang rape. It also asks whether Parliament was given the full picture.

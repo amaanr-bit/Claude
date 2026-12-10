@@ -328,9 +328,28 @@ Source: NSE filing of 30 Jul 2025, https://nsearchives.nseindia.in/annual_report
 
 What the report does **not** contain: the words Israel, Israeli, Elbit, IAI, Elta, Rafael, MRSAM, LRSAM and Barak do not occur anywhere in the 424 pages. The report never names HALBIT's other shareholder; the "supplier, who is also a shareholder" is not named. (That HALBIT's partner is Elbit is not stated in this document.)
 
+### 2e. Kolkata Police NIT-413 (`docs/2/Kolkata_NIT413.pdf`, 29 pp., text layer; pp. 1, 3 and 12 also checked by eye)
+| Fact | Exact quote | Page |
+|---|---|---|
+| Number, date | "No. : WBKP/CP/NIT-413/UPGRADATION CYBER LAB/TEN, Dated : 16.10.2025" | 1 |
+| Buyer and purpose | "e-Tenders are invited by the Commissioner of Police, Kolkata … for Supply & Maintenance of different items/equipment for up-gradation of Cyber Crime Investigation Labs and Cyber Surveillance, Security & Awareness alongwith strengthening of Cyber Infrastructure as well as for developing a back-up infrastructure to provide timely support to the cyber crime investigation labs to enhance safety and security of Women under "Nirbhaya Project"." | 3 |
+| Total estimate (MATCHES) | "Rs. 5,68,22,095/- (Rupees five crores sixty eight lakhs twenty two thousand ninety five) only including GST" | 3 |
+| EMD (figure and words differ) | "Rs.4,00,000/- (Rupees four lakhs twenty thousand) only" | 3 |
+| Dates | Published "17.10.2025 at 15.00 hrs."; bid closing "14.11.2025 up to 15.00 hrs."; technical opening "17.11.2025 at 15.00 hrs."; financial opening "To be intimated in due course." | 3 |
+| Magnet (MATCHES) | "15 Magnet Axiom Cyber 1 No. 56,05,000.00 Bidder to specify" | 12 |
+| MSAB (MATCHES) | "16 MSABXRY Pro 1 No. 1,94,70,000.00 Bidder to specify" | 12 |
+| Oxygen (MATCHES) | "17 Oxygen Forensics Detective 1 No. 23,30,500.00 Bidder to specify" | 12 |
+| Selection | "Note : Item-wise selection will be done." | 12 |
+| XRY features (spec) | "The MSABXRY Pro should be able to Unlock Samsung Secure startup using brute-force for Qualcomm."; "should identify, extract and decrypt Huawei Private Space." | spec pages |
+| Funding wording | The only reference to money's source: "reserves the right to revise the quantity … as per requirement and/or availability of fund". No budget head, scheme or ministry is named. | 9 (cl. 7) |
+
+- The same "Nirbhaya Project" sentence is repeated in Annexure I (bidder's declaration, "for the use of Kolkata Police") and in the Security Deposit bank-guarantee form.
+- My arithmetic: the 18 BoM lines add to 5,68,22,095, the printed total. The three phone-extraction software lines add to 2,74,05,500, about 48% of the estimate. The rest is cameras, lenses, body-worn cameras, a drone ("Aerial imaging device"), forensic workstations and IKENA video software.
+- What the document does and does not say: it describes the whole tender, including the XRY, Axiom and Oxygen lines, as work "under "Nirbhaya Project"". It does not use the words "Nirbhaya Fund", "Safe City" or "MHA", and does not name a budget head. Parliament lists Kolkata among the eight Nirbhaya-funded Safe Cities (LS18 S283, section 1d) and reports "9 Cyber Crime Investigation Lab completed" in Kolkata under Safe City (LS17 Q.1055); linking those answers to this tender is my inference. No award is held (L3 open).
+
 ### Task 2: Not obtained
 - **HAL annual report 2024-25:** the link you gave returns "AccessDenied"; obtained instead from the NSE filing (see 2d).
-- **Kolkata Police NIT-413.** kolkatapolice.gov.in resets every connection from this machine. A copy exists on the Internet Archive (`web.archive.org/web/20260808215739/https://kolkatapolice.gov.in/wp-content/uploads/2025/10/NIT413.pdf`) but the Archive also resets connections from here. None of the four figures or the "Nirbhaya Project" sentence could be confirmed. If you can download the file, put it in `docs/2/` and I will read it.
+- **Kolkata Police NIT-413.** Now obtained (your upload, 10 Dec 2026); see section 2e below. Earlier note: kolkatapolice.gov.in resets every connection from this machine. A copy exists on the Internet Archive (`web.archive.org/web/20260808215739/https://kolkatapolice.gov.in/wp-content/uploads/2025/10/NIT413.pdf`) but the Archive also resets connections from here. None of the four figures or the "Nirbhaya Project" sentence could be confirmed. If you can download the file, put it in `docs/2/` and I will read it.
 
 ## Task 3. NFSU bid files — DONE (three files read in full)
 
@@ -648,7 +667,7 @@ Each item below has a document in this repo. None of it appears in either IFF ar
 | 9 | Nirbhaya-funded forensic scheme figures: ₹252.793 cr appraised / ₹245.29 cr approved / ₹186.96 cr released (RS U1909, 11.12.2024); later answers 185.59 and 184.80; CCPWC ₹180.49 cr | `docs/1/RS_266_U1909.pdf`, `docs/1/nirbhaya/` | No |
 | 10 | 37 court orders (2020–2026) naming UFED/Cellebrite (XRY 2, Oxygen 3), with agency, offence, tool version; 3 NIA orders in one Calcutta HC appeal | `docs/4/orders.csv`, `docs/4/orders.md` | No |
 | 11 | Hyderabad Safe City tender: UFED 4PC ×5, Oxygen ×5, MOBILedit ×2, XRY ×1 | `docs/2/Hyderabad-police-tender.pdf` | No |
-| 12 | Kolkata Police NIT-413 with its "Nirbhaya Project" line (in your other chat) | not in repo | No (Kolkata not mentioned) |
+| 12 | Kolkata Police NIT-413 (16.10.2025): MSAB XRY Pro ₹1,94,70,000, Magnet Axiom Cyber ₹56,05,000, Oxygen ₹23,30,500 in a tender described as "under "Nirbhaya Project"" | `docs/2/Kolkata_NIT413.pdf` pp.3, 12 | No (Kolkata not mentioned) |
 | 13 | Articles A and B material: Parliament answers on Israeli defence contracts (e.g. RS U191, 2018: 9 contracts, ₹6,498.69 cr; RS U2252, 2019: 18 of 93); BEL–IAI joint venture (BEL 40%, IAI 60%, ₹164 lakh, for MRSAM); BEL's "no material financial impact" note on Israeli contracts; HAL report never naming Israel | `docs/1/`, `docs/2/BEL_AR_2024-25.pdf`, `docs/2/HAL_AR_2024-25.pdf` | No (IFF does not cover defence trade) |
 
 Usable but **already published by IFF**, so cite IFF or the document with credit: the NIA bid, Shah's waiver and the ₹4,97,99,515 award; the 20 Jan 2026 letter; blank certificate lines; the 7 Jan 2026 letter (422 items); the Oct 2026 NFSU bid's wrong date; the Crime Branch, Rohini, SFIO, Kerala, Himachal, Karnataka and DMA purchases; the lapsed-Oct-2025 remark.

@@ -340,8 +340,8 @@ What the report does **not** contain: the words Israel, Israeli, Elbit, IAI, Elt
 | MSAB (MATCHES) | "16 MSABXRY Pro 1 No. 1,94,70,000.00 Bidder to specify" | 12 |
 | Oxygen (MATCHES) | "17 Oxygen Forensics Detective 1 No. 23,30,500.00 Bidder to specify" | 12 |
 | Selection | "Note : Item-wise selection will be done." | 12 |
-| XRY features (spec) | "The MSABXRY Pro should be able to Unlock Samsung Secure startup using brute-force for Qualcomm."; "should identify, extract and decrypt Huawei Private Space." | spec pages |
-| Funding wording | The only reference to money's source: "reserves the right to revise the quantity … as per requirement and/or availability of fund". No budget head, scheme or ministry is named. | 9 (cl. 7) |
+| XRY features (spec) | "The MSABXRY Pro should be able to Unlock Samsung Secure startup using brute-force for Qualcomm."; "should identify, extract and decrypt Huawei Private Space." | 20 |
+| Funding wording | The only reference to money's source: "reserves the right to revise the quantity … as per requirement and/or availability of fund". No budget head, scheme or ministry is named. | 10 (cl. 7) |
 
 - The same "Nirbhaya Project" sentence is repeated in Annexure I (bidder's declaration, "for the use of Kolkata Police") and in the Security Deposit bank-guarantee form.
 - My arithmetic: the 18 BoM lines add to 5,68,22,095, the printed total. The three phone-extraction software lines add to 2,74,05,500, about 48% of the estimate. The rest is cameras, lenses, body-worn cameras, a drone ("Aerial imaging device"), forensic workstations and IKENA video software.

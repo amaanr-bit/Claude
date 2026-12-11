@@ -738,6 +738,22 @@ Files: `docs/mirror/` (results of every search page as served, in `search_pages.
   - GEM/2026/B/8240455, 05.11.2026, Home Department Chhattisgarh / State Forensic Science Laboratory, Directorate Raipur: "MSAB XRY Pro" (EMD 82000.00).
 - Already known (yours or IFF's): Navy Cellebrite Inseyets 7657702 (estimate 17788500.00, EMD 355770.00) and 7953310; Himachal Directorate of Forensic Science Cellebrite Inseyets 7971176 (EMD 500000.00); Rohini 8069531 (EMD 1378000.00); Chhattisgarh SFSL 8208078.
 
+### R5. Mirror check of the other session's leads (11 Dec 2026)
+Pages fetched 11.12.2026 and saved in `docs/mirror/detail/`; rows added to `forensic_bids.csv`. Values as the mirror gives them; nothing here is confirmed on GeM.
+
+| Bid | Title (mirror "category_name") | Buyer as shown | Qty | Estimate | EMD | Start → end | Mirror page |
+|---|---|---|---|---|---|---|---|
+| GEM/2026/B/8066220 | "Oxygen Forensic Detective (Advanced Digital Forensic Analysis Tool)" | Home Department Delhi; office "Rohini" | 2 | blank | 168000.00 | 25.09.2026 → 13.10.2026 | tenders/9927030 |
+| GEM/2026/B/8065866 | "Renewal of Oxygen Forensic Detective Licenses" | Home Department Delhi; office "Rohini" | 4 | blank | 282000.00 | 25.09.2026 → 10.10.2026 | tenders/9926625 |
+| GEM/2026/B/7890943 | "Renewal of Digital Collector" | Ministry of Defence / Department of Military Affairs / Indian Army; page shows "SOUTH WEST DELHI"; RA "GEM/2026/R/732366" | 1 | blank | blank | 14.08.2026 → 04.09.2026 | tenders/9725419 |
+| GEM/2026/B/7645190 | "Software for Forensic lab Make and Model Oxygen Forensics Detective" | Ministry of Defence / Department of Military Affairs / Indian Army | 1 | blank | 74850.00 | 24.06.2026 → 04.07.2026 | tenders/9446868 |
+
+- The two Oxygen bids and 8069531 (MSAB XRY Pro, EMD 1378000.00) were all posted by Home Department Delhi with office "Rohini" between 25 and 28 Sep 2026. "Digital Collector" is a Cellebrite product name (as in the SFIO contract, Task 2/IFF section); the bid title does not name Cellebrite.
+- Search note: "Oxygen Forensic" avoids the medical-oxygen results that swamped the "Oxygen" search in R4.
+- **Maharashtra (correction to my chat reply, not to this file):** the "₹2.23 crore and ₹2.20 crore" are the mirror's estimate fields for GEM/2026/B/7955045 ("estimated_value": "22300000.00", EMD 223000.00) and GEM/2026/B/7955327 ("22000000.00", EMD 220000.00), both "Mobile Device Forensic Extraction Software", 24.08.2026. They are not GEM/2026/B/8189387. That bid ("Advance Mobile Forensic Tool for Android", Directorate of Forensic Science Laboratories Maharashtra, office Mumbai, 06.11.2026 → 23.11.2026) shows no estimate and EMD 220000.00. Same EMD as 7955327; whether it is a re-tender is not stated.
+- **Tamil Nadu:** GEM/2026/B/8054165 and 8054579 match on every field the mirror holds (Tamil Nadu Police, "Dgp Office", quantity 22, EMD 370000.00, ePBG 5.00, end 01.10.2026, "Total value wise evaluation"); posted six minutes apart on 21.09.2026. A duplicate is likely, but the mirror does not show whether either was cancelled. If one is a duplicate, the 20-bid total falls from 105 to 83 licences (my arithmetic).
+- Cognyte, Verint, Corsight: the other session reports "0 of 0 tenders" for each on 08.12.2026. Not re-run here.
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |

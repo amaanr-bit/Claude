@@ -795,6 +795,26 @@ Full table: `docs/1/postaward/answers.md`; 39 answer PDFs in `docs/1/postaward/`
 - **NFSU annual reports and accounts laid in Lok Sabha** (papers-laid lists, `docs/1/postaward/search/`): 2021-22 laid 01.08.2023; 2022-23 laid 30.07.2024 ("alongwith Audited Accounts"); 2023-24 laid 10.12.2024; **2024-25 report laid 10.03.2026 with a "Statement … showing reasons for delay", accounts laid 24.03.2026.** My note: the 2024-25 accounts cover the year of the 15 Oct 2024 waiver; their fixed-asset or software schedule may show the purchases. The laid papers are held by the Parliament Library (not obtained).
 - Limits: the search covers subject lines (LS) or title and question text (RS) only, not answer text; no questions are indexed after 12–13.08.2026; papers-laid list for 17th LS session XV failed (server error).
 
+### R8. Money trail and vendors (11 Dec 2026)
+Full write-up: `docs/money/money.md` (sources in `docs/money/budget/`, `cag/`, `msab/`, `vendors/`). Quotes marked ✓ re-checked here.
+
+| Fact | Exact quote / row as printed | File, page |
+|---|---|---|
+| **Safe City is paid from the Nirbhaya Fund** ✓ | "30. Scheme for Safety of Women ( Safe City projects) 30.01 Safe City Projects 78.61 … 215.34 … 133.35 … 125.00 … 30.02 Met From Nirbhaya Fund -85.32 … -215.34 … -133.35 … -125.00" (columns: Actual 2024-25, BE 2025-26, RE 2025-26, BE 2026-27) | `budget/2026-27_sbe51.pdf`, Notes on Demands for Grants 2026-27, Demand 51 (MHA), printed p.178 |
+| Forensic modernisation sits under "Schemes for Safety of Women" ✓ | "15. Schemes for Safety of Women 15.01 Nirbhaya Fund Transfer …"; "15.08 Modernisation of Forensic Capacitites 148.55 … 500.00 … 350.00 … 500.00"; "Total- Schemes for Safety of Women … 960.12 … 649.00 … 889.05" | same, printed p.177 |
+| No "Met From Nirbhaya Fund" deduction appears against the forensic line (my reading of p.177–178; the only such line is Safe City) | — | same |
+| Unspent forensic money (CAG) | Modernisation of Forensic Capacities, 2024-25: "700.00 148.55 551.45 78.78" (provision, spent, unspent, % unspent) | `cag/Union_Accounts_2024-25_Report6of2026.pdf` p.105 (agent's quote; not re-checked) |
+| Nirbhaya money for forensic equipment (Rajasthan) ✓ | the State "stated that equipment required for DNA test were procured under Police Modernisation Scheme and Nirbhaya Fund Yojana" | `cag/Rajasthan_CrimeAgainstWomen_Report4of2022.pdf` p.50 |
+| West Bengal police modernisation (CAG 2015) ✓ | "Costly equipment purchased under Mega City Policing either could not be commissioned as targeted or remained non-functional." | `cag/WB_GSS_Report2of2015.pdf` |
+| MSAB: India growth ✓ | "Growth in the Indian market has increased by more than 50% thanks to successful deliveries to the country's law enforcement agencies." | `msab/MSAB_AnnualReport_2024.pdf` p.20 |
+| MSAB: major India order ✓ | "…driven in particular by a major order in India, and XRY Pro quickly established itself…" | `msab/MSAB_AnnualReport_2025.pdf` p.37 |
+| MSAB: Indian customer quote ✓ (eye) | "Other tools couldn't extract data from feature phones, which XRY does with ease. I remember that quite a few of these were seized from terrorists during an operation. Only XRY was able to help us in that situation. – Law enforcement agency in India" | `msab/MSAB_AnnualReport_2025.pdf` p.24 |
+| **Oxygen Forensics domain seized** ✓ (eye) | Page served by oxygenforensics.com on 11.12.2026: "THIS DOMAIN HAS BEEN SEIZED … by the Bureau of Industry and Security pursuant to 18 U.S.C. § 981(a)(1)(A), a(1)(C) and (b), 982(b)(1), and 21 U.S.C. § 853(f), in accordance with a warrant issued by the United States District Court for the Central District of California." | `vendors/oxygenforensics_com_response_2026-12-11.png` |
+
+- **Oxygen case (secondary sources only, not yet checked against the DOJ release):** CNBC, 25.09.2026, "Virginia tech firm's CEO, Russian national charged with hiding firm's Russian ties from U.S. government" (https://www.cnbc.com/2026/09/25/tech-ceo-russian-national-charged-with-hiding-firms-russian-ties.html). Search summaries of this and other reports say a warrant of 19 Sep 2026 led to the seizure of bank accounts and about 57 domains on 20 Sep 2026, and that the CEO and a Russian co-defendant were charged. **Get the DOJ/BIS press release and charging document before using.**
+- My note, dates only: FSL Rohini's Oxygen bids GEM/2026/B/8066220 and 8065866 were posted 25.09.2026 (R5), five days after the reported seizure date; the Army's Oxygen bid 7645190 (June 2026) and Kolkata NIT-413's Oxygen line (Oct 2025) predate it; NFSU's 15 Oct 2024 list includes "Oxygen Forensics 32 Lacs".
+- Cellebrite customer stories name Maharashtra (district cyber labs), Tripura SFSL and Kerala Police forensic lab (`vendors/`); no prices or tender numbers.
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |

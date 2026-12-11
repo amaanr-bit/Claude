@@ -1,0 +1,179 @@
+https://wbtenders.gov.in/nggepnic_home_service/home/get-tender-summary-list
+{
+  "tenderDetailListDTO" : {
+    "id" : "9BX4JT1-vr1y-Z7-Tp_Jfg",
+    "tenderId" : "2025_KP_928259_1",
+    "tenderRefNo" : "WBKP/CP/NIT-413/UPGRADATION CYBER LAB/TEN,  Dated 16.10.2025",
+    "tenderTitle" : "WBKP/CP/NIT-413/UPGRADATION CYBER LAB/TEN, Dated 16.10.2025",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "3W5u_8emZIg-OEQr5pwkVw",
+    "tenderStage" : "Bid_Opened_2",
+    "formOfContract" : "Item Wise",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Published",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : "Completed"
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "3Ie8mruIoNSh3tf1ly3Ucw",
+      "bidderNumber" : 7537153,
+      "bidderName" : "4N6 Care Technologies Private Limited",
+      "bidStatus" : "Rejected-Technical",
+      "bidReason" : "Rejected",
+      "bidSubmittedDate" : "03-Dec-2025 06:11 PM",
+      "bidUpdatedDate" : "09-Jan-2026 11:55 AM",
+      "firstString" : "03-Dec-2025 06:11 PM",
+      "secondString" : "09-Jan-2026 11:55 AM"
+    }, {
+      "sno" : 2,
+      "id" : "po6Zw66aNCCYtjYZ6KjiHg",
+      "bidderNumber" : 7314723,
+      "bidderName" : "Cyint Technologies",
+      "bidStatus" : "Rejected-Technical",
+      "bidReason" : "Rejected",
+      "bidSubmittedDate" : "03-Dec-2025 05:54 PM",
+      "bidUpdatedDate" : "09-Jan-2026 11:55 AM",
+      "firstString" : "03-Dec-2025 05:54 PM",
+      "secondString" : "09-Jan-2026 11:55 AM"
+    }, {
+      "sno" : 3,
+      "id" : "N9cXJEKkkkYuzzViuQiw8w",
+      "bidderNumber" : 7519363,
+      "bidderName" : "Krypton Systems",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "01-Dec-2025 05:59 PM",
+      "bidUpdatedDate" : "09-Jan-2026 01:09 PM",
+      "firstString" : "01-Dec-2025 05:59 PM",
+      "secondString" : "09-Jan-2026 01:09 PM"
+    }, {
+      "sno" : 4,
+      "id" : "c1GIx-q430sawcNqeGniXA",
+      "bidderNumber" : 7361035,
+      "bidderName" : "K.S.ENTERPRISE",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "13-Nov-2025 06:30 PM",
+      "bidUpdatedDate" : "09-Jan-2026 01:09 PM",
+      "firstString" : "13-Nov-2025 06:30 PM",
+      "secondString" : "09-Jan-2026 01:09 PM"
+    }, {
+      "sno" : 5,
+      "id" : "L0v0VmQn-ABlYCOtTN2NvQ",
+      "bidderNumber" : 7466485,
+      "bidderName" : "PASCAL COMPUTERS PRIVATE LIMITED",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "25-Nov-2025 04:48 PM",
+      "bidUpdatedDate" : "09-Jan-2026 01:09 PM",
+      "firstString" : "25-Nov-2025 04:48 PM",
+      "secondString" : "09-Jan-2026 01:09 PM"
+    }, {
+      "sno" : 6,
+      "id" : "sxAEz-Ka0ldex4TrMnyxnQ",
+      "bidderNumber" : 7308648,
+      "bidderName" : "Pelorus Technologies Private Limited",
+      "bidStatus" : "Rejected-Technical",
+      "bidReason" : "Rejected",
+      "bidSubmittedDate" : "04-Dec-2025 02:20 PM",
+      "bidUpdatedDate" : "09-Jan-2026 11:55 AM",
+      "firstString" : "04-Dec-2025 02:20 PM",
+      "secondString" : "09-Jan-2026 11:55 AM"
+    }, {
+      "sno" : 7,
+      "id" : "mYR-xeZPK8qcPYu9SkkE9A",
+      "bidderNumber" : 7506407,
+      "bidderName" : "TIHOTS",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "02-Dec-2025 08:30 AM",
+      "bidUpdatedDate" : "09-Jan-2026 01:09 PM",
+      "firstString" : "02-Dec-2025 08:30 AM",
+      "secondString" : "09-Jan-2026 01:09 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "RABINDRANATH MISTRI",
+      "summary" : "TECHNICAL BIDS OF WBKP/CP/NIT-413/UPGRADATION CYBER LAB/TEN, Dated 16.10.2025 HAVE BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_2164242.pdf",
+      "updatedDate" : "09-Dec-2025 12:18 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "09-Dec-2025 12:18 PM",
+      "signedBy" : "RABINDRANATH MISTRI"
+    },
+    "technicalEvalSummary" : {
+      "committeeAdd" : "Jt.. CP (TP) Kolkata     DC Cyber DD- in the rank of Jt. CP    OC SW DD    OC Cyber Forensic Lab Cyber Crime Branch      Insp. Tanmoy Maiti STF",
+      "bidOpeningDate" : "09-Jan-2026 12:30 PM",
+      "fileName" : "techsummary_2164242.pdf",
+      "fileSize" : 4215.34,
+      "uploadedBy" : "RABINDRANATH MISTRI",
+      "uploadedDate" : "09-Jan-2026 11:55 AM",
+      "evaluationType" : "Technical",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "Addl. CP (II) Kolkata",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "09-Jan-2026 11:55 AM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "technicalChairpersonType" : "Internal",
+      "technicalCommitteeMember" : "Addl. CP (II) Kolkata",
+      "technicalCommitteeAddress" : "Jt.. CP (TP) Kolkata     DC Cyber DD- in the rank of Jt. CP    OC SW DD    OC Cyber Forensic Lab Cyber Crime Branch      Insp. Tanmoy Maiti STF",
+      "technicalUploadedFileName" : "techsummary_2164242.pdf",
+      "technicalUploadedDate" : "09-Jan-2026 11:55 AM",
+      "financialBidOpeningDate" : "09-Jan-2026 12:30 PM",
+      "technicalUploadedFileSize" : "4215.34",
+      "technicalTodaysDate" : "11-Dec-2026 07:57 PM",
+      "technicalUploadedBy" : "RABINDRANATH MISTRI"
+    },
+    "financialOpeningSummary" : {
+      "opener" : "Hardeep Singh Jagpal",
+      "summary" : "FINANCIAL BIDS OF WBKP/CP/NIT-413/UPGRADATION CYBER LAB/TEN, Dated 16.10.2025 HAVE BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Finance",
+      "summaryDoc" : "finance_2164242.pdf",
+      "updatedDate" : "09-Jan-2026 01:09 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "viewBoq" : true,
+      "viewQCBSBoq" : false,
+      "signedDate" : "09-Jan-2026 01:09 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL",
+      "showTenderConclude" : false,
+      "showFixedTender" : false,
+      "concludeReason" : "NA",
+      "boqFileName" : "boqcomparativechart.xlsx",
+      "boqDocCode" : "NulNAaY1T_uRn2iRIjer9Q",
+      "fixedTender" : "No"
+    },
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : null,
+    "showBidList" : true
+  }
+}

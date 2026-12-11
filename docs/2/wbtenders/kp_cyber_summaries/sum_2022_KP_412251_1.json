@@ -1,0 +1,91 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "bp9ExUZH_79fnCAw8c2wbg",
+    "tenderId" : "2022_KP_412251_1",
+    "tenderRefNo" : "WBKP/CP/NIT- 94/AC MACHINE/CYBER PS/DD/TEN",
+    "tenderTitle" : "WBKP/CP/NIT- 94/AC MACHINE/CYBER PS/DD/TEN, DATED-22.09.2022.",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "7yRZ3pFnoXC4XjSoNye4CQ",
+    "tenderStage" : "To_be_Opened",
+    "formOfContract" : "Percentage",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Cancelled",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : null
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ {
+      "objectOne" : "Tender Cancelled corrigendum document - ",
+      "objectTwo" : {
+        "workItemArcId" : "5SPAa23YMwWngRXq7peJ-A",
+        "tendertitle" : "CANCELLATION OF TENDER",
+        "description" : "CANCELLATION OF TENDER",
+        "path" : "3.pdf",
+        "docsize" : 29.97,
+        "corrigendumType" : "Cancellation of Tender",
+        "corrReason" : "Minimum Bids Not Received",
+        "publishedDate" : 1668152884982,
+        "signingCertId" : 277459,
+        "signedBy" : "SOUMYENDRA KUMAR SEN",
+        "signedDate" : "11-Nov-2022 01:16 PM",
+        "workitemId" : "5SPAa23YMwWngRXq7peJ-A",
+        "fileName" : "3.pdf",
+        "docCode" : "W6nD9ub8h8lEZ550L1gOKQ"
+      }
+    } ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : false,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : null,
+    "tenderCancellationMsg" : [ {
+      "id" : null,
+      "stringValue" : "This tender has been Cancelled before technical bid opening summary"
+    } ],
+    "technicalOpeningSummary" : null,
+    "technicalEvalSummary" : null,
+    "financialOpeningSummary" : null,
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : [ {
+      "id" : "K7Kbq_yMhnrJi7tbqphlEg",
+      "workitemArcId" : "5SPAa23YMwWngRXq7peJ-A",
+      "corrigendumTitle" : "CANCELLATION OF TENDER",
+      "corrigendumDescription" : "CANCELLATION OF TENDER",
+      "corrfileName" : "3.pdf",
+      "docSize" : 29.97,
+      "signingCertId" : 277459,
+      "currencyName" : "Cancellation of Tender",
+      "description" : "Minimum Bids Not Received",
+      "sno" : 1,
+      "pubDate" : "11-Nov-2022 01:18 PM",
+      "docCode" : "W6nD9ub8h8lEZ550L1gOKQ",
+      "signedDate" : "11-Nov-2022 01:16 PM",
+      "signedBy" : "SOUMYENDRA KUMAR SEN"
+    } ],
+    "showBidList" : null
+  }
+}

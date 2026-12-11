@@ -1,0 +1,135 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "BRtA27__nFL5k9UMJxdb1g",
+    "tenderId" : "2023_KP_557266_1",
+    "tenderRefNo" : "WBKP/CP/NIT- 157/Repairing of FRED /Cyber PS/TEN",
+    "tenderTitle" : "WBKP/CP/NIT- 157/Repairing of FRED /Cyber PS/TEN, Dated. 11.08.2023",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "E4a3Jtj-AiRrYj706W69pQ",
+    "tenderStage" : "Bid_Opened_2",
+    "formOfContract" : "Item Rate",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Published",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : "Completed"
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "JrLHxkga2IeznTHf9sXRAg",
+      "bidderNumber" : 3953220,
+      "bidderName" : "Cyint Technologies",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "25-Aug-2023 12:16 PM",
+      "bidUpdatedDate" : "13-Oct-2023 01:12 PM",
+      "firstString" : "25-Aug-2023 12:16 PM",
+      "secondString" : "13-Oct-2023 01:12 PM"
+    }, {
+      "sno" : 2,
+      "id" : "i4IrISOy8oakDleOP5anvQ",
+      "bidderNumber" : 3943101,
+      "bidderName" : "Krypton Systems",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "25-Aug-2023 11:24 AM",
+      "bidUpdatedDate" : "13-Oct-2023 01:12 PM",
+      "firstString" : "25-Aug-2023 11:24 AM",
+      "secondString" : "13-Oct-2023 01:12 PM"
+    }, {
+      "sno" : 3,
+      "id" : "uA1n8HWVupizcmHrXPCQfw",
+      "bidderNumber" : 3954559,
+      "bidderName" : "TIHOTS",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "24-Aug-2023 05:10 PM",
+      "bidUpdatedDate" : "13-Oct-2023 01:12 PM",
+      "firstString" : "24-Aug-2023 05:10 PM",
+      "secondString" : "13-Oct-2023 01:12 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "Hardeep Singh Jagpal",
+      "summary" : "TECHNICAL BIDS OF NIT NO. WBKP/CP/NIT- 157/Repairing of FRED /Cyber PS/TEN, Dated. 11.08.2023, HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_1161237.pdf",
+      "updatedDate" : "14-Sep-2023 01:33 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "14-Sep-2023 01:33 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL"
+    },
+    "technicalEvalSummary" : {
+      "committeeAdd" : "AC R AND D CELL KP        AAO E GOV. CELL KPD      OC CYBER PS DD",
+      "bidOpeningDate" : "13-Oct-2023 01:05 PM",
+      "fileName" : "techsummary_1161237.pdf",
+      "fileSize" : 316.45,
+      "uploadedBy" : "RABINDRANATH MISTRI",
+      "uploadedDate" : "13-Oct-2023 01:03 PM",
+      "evaluationType" : "Technical",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "DC CYBER DD KOL",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "13-Oct-2023 01:03 PM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "technicalChairpersonType" : "Internal",
+      "technicalCommitteeMember" : "DC CYBER DD KOL",
+      "technicalCommitteeAddress" : "AC R AND D CELL KP        AAO E GOV. CELL KPD      OC CYBER PS DD",
+      "technicalUploadedFileName" : "techsummary_1161237.pdf",
+      "technicalUploadedDate" : "13-Oct-2023 01:03 PM",
+      "financialBidOpeningDate" : "13-Oct-2023 01:05 PM",
+      "technicalUploadedFileSize" : "316.45",
+      "technicalTodaysDate" : "11-Dec-2026 08:48 PM",
+      "technicalUploadedBy" : "RABINDRANATH MISTRI"
+    },
+    "financialOpeningSummary" : {
+      "opener" : "RABINDRANATH MISTRI",
+      "summary" : "FINANCIAL BIDS OF NIT NO. WBKP/CP/NIT- 157/Repairing of FRED /Cyber PS/TEN, Dated. 11.08.2023, HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Finance",
+      "summaryDoc" : "finance_1161237.pdf",
+      "updatedDate" : "13-Oct-2023 01:12 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "viewBoq" : true,
+      "viewQCBSBoq" : false,
+      "signedDate" : "13-Oct-2023 01:12 PM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "showTenderConclude" : false,
+      "showFixedTender" : false,
+      "concludeReason" : "NA",
+      "boqFileName" : "boqcomparativechart.xlsx",
+      "boqDocCode" : "NulNAaY1T_uRn2iRIjer9Q",
+      "fixedTender" : "No"
+    },
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : null,
+    "showBidList" : true
+  }
+}

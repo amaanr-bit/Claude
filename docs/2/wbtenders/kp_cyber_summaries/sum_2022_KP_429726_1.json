@@ -1,0 +1,91 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "BvZyZ7Ygb3hP56FPuBfNZA",
+    "tenderId" : "2022_KP_429726_1",
+    "tenderRefNo" : "WBKP/CP/NIT-152/ITEMS FOR CYBER LAB/TEN",
+    "tenderTitle" : "WBKP/CP/NIT-152/ITEMS FOR CYBER LAB/TEN",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "QBW9Tjw9mxcSdNfItMIP0w",
+    "tenderStage" : "To_be_Opened",
+    "formOfContract" : "Item Wise",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Cancelled",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : null
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ {
+      "objectOne" : "Tender Cancelled corrigendum document - ",
+      "objectTwo" : {
+        "workItemArcId" : "rwn8Lr7vH3wSOdF6t1qg9g",
+        "tendertitle" : "Cancellation of Tender",
+        "description" : "Tender is cancelled due to Administrative reason",
+        "path" : "Cancellation.pdf",
+        "docsize" : 40.47,
+        "corrigendumType" : "Cancellation of Tender",
+        "corrReason" : "Due to admistrative reasons/issues",
+        "publishedDate" : 1673257004469,
+        "signingCertId" : 277387,
+        "signedBy" : "RABINDRANATH MISTRI",
+        "signedDate" : "09-Jan-2023 03:02 PM",
+        "workitemId" : "rwn8Lr7vH3wSOdF6t1qg9g",
+        "fileName" : "Cancellation.pdf",
+        "docCode" : "W6nD9ub8h8lEZ550L1gOKQ"
+      }
+    } ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : false,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : null,
+    "tenderCancellationMsg" : [ {
+      "id" : null,
+      "stringValue" : "This tender has been Cancelled before technical bid opening summary"
+    } ],
+    "technicalOpeningSummary" : null,
+    "technicalEvalSummary" : null,
+    "financialOpeningSummary" : null,
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : [ {
+      "id" : "lIbgezwoh0laM_sbyvH9aQ",
+      "workitemArcId" : "rwn8Lr7vH3wSOdF6t1qg9g",
+      "corrigendumTitle" : "Cancellation of Tender",
+      "corrigendumDescription" : "Tender is cancelled due to Administrative reason",
+      "corrfileName" : "Cancellation.pdf",
+      "docSize" : 40.47,
+      "signingCertId" : 277387,
+      "currencyName" : "Cancellation of Tender",
+      "description" : "Due to admistrative reasons/issues",
+      "sno" : 1,
+      "pubDate" : "09-Jan-2023 03:06 PM",
+      "docCode" : "W6nD9ub8h8lEZ550L1gOKQ",
+      "signedDate" : "09-Jan-2023 03:02 PM",
+      "signedBy" : "RABINDRANATH MISTRI"
+    } ],
+    "showBidList" : null
+  }
+}

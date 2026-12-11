@@ -1,0 +1,201 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "PzMDcJmZiLEUg2mK2q5Bxw",
+    "tenderId" : "2022_KP_421760_1",
+    "tenderRefNo" : "WBKP/CP/NIT- 129/AC MACHINE/CYBER PS/DD/RE/TEN",
+    "tenderTitle" : "WBKP/CP/NIT- 129/AC MACHINE/CYBER PS/DD/RE/TEN, DATED- 10.11.2022.",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "XiuuL_sCALT5wP1akzkVOA",
+    "tenderStage" : "AOC",
+    "formOfContract" : "Turn-key",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Expired",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : "Completed"
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : "Completed"
+    } ],
+    "process_3" : [ ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "IC2dseNdROxNYZ7XWXH_vg",
+      "bidderNumber" : 2903372,
+      "bidderName" : "Lokenath Enterprise",
+      "bidStatus" : "Rejected-Finance",
+      "bidReason" : "Rejected",
+      "bidSubmittedDate" : "21-Nov-2022 10:14 AM",
+      "bidUpdatedDate" : "17-Feb-2023 11:57 AM",
+      "firstString" : "21-Nov-2022 10:14 AM",
+      "secondString" : "17-Feb-2023 11:57 AM"
+    }, {
+      "sno" : 2,
+      "id" : "ZcEw3jOhg3zOHPQJdqC13Q",
+      "bidderNumber" : 2948222,
+      "bidderName" : "M/s Systech",
+      "bidStatus" : "Accepted-AOC",
+      "bidReason" : "Accepted",
+      "bidSubmittedDate" : "07-Dec-2022 09:21 PM",
+      "bidUpdatedDate" : "17-Feb-2023 12:01 PM",
+      "firstString" : "07-Dec-2022 09:21 PM",
+      "secondString" : "17-Feb-2023 12:01 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "SOUMYENDRA KUMAR SEN",
+      "summary" : "TECHNICAL BIDS OF WBKP/CP/NIT- 129/AC MACHINE/CYBER PS/DD/RE/TEN, DATED- 10.11.2022 HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_832496.pdf",
+      "updatedDate" : "12-Dec-2022 04:48 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "12-Dec-2022 04:48 PM",
+      "signedBy" : "SOUMYENDRA KUMAR SEN"
+    },
+    "technicalEvalSummary" : {
+      "committeeAdd" : "AC I HQF          TREASURER BLDG SEC      OC BLDG LALBAZAR",
+      "bidOpeningDate" : "13-Jan-2023 03:00 PM",
+      "fileName" : "techsummary_832496.pdf",
+      "fileSize" : 91.12,
+      "uploadedBy" : "NASIM AKHTER",
+      "uploadedDate" : "13-Jan-2023 12:27 PM",
+      "evaluationType" : "Technical",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "DC CYBER PS",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "13-Jan-2023 12:27 PM",
+      "signedBy" : "NASIM AKHTER",
+      "technicalChairpersonType" : "Internal",
+      "technicalCommitteeMember" : "DC CYBER PS",
+      "technicalCommitteeAddress" : "AC I HQF          TREASURER BLDG SEC      OC BLDG LALBAZAR",
+      "technicalUploadedFileName" : "techsummary_832496.pdf",
+      "technicalUploadedDate" : "13-Jan-2023 12:27 PM",
+      "financialBidOpeningDate" : "13-Jan-2023 03:00 PM",
+      "technicalUploadedFileSize" : "91.12",
+      "technicalTodaysDate" : "11-Dec-2026 08:49 PM",
+      "technicalUploadedBy" : "NASIM AKHTER"
+    },
+    "financialOpeningSummary" : {
+      "opener" : "RABINDRANATH MISTRI",
+      "summary" : "FINANCIAL BIDS OF WBKP/CP/NIT- 129/AC MACHINE/CYBER PS/DD/RE/TEN, DATED- 10.11.2022 HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Finance",
+      "summaryDoc" : "finance_832496.pdf",
+      "updatedDate" : "13-Jan-2023 03:51 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "viewBoq" : true,
+      "viewQCBSBoq" : false,
+      "signedDate" : "13-Jan-2023 03:51 PM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "showTenderConclude" : false,
+      "showFixedTender" : false,
+      "concludeReason" : "NA",
+      "boqFileName" : "boqcomparativechart.xlsx",
+      "boqDocCode" : "NulNAaY1T_uRn2iRIjer9Q",
+      "fixedTender" : "No"
+    },
+    "finEvalBidsList" : [ {
+      "id" : "IC2dseNdROxNYZ7XWXH_vg",
+      "bidNumber" : 2903372,
+      "bidRank" : "L2",
+      "tendererName" : "Lokenath Enterprise",
+      "placeDate" : "21-Nov-2022 10:14 AM",
+      "status" : "Rejected-Finance",
+      "evalStatus" : 2,
+      "opener" : "NASIM AKHTER",
+      "bidder" : "Lokenath Enterprise",
+      "openedDate" : "17-Feb-2023 11:57 AM",
+      "withdraw" : 0,
+      "sno" : 1,
+      "techReason" : "Rejected",
+      "finReason" : "Rejected",
+      "evaluatorValue" : "1,12,560.71"
+    }, {
+      "id" : "ZcEw3jOhg3zOHPQJdqC13Q",
+      "bidNumber" : 2948222,
+      "bidRank" : "L1",
+      "tendererName" : "M/s Systech",
+      "placeDate" : "07-Dec-2022 09:21 PM",
+      "status" : "Accepted-AOC",
+      "evalStatus" : 1,
+      "opener" : "NASIM AKHTER",
+      "bidder" : "M/s Systech",
+      "openedDate" : "17-Feb-2023 11:57 AM",
+      "withdraw" : 0,
+      "sno" : 2,
+      "techReason" : "Accepted",
+      "finReason" : "Accepted",
+      "evaluatorValue" : "99,737.34"
+    } ],
+    "financialEvalSummary" : {
+      "committeeAdd" : "AC I HQF    AAO(G)   OC BUILDING",
+      "fileName" : "finsummary_832496.pdf",
+      "fileSize" : 69.3,
+      "uploadedBy" : "NASIM AKHTER",
+      "uploadedDate" : "17-Feb-2023 11:57 AM",
+      "evaluationType" : "Financial",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "DC CYBER",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "17-Feb-2023 11:57 AM",
+      "signedBy" : "NASIM AKHTER",
+      "financeChairpersonType" : "Internal",
+      "financeCommitteeMember" : "DC CYBER",
+      "financeCommitteeAddress" : "AC I HQF    AAO(G)   OC BUILDING",
+      "financeUploadedFileName" : "finsummary_832496.pdf",
+      "financeUploadedDate" : "17-Feb-2023 11:57 AM",
+      "financeUploadedBy" : "NASIM AKHTER",
+      "financeUploadedFileSize" : "69.30",
+      "financeTodaysDate" : "11-Dec-2026 08:49 PM"
+    },
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : {
+      "contractDate" : "17-Feb-2023",
+      "contractValue" : "99,737",
+      "currencyName" : "INR",
+      "description" : "This is the final rate of this tender.",
+      "fileName" : "ss.pdf",
+      "fileSize" : "159",
+      "completionPeriod" : 30,
+      "tendererName" : "NASIM AKHTER",
+      "uploadedDate" : 1676615484727,
+      "docCode" : "Z0PjGSmi5r4pI_e7Nr6H-A",
+      "signedDate" : "17-Feb-2023 12:01 PM",
+      "signedBy" : "NASIM AKHTER",
+      "letterOfAward" : "Manual"
+    },
+    "aocBidsList" : [ {
+      "bidNumber" : 2948222,
+      "contractValue" : "99,737",
+      "currencyName" : "INR",
+      "tendererName" : "M/s Systech",
+      "sno" : 1
+    } ],
+    "corrDetailsList" : null,
+    "showBidList" : true
+  }
+}

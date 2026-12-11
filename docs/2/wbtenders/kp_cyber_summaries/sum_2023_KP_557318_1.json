@@ -1,0 +1,135 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "k2vnHCBxoMJPoDYLyHJzdw",
+    "tenderId" : "2023_KP_557318_1",
+    "tenderRefNo" : "WBKP/CP/NIT- 155/Renewing of Licence /Cyber PS/TEN",
+    "tenderTitle" : "WBKP/CP/NIT- 155/Renewing of Licence /Cyber PS/TEN, Dated. 11.08.2023",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "CI__XjTwYmZgDHH9zYZ7wg",
+    "tenderStage" : "Bid_Opened_2",
+    "formOfContract" : "Turn-key",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Published",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : "Completed"
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "BFrD8UpfKBDST-z7M2AM8w",
+      "bidderNumber" : 3974063,
+      "bidderName" : "Cyint Technologies",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "04-Sep-2023 01:22 PM",
+      "bidUpdatedDate" : "27-Dec-2023 12:51 PM",
+      "firstString" : "04-Sep-2023 01:22 PM",
+      "secondString" : "27-Dec-2023 12:51 PM"
+    }, {
+      "sno" : 2,
+      "id" : "JaDYSUt49jqBqdPqj2lw2Q",
+      "bidderNumber" : 3973626,
+      "bidderName" : "Krypton Systems",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "02-Sep-2023 01:20 PM",
+      "bidUpdatedDate" : "27-Dec-2023 12:51 PM",
+      "firstString" : "02-Sep-2023 01:20 PM",
+      "secondString" : "27-Dec-2023 12:51 PM"
+    }, {
+      "sno" : 3,
+      "id" : "nWrAIzkUXe477W114CEdMw",
+      "bidderNumber" : 3976697,
+      "bidderName" : "Pyramid Cyber Security & Forensics Pvt Ltd",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "04-Sep-2023 01:38 PM",
+      "bidUpdatedDate" : "27-Dec-2023 12:51 PM",
+      "firstString" : "04-Sep-2023 01:38 PM",
+      "secondString" : "27-Dec-2023 12:51 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "Hardeep Singh Jagpal",
+      "summary" : "TECHNICAL BIDS OF NIT NO. WBKP/CP/NIT- 155/Renewing of Licence /Cyber PS/TEN, Dated. 11.08.2023, HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_1161348.pdf",
+      "updatedDate" : "14-Sep-2023 01:24 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "14-Sep-2023 01:24 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL"
+    },
+    "technicalEvalSummary" : {
+      "committeeAdd" : "AC R AND D CELL KP     OC CYBER PS KP     AAO E GOV CELL KPD",
+      "bidOpeningDate" : "27-Dec-2023 11:55 AM",
+      "fileName" : "techsummary_1161348.pdf",
+      "fileSize" : 290.84,
+      "uploadedBy" : "RABINDRANATH MISTRI",
+      "uploadedDate" : "27-Dec-2023 11:54 AM",
+      "evaluationType" : "Technical",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "DC CYBER DD KOLKATA",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "27-Dec-2023 11:54 AM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "technicalChairpersonType" : "Internal",
+      "technicalCommitteeMember" : "DC CYBER DD KOLKATA",
+      "technicalCommitteeAddress" : "AC R AND D CELL KP     OC CYBER PS KP     AAO E GOV CELL KPD",
+      "technicalUploadedFileName" : "techsummary_1161348.pdf",
+      "technicalUploadedDate" : "27-Dec-2023 11:54 AM",
+      "financialBidOpeningDate" : "27-Dec-2023 11:55 AM",
+      "technicalUploadedFileSize" : "290.84",
+      "technicalTodaysDate" : "11-Dec-2026 08:48 PM",
+      "technicalUploadedBy" : "RABINDRANATH MISTRI"
+    },
+    "financialOpeningSummary" : {
+      "opener" : "RABINDRANATH MISTRI",
+      "summary" : "FINANCIAL BIDS OF NIT NO. WBKP/CP/NIT- 155/Renewing of Licence /Cyber PS/TEN, Dated. 11.08.2023, HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Finance",
+      "summaryDoc" : "finance_1161348.pdf",
+      "updatedDate" : "27-Dec-2023 12:51 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "viewBoq" : true,
+      "viewQCBSBoq" : false,
+      "signedDate" : "27-Dec-2023 12:51 PM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "showTenderConclude" : false,
+      "showFixedTender" : false,
+      "concludeReason" : "NA",
+      "boqFileName" : "boqcomparativechart.xlsx",
+      "boqDocCode" : "NulNAaY1T_uRn2iRIjer9Q",
+      "fixedTender" : "No"
+    },
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : null,
+    "showBidList" : true
+  }
+}

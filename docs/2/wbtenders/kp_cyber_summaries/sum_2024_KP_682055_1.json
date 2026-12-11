@@ -1,0 +1,135 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "wxtqUEMaE7tTkt4I_lU7Aw",
+    "tenderId" : "2024_KP_682055_1",
+    "tenderRefNo" : "WBKP/CP/NIT- 66/Renewal Cyber Forensic equipment/Cyber PS/TEN, Dated. 06.03.2024",
+    "tenderTitle" : "WBKP/CP/NIT- 66/Renewal Cyber Forensic equipment/Cyber PS/TEN, Dated. 06.03.2024",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "Aq3CEWq8LX1MuSSoQmO3qA",
+    "tenderStage" : "Bid_Opened_2",
+    "formOfContract" : "Item Wise",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Published",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : "Completed"
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "bFNBpGUYQ8EgZuJ4in4sVA",
+      "bidderNumber" : 5025958,
+      "bidderName" : "Cyint Technologies",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "21-Mar-2024 06:39 PM",
+      "bidUpdatedDate" : "26-Apr-2024 01:30 PM",
+      "firstString" : "21-Mar-2024 06:39 PM",
+      "secondString" : "26-Apr-2024 01:30 PM"
+    }, {
+      "sno" : 2,
+      "id" : "ptlaEgW1MbWRqQkH6MjQUA",
+      "bidderNumber" : 5032065,
+      "bidderName" : "Forensic Care Technologies",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "22-Mar-2024 11:52 AM",
+      "bidUpdatedDate" : "26-Apr-2024 01:30 PM",
+      "firstString" : "22-Mar-2024 11:52 AM",
+      "secondString" : "26-Apr-2024 01:30 PM"
+    }, {
+      "sno" : 3,
+      "id" : "fghHfGVkNh02ubB6WTrMXw",
+      "bidderNumber" : 5001781,
+      "bidderName" : "Krypton Systems",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "21-Mar-2024 05:32 PM",
+      "bidUpdatedDate" : "26-Apr-2024 01:30 PM",
+      "firstString" : "21-Mar-2024 05:32 PM",
+      "secondString" : "26-Apr-2024 01:30 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "Hardeep Singh Jagpal",
+      "summary" : "TECHNICAL BIDS OF WBKP/CP/NIT- 66/RENEWAL CYBER FORENSIC EQUIPMENT/CYBER PS/TEN, DATED. 06.03.2024 HAS BEEN OPENED SUCCESSFULLY.\r\n\r\n",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_1484890.pdf",
+      "updatedDate" : "19-Apr-2024 03:43 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "19-Apr-2024 03:43 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL"
+    },
+    "technicalEvalSummary" : {
+      "committeeAdd" : "DC CYBER DD, AC EOW I, AAO E-GOV. CELL KPD, OC CYBER PS.",
+      "bidOpeningDate" : "26-Apr-2024 01:25 PM",
+      "fileName" : "techsummary_1484890.pdf",
+      "fileSize" : 936.67,
+      "uploadedBy" : "RABINDRANATH MISTRI",
+      "uploadedDate" : "26-Apr-2024 01:21 PM",
+      "evaluationType" : "Technical",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "JT CP CRIME KP",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "26-Apr-2024 01:21 PM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "technicalChairpersonType" : "Internal",
+      "technicalCommitteeMember" : "JT CP CRIME KP",
+      "technicalCommitteeAddress" : "DC CYBER DD, AC EOW I, AAO E-GOV. CELL KPD, OC CYBER PS.",
+      "technicalUploadedFileName" : "techsummary_1484890.pdf",
+      "technicalUploadedDate" : "26-Apr-2024 01:21 PM",
+      "financialBidOpeningDate" : "26-Apr-2024 01:25 PM",
+      "technicalUploadedFileSize" : "936.67",
+      "technicalTodaysDate" : "11-Dec-2026 08:48 PM",
+      "technicalUploadedBy" : "RABINDRANATH MISTRI"
+    },
+    "financialOpeningSummary" : {
+      "opener" : "RABINDRANATH MISTRI",
+      "summary" : "FINANCIAL BIDS OF WBKP/CP/NIT- 66/RENEWAL CYBER FORENSIC EQUIPMENT/CYBER PS/TEN, DATED. 06.03.2024 HAS BEEN OPENED SUCCESSFULLY.\r\n\r\n",
+      "summaryType" : "Finance",
+      "summaryDoc" : "finance_1484890.pdf",
+      "updatedDate" : "26-Apr-2024 01:30 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "viewBoq" : true,
+      "viewQCBSBoq" : false,
+      "signedDate" : "26-Apr-2024 01:30 PM",
+      "signedBy" : "RABINDRANATH MISTRI",
+      "showTenderConclude" : false,
+      "showFixedTender" : false,
+      "concludeReason" : "NA",
+      "boqFileName" : "boqcomparativechart.xlsx",
+      "boqDocCode" : "NulNAaY1T_uRn2iRIjer9Q",
+      "fixedTender" : "No"
+    },
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : null,
+    "showBidList" : true
+  }
+}

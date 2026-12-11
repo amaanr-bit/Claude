@@ -1,5 +1,7 @@
 # Pitch draft: The Polis Project (politics desk)
 
+> **Do not send this text as it is.** Polis's Call for Pitches page (read 11 Dec 2026) says it does not accept pitches "written or substantially rewritten by generative AI". This draft was written by Claude. Use it as a fact sheet and write the pitch yourself. Their Submissions page also caps pitches at "no more than 400 words"; this draft is about 900. Send to politics@thepolisproject.com with "PITCH" plus the topic in the subject line.
+
 Status: DRAFT, written 10 Dec 2026 from findings.md. No earlier Polis pitch was found in the connected Notion, Google Drive, Gmail or Slack, so this is a new draft, not a copy of an existing one. Every figure below is in findings.md with its document and page.
 
 ---

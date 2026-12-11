@@ -32,6 +32,8 @@ Each line: the fact, the exact words, the file and page. "My note" marks anythin
 - Specification: "The MSABXRY Pro should be able to Unlock Samsung Secure startup using brute-force for Qualcomm." (p.20).
 - `docs/2/Kolkata_NIT413.pdf`.
 - My note: the three lines total ₹2,74,05,500, about 48% of the estimate. The tender names no fund or budget head. Its only funding words are "availability of fund" (p.10). The award is not yet seen.
+- **Outcome (wbtenders, 11 Dec 2026):** tender ID 2025_KP_928259_1, stage "Financial Bid Opening"; financial evaluation and AOC not done. 7 bids; 3 "Rejected-Technical" (4N6 Care Technologies, Cyint Technologies, Pelorus Technologies); 4 "Admitted-Finance". The BOQ chart shows "TR" or "Not Quoted" for every admitted bidder against "MSABXRY Pro or Equivalent or Better", "Magnet Axiom Cyber or Equivalent or Better" and "Oxygen Forensics Detective or Equivalent or Better", and lists them on a sheet titled "Not Quoted". `docs/2/wbtenders/`. Say "tendered", not "bought".
+- Budget: MHA Demand 51, Notes on Demands 2026-27, printed p.178: "Safe City Projects … Met From Nirbhaya Fund". `docs/money/budget/2026-27_sbe51.pdf`.
 - Context: LS starred Q299, 07.08.2026, lists "Safe City Kolkata" releases (Rs crore, FY 2021-22 to 2025-26) as "0.00 26.25 0.00 25.00 1.97". `docs/1/nirbhaya/LS_18_8_S299.pdf`.
 
 **Do not claim**

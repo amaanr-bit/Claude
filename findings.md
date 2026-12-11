@@ -756,6 +756,21 @@ Pages fetched 11.12.2026 and saved in `docs/mirror/detail/`; rows added to `fore
 - **Tamil Nadu:** GEM/2026/B/8054165 and 8054579 match on every field the mirror holds (Tamil Nadu Police, "Dgp Office", quantity 22, EMD 370000.00, ePBG 5.00, end 01.10.2026, "Total value wise evaluation"); posted six minutes apart on 21.09.2026. A duplicate is likely, but the mirror does not show whether either was cancelled. If one is a duplicate, the 20-bid total falls from 105 to 83 licences (my arithmetic).
 - Cognyte, Verint, Corsight: the other session reports "0 of 0 tenders" for each on 08.12.2026. Not re-run here.
 
+### R6. Indian Kanoon, orders from 1 Jan 2025 naming phone-extraction tools (post-award check, 11 Dec 2026)
+Files: `docs/4/postaward/orders_postaward.csv`, `orders_postaward.md`, 43 search pages, 141 doc pages. Terms: Inseyets, "Cellebrite Premium", "Physical Analyzer", "Digital Collector", XRY, XAMN, MSAB, Axiom, "Oxygen Forensic", UFED, Belkasoft, MOBILedit, Elcomsoft, Passware, Cellebrite, and NFSU combined with each tool. 164 unique documents; 23 already held; 141 read. 109 of 111 UFED hits are false (Indian Kanoon stems "UFED" to "UFE"). Quotes for orders 2-4 below re-checked against the saved pages.
+
+| Doc | Court, date | Lab | Quote |
+|---|---|---|---|
+| 117748545 | Delhi District Court, 24.02.2025 | FSL Rohini (extraction 06.05.2022) | "…Universal Forensic Extraction Device … & Oxygen Forensic Detective Tool." (two-column page; text runs together as printed) |
+| 125324623 | Delhi District Court, 09.09.2025 | FSL Rohini (report 23.12.2021) | "PW9 Gaurav Sharma deposed that the Samsung mobile phone (Ex. MP1) was forensically analyzed using Oxygen Forensic Detective software." |
+| 49912367 | HP High Court, 23.09.2025 | SFSL Junga (report 19.8.2016) | "The data was extracted with XRY version 6.14." |
+| 156337854 | Karnataka High Court, 14.08.2026 | "the Forensic Science Laboratory" | "…subjected to Forensic acquisition using MSAB XRY ver.10.6.0 and the digital data were analyzed using forensic software MSAB XAMN 7.6.0…" |
+
+- **No order matches a tendered buyer after its bid date.** Both Rohini orders describe 2021-22 extractions, before the Sep 2026 XRY Pro and Oxygen bids. My note: Rohini used Oxygen Forensic Detective by 2021, which fits bid 8065866 being titled a "Renewal". This is not evidence of an award.
+- **No order names NFSU with a phone tool.** The only NFSU hit (Jharkhand CBI case, doc 58912746, 14.07.2026) concerns "AMPED FIVE" and "FTK imager" on video exhibits.
+- **No hits** for Inseyets, "Digital Collector", Belkasoft, MOBILedit, Elcomsoft or Passware from 2025 on.
+- Already-held orders from 2026: NIA "Cellebrite report" (Calcutta HC, 29.06, 28.07, 05.08.2026; appeal CRA (DB) 324 of 2025, extraction date not given); FSL Rohini UFED (24.09.2026); Cyber Forensic Lab Raipur "UFED VER-7.66.1.150" / "7.72.0.45" (03.11.2026; report dated 18-07-2026). These also show possession, not any specific award.
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |

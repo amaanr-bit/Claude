@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us | Labs System</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* --- PARALLAX SHIELD BACKGROUND --- */
+    .parallax-bg-icon {
+        position: fixed;
+        top: 20%;
+        right: -5%;
+        font-size: 400px;
+        color: rgba(66, 133, 244, 0.03); /* Very faint blue */
+        z-index: 0;
+        pointer-events: none;
+        transition: transform 0.1s linear;
+    }
+
+    /* --- PAGE HERO --- */
+    .page-header {
+        background: linear-gradient(rgba(16, 42, 67, 0.9), rgba(16, 42, 67, 0.8)), url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=tinysrgb&w=1920&fit=crop');
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        padding: 120px 0;
+        text-align: center;
+        color: var(--white);
+        position: relative;
+    }
+    .page-header h1 { font-size: 42px; font-weight: 700; margin-bottom: 10px; }
+    .breadcrumb { font-size: 14px; color: #B0C4DE; }
+    .breadcrumb span { color: var(--primary-color); }
+
+    /* --- ABOUT INTRO --- */
+    .about-intro { padding: 100px 0; position: relative; overflow: hidden; }
+    .bg-circle {
+        position: absolute; top: 10%; left: -5%; width: 300px; height: 300px;
+        background: rgba(66, 133, 244, 0.05); border-radius: 50%; z-index: 0;
+    }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: stretch; position: relative; z-index: 1; }
+    .intro-text .section-tag { font-size: 14px; font-weight: 600; color: var(--accent-red); text-transform: uppercase; margin-bottom: 15px; display: block; letter-spacing: 1px; }
+    .intro-text h2 { font-size: 30px; color: #4C4C4C; margin-bottom: 25px; line-height: 1.2; }
+    .intro-text p { font-size: 16px; line-height: 1.8; color: black; margin-bottom: 20px; text-align: justify; }
+    .intro-image { position: relative; display: flex; align-items: center; justify-content: center;
+        background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 22px 46px rgba(16,42,67,0.13); }
+    .intro-image img { border-radius: 12px; width: 100%; height: auto; display: block; }
+    .intro-image::before { content: ''; position: absolute; top: -12px; left: -12px; width: 56px; height: 56px;
+        border-top: 4px solid #920822; border-left: 4px solid #920822; border-radius: 16px 0 0 0; }
+    .intro-image::after { content: ''; position: absolute; right: -12px; bottom: -12px; width: 56px; height: 56px;
+        border-right: 4px solid #102A43; border-bottom: 4px solid #102A43; border-radius: 0 0 16px 0; }
+
+    /* --- MISSION & VISION --- */
+    .mv-section { padding: 80px 0; background-color: #f8f9fa; position: relative; }
+    .mv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+    .mv-card {
+        background: var(--white); padding: 50px 40px; border-radius: 8px; border-bottom: 4px solid #4C4C4C;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05); transition: transform 0.3s ease; position: relative; overflow: hidden;
+    }
+    .mv-card::after {
+        content: '\f101'; font-family: 'Font Awesome 6 Free'; font-weight: 900;
+        position: absolute; bottom: -20px; right: -10px; font-size: 150px; color: rgba(0,0,0,0.02); transform: rotate(-20deg);
+    }
+    .mv-card:hover { transform: translateY(-10px); }
+    .mv-card.vision { border-bottom-color: var(--dark-blue); }
+    .mv-icon { font-size: 45px; color: #920822; margin-bottom: 25px; }
+    .mv-card.vision .mv-icon { color: #920822; }
+    .mv-card h3 { font-size: 24px; margin-bottom: 15px; color: var(--text-dark); }
+    .mv-card p { color: black; line-height: 1.7; position: relative; z-index: 2; text-align: justify;}
+
+    /* --- HISTORY TIMELINE SECTION --- */
+    .history-section { padding: 100px 0; background-color: var(--dark-blue); color: var(--white); position: relative; }
+    .history-header { text-align: center; margin-bottom: 60px; }
+    .history-header h2 { font-size: 36px; margin-bottom: 10px; }
+    .history-header p { color: #B0C4DE; }
+    
+    .timeline { position: relative; max-width: 1000px; margin: 0 auto; }
+    
+    /* The Vertical Line */
+    .timeline::after {
+        content: ''; 
+        position: absolute; 
+        width: 4px; 
+        background-color: rgba(255,255,255,0.1); 
+        top: 0; 
+        bottom: 0; 
+        left: 50%; 
+        margin-left: -2px; 
+    }
+
+    .timeline-container { padding: 10px 40px; position: relative; background-color: inherit; width: 50%; box-sizing: border-box; }
+    .timeline-container.left { left: 0; text-align: right; }
+    .timeline-container.right { left: 50%; text-align: left; }
+    
+    /* Timeline SHIELD ICON */
+    .timeline-container::after {
+        content: '\f3ed'; /* FontAwesome Shield-Alt */
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        background-color: var(--accent-red);
+        border: 4px solid var(--dark-blue);
+        border-radius: 50%;
+        top: 15px;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        font-size: 16px;
+        line-height: 1;
+        transition: all 0.3s;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        right: -24px; 
+    }
+
+    .timeline-container.right::after { 
+        left: -24px; 
+        right: auto; 
+    }
+
+    .timeline-container:hover::after { background-color: var(--primary-color); transform: scale(1.2); }
+
+    .content { padding: 20px 30px; background-color: rgba(255,255,255,0.05); position: relative; border-radius: 6px; border: 1px solid rgba(255,255,255,0.1); transition: transform 0.3s; }
+    .timeline-container:hover .content { transform: scale(1.02); background-color: rgba(255,255,255,0.08); }
+    .content h2 { font-size: 28px; color: var(--primary-color); margin: 0 0 10px 0; }
+    .content h4 { font-size: 18px; font-weight: 600; margin-bottom: 10px; }
+    .content p { font-size: 14px; color: #B0C4DE; line-height: 1.6; margin: 0; }
+
+    /* --- TEAM SECTION --- */
+    .team-section { 
+        padding: 100px 0; 
+        background: #f4f7fa; 
+        text-align: center; 
+        position: relative; 
+        background-image: radial-gradient(rgba(66, 133, 244, 0.1) 1px, transparent 1px);
+        background-size: 30px 30px;
+        border-bottom: 1px solid var(--border-light);
+    }
+    .team-section h2 { font-size: 36px; color: #4C4C4C; margin-bottom: 60px; font-weight: 750; }
+    
+    .team-grid { 
+        display: flex;             /* Switch to Flexbox for better centering of few items */
+        flex-wrap: wrap;           /* Allow wrapping on smaller screens */
+        justify-content: center;   /* Center the cards horizontally */
+        gap: 40px; 
+    }
+    
+    .team-card { 
+        background: var(--white); 
+        border-radius: 15px; 
+        overflow: hidden; 
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+        transition: all 0.4s ease; 
+        position: relative;
+        border-bottom: 4px solid transparent;
+        
+        /* ADDED: Fix the width so they don't get too broad */
+        width: 100%;
+        max-width: 350px; 
+    }
+    
+    .team-card:hover { 
+        transform: translateY(-10px); 
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1); 
+        border-bottom-color: var(--accent-red);
+    }
+    
+    .team-img-box {
+       position: relative;
+        width: 100%;
+        height: 350px;  /* 1. Sets a fixed "Medium" height */
+        overflow: hidden;
+    }
+    
+    .team-img-box img {
+       width: 100%;
+        height: 100%;   
+        display: block;
+        object-fit: cover;    
+        object-position: top; 
+        transition: transform 0.5s ease;
+    }
+    
+    .team-card:hover .team-img-box img {
+        transform: scale(1.1);
+    }
+    
+    .team-info { 
+        padding: 25px; 
+        position: relative;
+    }
+    
+    .team-info h4 { 
+        font-size: 18px; 
+        font-weight: 700; 
+        margin: 0 0 10px 0; 
+        color: var(--text-dark); 
+    }
+    
+    .team-info span { 
+        font-size: 12px; 
+        color: #920822; 
+        font-weight: 600; 
+        text-transform: uppercase; 
+        letter-spacing: 1px;
+        display: block;
+        margin-bottom: 15px;
+    }
+
+    .team-socials {
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .team-social-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 35px;
+        height: 35px;
+        background-color: var(--linkedin-blue);
+        color: white;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 119, 181, 0.3);
+    }
+
+    .team-social-link:hover {
+        background-color: #005582;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 12px rgba(0, 119, 181, 0.4);
+    }
+
+    /* --- WHY CHOOSE US (UPDATED STYLE) --- */
+    .why-section { 
+        padding: 100px 0; 
+        background-color: #ffffff; 
+        position: relative; 
+        overflow: hidden; 
+        border-top: 1px solid #e0e0e0; 
+    }
+    .why-header { text-align: center; margin-bottom: 50px; }
+    .why-header h2 { font-size: 36px; color: #4C4C4C; }
+    .why-grid-about { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+    
+    .why-item { 
+        background: #f9f9fc; 
+        padding: 30px; 
+        border-radius: 8px; 
+        border: 1px solid var(--border-light); 
+        text-align: center; 
+        transition: all 0.3s; 
+        box-shadow: 0 5px 15px rgba(0,0,0,0.03); 
+    }
+    .why-item:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.08); border-color: var(--primary-color); background: #fff; }
+    .why-item i { font-size: 36px; color: var(--accent-red); margin-bottom: 20px; transition: color 0.3s; }
+    .why-item:hover i { color: var(--primary-color); }
+    .why-item h3 { font-size: 20px; margin-bottom: 15px; color: var(--text-dark); }
+    .why-item p { font-size: 14px; line-height: 1.6; color: #627D98; }
+
+    /* --- CTA BUTTONS (Page Specific) --- */
+    .cta-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 35px;
+    }
+    .cta-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 40px;
+        font-size: 16px;
+        font-weight: 700;
+        border-radius: 50px; /* Pill Shape */
+        text-decoration: none;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        min-width: 220px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    
+    /* Email Button - Red Filled */
+    .cta-btn-email {
+        background-color: #920822;
+        color: #ffffff;
+        border: 2px solid #920822;
+    }
+    .cta-btn-email:hover {
+        background-color: #7a071c;
+        border-color: #7a071c;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(146, 8, 34, 0.4);
+    }
+
+    /* Call Button - White Filled */
+    .cta-btn-call {
+        background-color: #ffffff;
+        color: #102A43;
+        border: 2px solid #ffffff;
+    }
+    .cta-btn-call:hover {
+        background-color: transparent; /* Ghost effect on hover */
+        color: #ffffff;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+    }
+
+    /* --- RESPONSIVE FOR THIS PAGE --- */
+    @media (max-width: 991px) {
+        .intro-grid, .mv-grid { grid-template-columns: 1fr; }
+        .intro-image { padding: 18px; }
+        .why-grid-about { grid-template-columns: 1fr 1fr; }
+        
+        /* Timeline Mobile */
+        .timeline::after { left: 31px; }
+        .timeline-container { width: 100%; padding-left: 70px; padding-right: 25px; }
+        .timeline-container::after { left: 9px; right: auto; } 
+        .timeline-container.right::after { left: 9px; }
+        .timeline-container.left, .timeline-container.right { left: 0; text-align: left; }
+    }
+    @media (max-width: 768px) {
+        .page-header h1 { font-size: 28px; }
+        .intro-text h2 { font-size: 24px; }
+        .intro-text p { font-size: 15px; }
+        
+        .mv-card h3 { font-size: 20px; }
+        .mv-card p { font-size: 14px; }
+        
+        .history-header h2 { font-size: 28px; }
+        .history-header p { font-size: 14px; }
+        .content h2 { font-size: 22px; }
+        .content h4 { font-size: 16px; }
+        .content p { font-size: 13px; }
+        
+        .team-section h2 { font-size: 28px; }
+        .team-info h4 { font-size: 18px; }
+        .team-info span { font-size: 11px; }
+        
+        .why-header h2 { font-size: 28px; }
+        .why-item h3 { font-size: 18px; }
+        .why-item p { font-size: 14px; }
+        
+        .clients-section h2 { font-size: 24px; }
+        
+        .cta-content h2 { font-size: 28px; }
+        .cta-content p { font-size: 15px; }
+
+        .why-grid-about { grid-template-columns: 1fr; }
+        .team-card { width: 100%; max-width: 300px; margin: 0 auto; }
+        .intro-grid { gap: 30px; }
+        .cta-btn { width: 100%; } 
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <i class="fas fa-shield-alt parallax-bg-icon" id="bgShield"></i>
+
+     <header class="site-header">
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-left">
+          <div class="contact-info"><i class="fas fa-envelope"></i><a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a></div>
+          <div class="contact-info"><i class="fas fa-phone"></i><span>+919820910012</span></div>
+        </div>
+        <div class="top-bar-right" aria-hidden="false">
+          <a href="https://www.linkedin.com/company/lab-systems-india-pvt.ltd./" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-nav-bar">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html" aria-label="Labs System">
+            <img src="images/labslogo.png" alt="Labs System logo" style="height:40px; width:auto; display:inline-block; vertical-align:middle;">
+          </a>
+        </div>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li class="has-dropdown">
+              <a href="#">Company <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Company submenu">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="partners.html">Partners</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="career.html">Career</a></li>
+              </ul>
+            </li>
+
+            <li class="has-dropdown">
+              <a href="#">Services Offered <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Services submenu">
+                <li><a href="computer-forensic.html">Computer Forensic</a></li>
+                <li><a href="cloud-forensic-service.html">Cloud Forensic</a></li>
+                <li><a href="white-collar-investigations-service.html">White Collar Investigations</a></li>
+                <li><a href="mobile-forensic-service.html">Mobile Forensic</a></li>
+                <li><a href="image-video-forensic-service.html">Image / Video Forensic</a></li>
+                <li><a href="financial-fraud-analytics-service.html">Financial Fraud Analytics</a></li>
+              </ul>
+            </li>
+
+            <li class="has-dropdown">
+              <a href="#">DPDP Services <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="DPDP Services submenu">
+                <li><a href="dpdp-act-compliance-company-india.html">Data Privacy &amp; DPDP</a></li>
+              </ul>
+            </li>
+
+<li class="has-dropdown">
+  <a href="#"><span>Products</span> <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+  <ul class="dropdown-menu" aria-label="Products submenu">
+
+    <li class="has-submenu">
+      <a href="#"><span>Digital Forensics</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li class="has-submenu">
+          <a href="#"><span>Opentext</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+          <ul class="submenu">
+            <li><a href="EnCase-Enterpises.html">EnCase Enterprises</a></li>
+            <li><a href="EnCase-Forensics.html">EnCase Forensics</a></li>
+            <li><a href="EnCase-portable.html">EnCase Portable</a></li>
+            <li><a href="tableau-forensics.html">Tableau Forensics</a></li>
+            <li><a href="EnCase-ediscovery.html">EnCase e-Discovery</a></li>
+            <li><a href="EnCase-cybersecurity.html">EnCase Cyber Security</a></li>
+          </ul>
+        </li>
+        <li><a href="myfrt.html">MyFRT</a></li>
+        <li><a href="product-coinspector.html">Crypto Currency</a></li>
+      </ul>
+    </li>
+
+    <li><a href="product-mobile-forensic.html">Mobile Forensics</a></li>
+
+    <li><a href="product-visuite-ai.html">Image Video Forensics</a></li>
+
+    <li class="has-submenu">
+      <a href="#"><span>Telecom Solution</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="product-telecom.html">Telecom Solution (Signum)</a></li>
+        <li><a href="product-secure-visitor-managment-system.html">Secure Visitor Management</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="deepfake.html"><span>Deepweb & Dark Net Monitor</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="social-media-tool.html">Social Media (Penlink)</a></li>
+        <li><a href="product-cyble-hawk.html">Cyble Hawk & Cyble Vision</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="#"><span>Surveillance Tool</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="product-metropolis.html">Facial Recognition</a></li>
+        <li><a href="icvpro.html">ICV PRO</a></li>
+        <li><a href="ipsotek.html">IPSOTEK</a></li>
+      </ul>
+    </li>
+
+  </ul>
+</li>
+
+            <li class="has-dropdown">
+              <a href="services.html">Domains Served <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Services submenu">
+                <li><a href="insurance.html">Insurance</a></li>
+                <li><a href="pharma-biotech.html">Pharma / Biotech</a></li>
+                <li><a href="banking-finance.html">Banking / Finance</a></li>
+                <li><a href="retail-logistics.html ">Retail / Logistics</a></li>
+                <li><a href="information-technology.html">Information Technology</a></li>
+              </ul>
+            </li>
+
+            <li><a href="academy.html">Training</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <a href="contact.html" class="btn btn-quote">GET CONSULTATION <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <button class="mobile-nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-bars open-icon" aria-hidden="true"></i>
+            <i class="fas fa-times close-icon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+        <div class="container reveal-up">
+            <h1>About Us</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> Company
+            </div>
+        </div>
+    </section>
+
+    <section class="about-intro">
+        <div class="bg-circle"></div>
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-text reveal-left">
+                    <span class="section-tag">About Lab Systems</span>
+                    <h2>Unraveling the Truth in a Digital World</h2>
+                    <p>Lab Systems (I) Pvt. Ltd. is a team of engineering professionals committed to providing digital forensic solutions to clients across a broad spectrum of industries. We believe that over the years organizations have taken serious cognizance to fraud incidents and have shown great interest in unraveling the truth.</p>
+                    <p>With the rise of competent forensic service providers, it is all the more in the interest of the company to invest in managing fraud risk across the organization. Lab Systems is a pioneering company that is one of the top distributors of world-class computer forensic software tools like Encase, myFRT, Fast Bloc, and Magnet Forensics.</p>
+                    <p>In 2024, Lab Systems expanded its practice to include Data Privacy &amp; DPDP Compliance Services — helping organisations across India navigate the Digital Personal Data Protection Act 2023. Our DPDP practice offers end-to-end compliance services powered by our proprietary AI-driven compliance platform.</p>
+                </div>
+                <div class="intro-image reveal-right">
+                    <img src="images/events/E1.png" alt="Labs System Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mv-section">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card reveal-left">
+                    <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>To help government revenue agencies recover over USD 50 Billion in evaded taxes globally within 5 years. We aim to add value by protecting Intellectual Property and creating affordable tools for all users to combat cyber threats effectively.</p>
+                </div>
+                <div class="mv-card vision reveal-right">
+                    <div class="mv-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>To provide an honest, growth-oriented environment where every employee is empowered to deliver exceptional competence and integrity. We strive to set global benchmarks in digital forensics, innovation, and extraordinary customer service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <div class="container">
+            <div class="history-header reveal-up">
+                <h2>Our Journey</h2>
+                <p>Over two decades of excellence in digital forensics.</p>
+            </div>
+            <div class="timeline">
+                
+                <div class="timeline-container left reveal-left">
+                    <div class="content">
+                        <h2>1989</h2>
+                        <h4>Incorporation & Analytical Instruments</h4>
+                        <p>Lab Systems was incorporated with a strong foundation in analytical instruments, serving scientific and technical domains across India and building deep expertise until 2001.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right reveal-right">
+                    <div class="content">
+                        <h2>2001</h2>
+                        <h4>Forensic Reselling Initiatives</h4>
+                        <p>Entered the digital forensics ecosystem by reselling leading forensic solutions, enabling early exposure to investigative workflows and law enforcement requirements.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left reveal-left">
+                    <div class="content">
+                        <h2>2005</h2>
+                        <h4>Establishment of Services Wing</h4>
+                        <p>Established a dedicated forensic services wing to deliver hands-on investigation support, case analysis, and expert services—marking a significant step toward end-to-end forensic capabilities.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right reveal-right">
+                    <div class="content">
+                        <h2>2010</h2>
+                        <h4>Strategic Partnerships</h4>
+                        <p>Became the authorized distributors for Guidance Software (EnCase), marking a pivotal shift towards enterprise-grade forensic solutions.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left reveal-left">
+                    <div class="content">
+                        <h2>2015</h2>
+                        <h4>Expansion to Cyber Security</h4>
+                        <p>Expanded our portfolio to include comprehensive IT security audits and mobile forensics to address rising cyber threats.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right reveal-right">
+                    <div class="content">
+                        <h2>2018</h2>
+                        <h4>Launch of MyFRT</h4>
+                        <p>Developed and launched our proprietary "My Forensic Reporting Tool" to streamline case management for investigators.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left reveal-left">
+                    <div class="content">
+                        <h2>2023</h2>
+                        <h4>Global Reach & AI</h4>
+                        <p>Integrated AI-driven analytics into our fraud detection services and expanded our client base to international markets.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-container right reveal-right">
+                    <div class="content">
+                        <h2>2024</h2>
+                        <h4>Launch of DPDP Practice</h4>
+                        <p>Launched dedicated Data Privacy &amp; DPDP Compliance practice, offering readiness assessments, DPIA services, and data discovery solutions to enterprise clients across India.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section">
+        <div class="container">
+            <h2 class="reveal-up">Meet Our Experts</h2>
+            <div class="team-grid reveal-up">
+                
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="images/team/directorsir.png" alt="Venkatesan Subramanian">
+                    </div>
+                    <div class="team-info">
+                        <h4>Venkatesan Subramanian</h4>
+                        <span>Managing Director</span>
+                        <div class="team-socials">
+                            <a href="https://www.linkedin.com/in/venkatesan-subramaniam-019336a/?originalSubdomain=in" class="team-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="images/team/yogensir.png" alt="Yogendra Yadav">
+                    </div>
+                    <div class="team-info">
+                        <h4>Yogendra Yadav</h4>
+                        <span>Head - Forensic Department</span>
+                        <div class="team-socials">
+                            <a href="https://www.linkedin.com/in/yogendra-yadav-a1a8248/?originalSubdomain=in" class="team-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                
+
+            </div>
+        </div>
+    </section>
+
+    <section class="why-section">
+        <div class="container">
+            <div class="why-header reveal-up">
+                <p class="sub-heading" style="color: #920822; font-weight: 600; letter-spacing: 1px; margin-bottom: 10px;">OUR EXPERTISE</p>
+                <h2>Why Partner With Us</h2>
+            </div>
+            <div class="why-grid-about">
+                <div class="why-item reveal-left">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Certified Experts</h3>
+                    <p>Decades of combined experience with top industry certifications.</p>
+                </div>
+                <div class="why-item reveal-up">
+                    <i class="fas fa-tools"></i>
+                    <h3>Advanced Tools</h3>
+                    <p>Authorized distributors of EnCase, Magnet, and other global tools.</p>
+                </div>
+                <div class="why-item reveal-up">
+                    <i class="fas fa-globe"></i>
+                    <h3>Global Standards</h3>
+                    <p>Adhering to international standards of evidence handling.</p>
+                </div>
+                <div class="why-item reveal-right">
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Confidentiality</h3>
+                    <p>Strict protocols to ensure your sensitive data remains secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content reveal-up">
+                <h2>Ready to Secure Your Digital Assets?</h2>
+                <p>Contact our experts today for a confidential consultation.</p>
+                <div class="cta-buttons">
+                    <a href="mailto:contact@labsystems.co.in" class="cta-btn cta-btn-email">
+                        <i class="fas fa-envelope"></i> Email Us
+                    </a>
+                    <a href="tel:+919594049524" class="cta-btn cta-btn-call">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  </main>
+
+<footer class="site-footer">
+      <div class="container">
+          <div class="footer-grid">
+              <div class="footer-col">
+                  <div class="footer-logo">
+                      <img src="images/labslogo.png" alt="Lab Systems logo" style="height:40px; width:auto;">
+                  </div>
+                  <p class="footer-tagline"><span class="footer-tagline-since">Since 1989</span> &middot; Digital Forensics &amp; Cybersecurity Experts</p>
+                  <p class="footer-desc">Lab Systems (I) Pvt. Ltd. is a team of engineering professionals committed to providing digital forensic solutions to clients across a broad spectrum of industries. We specialize in advanced forensic tools and expert consultancy.</p>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Company</h4>
+                  <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="partners.html">Partners</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="career.html">Career</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Services Offered</h4>
+                  <ul class="footer-links">
+                <li><a href="computer-forensic.html">Computer Forensic</a></li>
+                <li><a href="cloud-forensic-service.html">Cloud Forensic</a></li>
+                <li><a href="white-collar-investigations-service.html">White Collar Investigations</a></li>
+                <li><a href="mobile-forensic-service.html">Mobile Forensic</a></li>
+                <li><a href="image-video-forensic-service.html">Image / Video Forensic</a></li>
+                <li><a href="financial-fraud-analytics-service.html">Financial Fraud Analytics</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>DPDP Services</h4>
+                  <ul class="footer-links">
+                <li class="footer-divider-keep"><a href="dpdp-act-compliance-company-india.html">Data Privacy &amp; DPDP</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Domains Served</h4>
+                  <ul class="footer-links">
+                      <li><a href="insurance.html">Insurance</a></li>
+                <li><a href="pharma-biotech.html">Pharma / Biotech</a></li>
+                <li><a href="banking-finance.html">Banking / Finance</a></li>
+                <li><a href="retail-logistics.html ">Retail / Logistics</a></li>
+                <li><a href="information-technology.html">Information Technology</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Contact Us</h4>
+                  <ul class="contact-list">
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Office Address</strong>
+                              <div>328, Mastermind IV, Royal Palms, Survey No.169, Aarey Milk Colony, Goregaon (East), Mumbai 400065</div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-building"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Corporate Address</strong>
+                              <div>Lab Systems India PVT LTD<br>Unit no 16, Building No 2, Sector III, Millennium Business Park (MBP) Mahape, Navi Mumbai 400710<br></div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-phone"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Phone</strong>
+                              <div>(022) 2879 4637 / 3251 4134</div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-envelope"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Email</strong>
+                              <a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a>
+                          </div>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <p>&copy; 2026 Lab Systems (I) Pvt. Ltd. All Rights Reserved.</p>
+      </div>
+  </footer>
+  
+
+  <script src="js/script.js"></script>
+
+  <script>
+    // --- SCROLL ANIMATION LOGIC (For this specific page's unique animations) ---
+    const revealElements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
+
+    const revealOnScroll = () => {
+        const windowHeight = window.innerHeight;
+        const elementVisible = 100;
+
+        revealElements.forEach((reveal) => {
+            const elementTop = reveal.getBoundingClientRect().top;
+            if (elementTop < windowHeight - elementVisible) {
+                reveal.classList.add('active');
+            }
+        });
+    };
+
+    // --- PARALLAX BACKGROUND LOGIC ---
+    const shield = document.getElementById('bgShield');
+    
+    const parallaxScroll = () => {
+        const scrolled = window.scrollY;
+        if(shield) {
+            // Move the shield down slowly as we scroll
+            shield.style.transform = `translateY(${scrolled * 0.2}px) rotate(15deg)`;
+        }
+    };
+
+    window.addEventListener('scroll', () => {
+        revealOnScroll();
+        parallaxScroll();
+    });
+    
+    // Trigger once on load
+    revealOnScroll();
+  </script>
+</body>
+</html>

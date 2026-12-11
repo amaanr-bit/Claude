@@ -837,6 +837,35 @@ Full write-up: `docs/money/money.md` (sources in `docs/money/budget/`, `cag/`, `
 - My note, dates only: FSL Rohini's Oxygen bids GEM/2026/B/8066220 and 8065866 were posted 25.09.2026 (R5), five days after the reported seizure date; the Army's Oxygen bid 7645190 (June 2026) and Kolkata NIT-413's Oxygen line (Oct 2025) predate it; NFSU's 15 Oct 2024 list includes "Oxygen Forensics 32 Lacs".
 - Cellebrite customer stories name Maharashtra (district cyber labs), Tripura SFSL and Kerala Police forensic lab (`vendors/`); no prices or tender numbers.
 
+### R9. Vendor OSINT (11 Dec 2026)
+Full write-ups: `docs/companies/registry/registry.md` (MCA data as republished by falconebiz, tofler, companydetails, instafinancials; GST data from knowyourgst, an aggregator) and `docs/companies/web/web.md` (company sites, brand partner pages, news, court records). Aggregator data can be stale; confirm on MCA (Task 7) before publishing. ✓ = re-checked here against the saved page.
+
+**Strongest points**
+| Fact | Exact quote | File |
+|---|---|---|
+| ✓ Nextechno Gen (NIA Cellebrite supplier) and Cellebrite's Indian company use the same Noida plot | Nextechno: "Corporate Office Plot No 48, Block - E Sector 63, Noida Uttar Pradesh 201301"; Cellebrite contact page: "India Cellebrite Digital Intelligence Solutions Pvt Ltd E-48, Sector 63, Noida, District – Gautam Budh Nagar, Uttar Pradesh 201301" | `web/pages/nextechnogen_aboutus.txt`; `web/pages/cellebrite_contact.txt` |
+| ✓ Nextechno markets Cellebrite products | product list includes "Cellebrite UFED", "Cellebrite Premium", "Cellebrite OSINT" | `web/pages/nextechnogen_home.txt` |
+| ✓ MSAB's public partner list for India | "Cyint Technologies – INDIA"; "Pelorus – INDIA" (Themis Forensics, the sole bidder and winner of FSL Rohini's XRY Pro contract, is not listed) | `web/pages/msab_partners.txt` |
+| ✓ Magnet's partner list for India | "3rd Eye Techno Solutions Pvt. Ltd."; "eSec Forte Technologies" | `web/pages/magnet_partners.txt` |
+| ✓ Maharashtra paid Pelorus for UFED | Order DGP-D36/57/2025, dated "24 जून, 2025": renewal of "८० नग UFED Licenses" and "२ UFED नवीन नग" from "M/s Pelorus Technologies Pvt. Ltd, Mumbai" for "रु. १७,८६,३२,०००/-" (in words "सतरा कोटी शहाऐंशी लाख बत्तीस हजार"), under the Maharashtra Cyber Security Project; further "रू. 66,98,700/-" for warranty/maintenance | `web/pages/mahapolice_order.pdf` |
+| ✓ Pelorus size | tofler: "operating revenue range is INR 100 cr - 500 cr for the financial year ending on 31 March, 2025"; same page box "Revenue ₹ 300-400 cr"; "paid-up capital is INR 39.00 lac" | `registry/pages/tofler_pelorus.html` |
+| ✓ Pelorus director also on a Delhi cyber firm | falconebiz: Kaushal Manilal Bheda (DIN 10214435) — "PELORUS TECHNOLOGIES PRIVATE LIMITED , CYBER PERISCOPE TECHNOLOGIES PRIVATE LIMITED" | `registry/pages/fe_dir_10214435.html` |
+| ✓ Themis Forensics is tiny | tofler: "authorized share capital is INR 1.00 lac and the total paid-up capital is INR 1.00 lac"; "two directors - Dinesh Gaur and Shubh Garg"; last AGM "15 September, 2022" | `registry/pages/tofler_themis.html` |
+| ✓ 3rd Eye Techno and Fact Finding Tech share directors | falconebiz lists Bharat Madhavdas Bajaj, Anil Hukumatrai Bajaj, Darshan Arun Wadikar, Niraj Kumar, Manoj Sumarmal Wadhwani on both boards | `registry/pages/falconebiz_3rdeye.html`, `falconebiz_factfinding.html` |
+
+**Other points (agent reports; not re-checked here)**
+- Nextechno Gen: CIN U74999DL2016PTC300948, incorporated 06.06.2016, registered office Patparganj; capital figures conflict between sites.
+- Lab Systems (India): CIN U33112MH1989PTC053468; claims "Authorized distributors of EnCase, Magnet" but is not on Magnet's list.
+- Cyint Technologies: not a company; Delhi GST-registered partnership (GSTIN 07AAGFC4701J1ZN), Okhla Phase-1; sells UFED, XRY, Magnet and lists "Voice & Data Interception".
+- 4N6 Care Technologies: ₹1 lakh paid-up; same two directors as ForensicMind Technologies (Sept 2026).
+- Bhavi Commtech: ₹1 lakh paid-up. HGM Technologies (2021), Cyphy Tech (Mar 2023), Reach Spire (Apr 2024): small and recent; HGM, Cyphy and Reach Spire were disqualified on the NIA bid.
+- Pyramid Cyber and ESEC Forte: larger, with foreign subsidiaries. No foreign parent or foreign-national director found for any company (nationality not shown by the sources).
+- The Wire (3 July 2025) reportedly calls Pelorus MSAB's "national distributor for India" and reports Cellebrite shipments to Pelorus; only short quotes captured (`web/pages/thewire_..._WEBFETCH_NOTES.md`); save the article by hand.
+- Name match only, not confirmed same person: a "Dinesh Gaur" appears as a Pyramid Cyber forensic investigator in a 2017 Delhi judgment.
+- Systech (Kolkata NIT-33 winner) not found on the register.
+
+**Not obtained:** shareholding, past directors and financial statements (paywalled); zaubacorp and thecompanycheck (Cloudflare); esecforte.com, alibiglobal.com (bot checks); Pelorus website (proxy error); debarment lists.
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |

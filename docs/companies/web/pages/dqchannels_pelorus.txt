@@ -1,0 +1,291 @@
+SOURCE: https://www.dqchannels.com/emerging-tech/pelorus-technologies-inside-indias-forensics-cybersecurity-engine-10789453
+FETCHED: 2026-12-11T15:38Z
+
+
+
+Pelorus Technologies: Powering India’s Cyber & Forensics Ecosystem
+
+Skip to content
+is now part of DQChannels — bringing you more technology news, insights & industry updates in one place.
+
+VAR Resellers Magazine
+Join WhatsApp Community
+
+Tech News
+Cloud
+Partner
+IT Brands
+Insights
+Partner Spotlight
+Subscribe Login
+
+Subscribe
+
+Search
+
+Home
+Emerging Tech
+Pelorus Technologies: Inside India’s forensics & cybersecurity engine
+
+In this article Pelorus Technologies: Inside India’s forensics & cybersecurity engine
+
+Emerging Tech, Partner
+
+Pelorus Technologies: Inside India’s forensics & cybersecurity engine
+
+Pelorus Director Kaushal Bheda reveals how the company empowers Indian agencies with digital forensics, cyber intelligence & OEM partnerships to fight rising threats.
+
+Bharti Trehan Nov 19, 2025
+
+6 min read
+
+Preferred on
+
+Across India, the cybersecurity landscape has entered a phase of rapid evolution, fuelled by digital acceleration, rising cybercrime, and the growing weaponisation of technology, from deepfakes to drones. For system integrators, cybersecurity OEMs and specialised solution providers, the challenge is twofold: keeping pace with sophisticated threats, and supporting law-enforcement and government agencies that operate at the scale of over a billion citizens.
+
+With AI amplifying both opportunities and risks, partners are increasingly stepping into roles that go far beyond traditional reselling. They are becoming integration specialists, trusted advisors, and transformation enablers. At the forefront of this shift is Pelorus Technologies, one of India’s strongest names in digital forensics, surveillance, threat intelligence, and cybercrime investigation enablement.
+In an in-depth conversation with DQ Channels , Kaushal Bheda, Director at Pelorus Technologies, discusses the company’s journey, its OEM collaborations, how it enables government agencies, and the emerging cyber threat landscape.
+Pelorus Technologies: From 26/11 to Becoming India’s Leading Digital Forensics Partner
+
+Kaushal traces the company’s origins to a time when India’s security ecosystem was undergoing a pivotal shift.
+“Pelorus is the company in India dealing with digital forensic solutions, intelligence and surveillance-related solutions.”
+He explains that Pelorus started 16 years ago, gaining momentum after the 26/11 attacks, when the country began to strengthen its national security infrastructure.
+
+“It started with the whole thing of 26/11, the attacks. After that the traction took place.”
+A major differentiator for Pelorus is the background of its founding team.
+“The founders here, which includes myself, we are all ex-Oracle folks. I spent myself 24 plus years.”
+
+This enterprise-tech pedigree helped Pelorus build robust, scalable, and tightly integrated solutions for India’s most sensitive enforcement environments.
+“We help law enforcement or policing agencies… We help them solve crime and cases, we help them with investigations.”
+He details Pelorus’ work across cyber cells, ATS, CIDs, Enforcement Directorate, GST, Income Tax and other central agencies, positioning the company as a crucial backbone in India’s digital security framework.
+
+From Forensics to Cybersecurity: Expanding Through Deep Integration Expertise
+Pelorus operates through multiple specialised divisions. Kaushal explains that the company’s forensics foundation naturally expanded into cybersecurity.
+“We have different streams. One is the digital forensics domain. The other one is the cyber security aspect that is more recent… because people recognise that, look, as a company we understand this domain well.”
+
+Their core strength lies in solution integration.
+“We take two products who don't know anything about the world except their own products… and we know both those products and we know the problem statement of the end user… we kind of stitch the whole thing together so that it brings maximum value.”
+For channel partners and security OEMs, Pelorus acts as an orchestrator, connecting global technologies with India’s unique enforcement challenges.
+Training, Enablement and National-Scale Capability Building
+Unlike most enterprise-focused cybersecurity partners, Pelorus works predominantly with government and law enforcement agencies. This makes continuous training critical.
+
+Kaushal highlights:
+“We work less with enterprises, more with government agencies, people get transferred and they need help with the solutions all the time.”
+Pelorus provides training as a service, and often without charge.
+“We provide our skill sets and our learnings to all the agencies, and we do that pro bono a lot of times… It’s our service to the nation as a whole.”
+This grassroots enablement approach has become a benchmark for partner-driven capacity building in India’s public sector.
+The Big Three Threat Vectors: Drones, Propaganda & Cyberattacks
+When asked about the most critical threats India faces today, Kaushal is unequivocal, and his view is particularly relevant for cybersecurity partners.
+“I would say three large threat vectors, One is the domain in the kinetic domain… threat from drones.”
+He adds that information warfare, driven by misinformation and narrative manipulation, is rapidly intensifying.
+“Propaganda is going to be a big problem, spreading false narratives about our country, about the people of our country… wherever our adversary can harm us, they will try to harm us.”
+Cyberattacks, especially on national infrastructure, form the third major front.
+“Our adversaries are going to hit our critical infrastructure… exfil data and all of that.”
+Mobile Fraud: India’s Fastest-Growing Cyber Threat
+With smartphones becoming ubiquitous, mobile-led fraud is surging.
+Kaushal underscores the scale of the problem:
+“The most prevalent ones are financial frauds… People getting calls, getting socially engineered… asking them to give away their OTP.”
+He warns of the rising vulnerability of senior citizens:
+“Unfortunately, it’s a sad thing that a lot of the senior citizens then become prey to such cyber frauds.”
+Pelorus does not handle consumer-facing fraud prevention; instead, it supports the agencies responsible for investigations.
+“We don’t provide a service to do this. We help them with solutioning, We help them make a complete solution package.”
+Dual Role: Vendor, Distributor & Integration Partner for Global OEMs
+Pelorus has built deep partnerships with leading cybersecurity and forensics OEMs, including specialist players such as OPSWAT.
+Kaushal explains their dual role:
+“We work with our OEMs as well as we have our own product, we give the best fitment, whatever best fits and works as a solution to their problem statement.”
+On OPSWAT’s MetaDefender platform, he adds:
+“If they have a requirement for files in motion or defending against any threats in files, then we will position OPSWAT there, and if it works out then OPSWAT becomes a part of their solution.”
+He emphasises that strong OEM relationships are integral:
+“We only deal with best OEMs, I don’t see significant problems… They’re very good, they’re great actually.”
+The Scale Challenge: India’s Cyber Landscape Is Unlike Anywhere Else
+India’s sheer population and digital footprint make threat mitigation a uniquely difficult challenge.
+Kaushal explains: “India in itself offers you a scale which is very, very challenging… ensuring that awareness reaches every citizen is in itself such a challenging task.”
+Even well-publicised scams continue to thrive.
+“If you take that digital arrest scam, everybody has been talking about it, and still such scams do happen.”
+New attack vectors and new apps only deepen the complexity.
+“You’ll see more and more sophisticated attacks, keeping a lookout of where the next attack is coming from… is going to be the challenging part.”
+Growth Ahead: Pelorus Prepares for Larger, National-Scale Projects
+With public-sector cybersecurity investments growing, Pelorus is gearing up for major expansions.
+“The size of projects over time has increased, the importance given to cybercrime and digital forensics has manifolded.”
+The company sees the market accelerating rapidly:
+“I see a lot of projects being implemented by Pelorus over the next few years, it’s a natural progression.”
+While new partnerships are on the horizon, Kaushal remains tight-lipped:
+“The answer is yes. I just don’t want to talk about it right now.”
+Conclusion: Pelorus Signals a New Era for India’s Cybersecurity Channel
+As India battles a rising tide of cybercrime, misinformation, and emerging threats such as drones, technology alone is not enough. What agencies require is a partner ecosystem that understands national-scale challenges, integrates diverse technologies, and provides continuous enablement.
+Pelorus Technologies’ model, grounded in deep forensics expertise, tight OEM partnerships, and a strong integration-first approach, is becoming a blueprint for the next generation of cybersecurity channel players.
+Kaushal’s closing remarks capture the moment well:
+“This market is set to grow, you are going to see an exponential growth in the digital forensics domain and the cyber forensics domain, we are super excited.”
+For India’s channel ecosystem, the message is clear: the future belongs to partners who can innovate, integrate and scale with the nation’s cybersecurity ambitions.
+
+Read more
+How AI-driven cybersecurity is redefining B2B ecosystem?
+GPT-5.1, a new chapter in Developer AI with agentic capabilities
+How Hitachi Vantara empowering green storage for AI-driven enterprises
+How AI Is empowering SMBs to redefine customer experience
+
+Author
+Bharti Trehan
+
+Bharti Trehan is a technology journalist with DQ Channels and a contributor to Dataquest. She covers the IT channel partner ecosystem, along with emerging areas such as AI, cybersecurity, and cloud. Her work focuses on industry trends, partner strategies, and the evolving dynamics of the technology landscape.
+
+All articles by Bharti Trehan 661 articles
+
+Previous article GPT-5.1, a new chapter in Developer AI with agentic capabilities
+Next article Quick Heal version 26: anti-fraud, dark-web monitoring and partner growth
+
+In this article
+
+Latest updates
+Past 7 Days
+
+01
+CynLr and Tech Mahindra partnership to deliver adaptive, AI-powered automation for global manufacturing
+News Dec 11, 2026
+
+02
+India cybersecurity market services reach USD 21.29 billion estimate in FY2026 after growing at 24.8% CAGR
+News Dec 11, 2026
+
+03
+Sandisk Tokenomics 2030 Report Forecasts Massive Surge in Global AI Token Generation
+News Dec 11, 2026
+
+04
+Aziro UK and Smarter Planet Solutions Partnership Bridges Digital Transformation, Strategy, and Delivery
+News Dec 11, 2026
+
+05
+Horizon3 strengthens APJ channel leadership with Dylan Morison appointment
+News Dec 11, 2026
+
+Related
+Related Topics & Further Reading
+More from DQ Channels on this subject.
+
+Emerging Tech
+Cybersecurity in India: Why cyber resilience matters
+
+As AI and cloud adoption expand, cyber risks increase; Indian businesses must move beyond prevention to resilience. Commvault, Hitachi Vantara and Orient Technologies leaders explain the role of recovery, threat intelligence and IT partners.
+
+Emerging Tech
+AI cybersecurity threats: Attila Torok on SMB security and channel services
+
+AI is making cyberattacks faster, putting pressure on SMBs to strengthen identity security, patch vulnerabilities quickly and secure remote access. GoTo CISO Attila Torok explains how channel partners can move towards recurring cybersecurity services.
+
+Emerging Tech
+AI Delivers Its Quickest ROI in ERP Back-Office Operations
+
+AI delivers the fastest ROI in ERP back-office operations like procurement, contract management, and inventory forecasting, says CETAS Co-Founder Kabilan Dhanashekar.
+
+Emerging Tech
+National Engineers’ Day 2026: How AI is reshaping engineering and B2B technology
+
+National Engineers’ Day 2026 highlights a changing role for engineers as AI, automation, robotics, IoT and digital infrastructure reshape B2B technology. Tech industry leaders shared their perspectives on the changing dynamics of engineering.
+
+Emerging Tech
+Siliconops bets on managed services, Sovereign Cloud and AI
+
+Siliconops is moving beyond traditional IT resale as managed services, Sovereign Cloud and AI reshape the channel. Shyam Gaidhane and Bappaditya Sarkar explain where partners can create value next.
+
+Emerging Tech
+Why AI-ready data centres need more than computing power
+
+Sumit Narayan of Mitsubishi Electric India explains how AI-ready data centres, intelligent cooling, automation and energy management will enable India's next phase of digital infrastructure while supporting sustainability goals.
+
+The DQ Channel / Newsletter
+
+The IT Channel, in Perspective.
+
+Channel leaders, their perspectives and emerging business opportunities, delivered weekly.
+
+Business email
+
+Subscribe
+
+Zero spam. Unsubscribe with one click anytime.
+
+Subscribe
+
+Stay connected. Stay informed. Stay ahead.
+
+Your gateway to the latest IT channel news, digital magazine editions and professional WhatsApp community updates.
+
+Three subscriptions.
+One registration.
+Completely free.
+
+Subscribe to DQChannels
+
+Tell us a little about yourself and choose how you would like to stay connected.
+
+Full name *
+
+Business email address *
+
+Mobile Number * (WhatsApp-registered number if opting for WhatsApp)
+
+Company / Organisation name *
+
+Designation *
+
+City *
+
+Choose your subscriptions *
+DQChannels Newsletter IT channel news, partner developments and market insights
+DQChannels Digital Magazine Receive free digital magazine editions featuring interviews, analysis and exclusive industry reports.
+DQChannels WhatsApp Community Get curated IT industry updates and opportunities to engage with the professional community
+
+Leave this empty
+
+Subscribe Now
+
+I have read the Privacy Policy and agree to the Terms of Use . I consent to DQChannels using my information to provide the subscriptions I have selected.
+Free subscriptions. No spam. Manage your preferences or unsubscribe anytime.
+
+✓
+Thank you
+
+Read the magazine
+Join the WhatsApp Community
+Close
+
+Complete your DQ Channels profile to get the digital magazine and newsletter.
+Complete now
+
+Independent technology journalism for India's enterprise and channel community — covering AI, devices, and the business of technology.
+
+Join WhatsApp Community
+
+Quick Links
+- Tech News
+- Cloud
+- Partner
+- IT Brands
+- Insights
+- Partner Spotlight
+- News Archives
+
+DQWeek
+- VAR
+- Resellers
+- Magazine
+- DQWeek Archive
+
+Company
+About Us
+Contact Us
+Media Contacts
+
+Our Brand
+PCQuest
+Voice&Data
+CIOL
+DQChannels
+The DQWeek
+CyberAstro
+
+© 2026 DQ Channels. All rights reserved.
+
+Privacy Policy Terms of Service
+

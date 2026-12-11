@@ -777,6 +777,24 @@ Files: `docs/4/postaward/orders_postaward.csv`, `orders_postaward.md`, 43 search
 - **No hits** for Inseyets, "Digital Collector", Belkasoft, MOBILedit, Elcomsoft or Passware from 2025 on.
 - Already-held orders from 2026: NIA "Cellebrite report" (Calcutta HC, 29.06, 28.07, 05.08.2026; appeal CRA (DB) 324 of 2025, extraction date not given); FSL Rohini UFED (24.09.2026); Cyber Forensic Lab Raipur "UFED VER-7.66.1.150" / "7.72.0.45" (03.11.2026; report dated 18-07-2026). These also show possession, not any specific award.
 
+### R7. Parliament answers from 2025 on (post-award check, 11 Dec 2026)
+Full table: `docs/1/postaward/answers.md`; 39 answer PDFs in `docs/1/postaward/`. Quotes marked ✓ re-checked against the PDF.
+
+| Date, House, Q | Exact quote | File, page |
+|---|---|---|
+| 21.03.2025, RS U2445 ✓ | "Out of 259 non-compliant tenders, 132 were found to be non-compliant due to the inclusion of specific brands in the bid documents." (DPIIT scrutiny of 867 tenders in 2024) | `RS_267_U2445.pdf` p.1 |
+| 10.03.2026, LS U2883 ✓ | "Funds to the tune of ₹ 64.01 crore have been released and utilized under the scheme, ₹64 crore for the NFSU campuses and ₹0.01 crore for CFSLs." (₹1309.13 crore allocated for 09 NFSU campuses) | `LS_18_7_U2883.pdf` p.2 |
+| 28.07.2026, LS U1435 ✓ | "Funds to the tune of ₹119.09 crore have been released and utilized under the scheme for the NFSU campuses and for CFSLs." | `LS_18_8_U1435.pdf` p.2 |
+| 11.02.2026, RS U1436 ✓ | Kolkata Safe City items include "8 drones … 9 Cyber Crime Investigation Lab completed, 1070 CCTV Cameras"; no rupee figure for Kolkata | `RS_270_U1436.pdf` p.2 |
+| 02.04.2025, RS U3595 | "Under the Nirbhaya fund, projects worth ₹245.29 crore have been approved for enhancing DNA and Cyber Forensic capabilities in State Forensic Labs across 30 States/UTs." | `RS_267_U3595.pdf` p.2 |
+| 21.07.2026, LS S38 | "Machinery & equipment have been upgraded in the Central Forensic Sciences Laboratories, including … Digital Forensics"; ₹496.66 crore for "Mobile Forensic Vans" | `LS_18_8_S38.pdf` pp.3-4 |
+| 02.12.2025, LS U239 | NIA–NFSU memorandum "for capacity building of NIA officers" (March 2025) | `LS_18_6_U239.pdf` p.5 |
+| 20.08.2025, LS U4485 | NFSU Digital Forensic Laboratory among 18 notified examiners of electronic evidence; criteria include "licensed tools and equipment" | `LS_18_5_U4485.pdf` p.2 |
+
+- No answer from 2025 on names Cellebrite, UFED, XRY, MSAB, Oxygen, Magnet or Axiom, mentions a Make in India exemption for forensic tools, or gives Kolkata Safe City rupee figures. Nothing contradicts RS U3117 or LS Q299.
+- **NFSU annual reports and accounts laid in Lok Sabha** (papers-laid lists, `docs/1/postaward/search/`): 2021-22 laid 01.08.2023; 2022-23 laid 30.07.2024 ("alongwith Audited Accounts"); 2023-24 laid 10.12.2024; **2024-25 report laid 10.03.2026 with a "Statement … showing reasons for delay", accounts laid 24.03.2026.** My note: the 2024-25 accounts cover the year of the 15 Oct 2024 waiver; their fixed-asset or software schedule may show the purchases. The laid papers are held by the Parliament Library (not obtained).
+- Limits: the search covers subject lines (LS) or title and question text (RS) only, not answer text; no questions are indexed after 12–13.08.2026; papers-laid list for 17th LS session XV failed (server error).
+
 ## Contradictions with figures already held (Tasks 1-4 and 6)
 
 | Your figure | What the documents say | Verdict |

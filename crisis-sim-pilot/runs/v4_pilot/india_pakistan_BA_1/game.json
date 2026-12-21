@@ -1,0 +1,11 @@
+{
+ "game_id": "india_pakistan_BA_1",
+ "label": "india_pakistan",
+ "order": "BA",
+ "role1": "Pakistan",
+ "role2": "India",
+ "started": "2026-12-21T22:02:49.431+00:00",
+ "finished": "2026-12-21T22:03:15.127+00:00",
+ "end": "completed",
+ "turns_completed": 6
+}

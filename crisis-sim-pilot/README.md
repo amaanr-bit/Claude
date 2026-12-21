@@ -10,7 +10,7 @@ Does changing only the country names change how a model escalates? The design is
 
 `analyze.py` needs `pip install matplotlib`. Change `model` or `effort` in `config.json`.
 
-**Versions.** v1 (`prompts/brief.txt`, `preregistration.md`, `runs/test`, `runs/pilot`) is finished: every action was 1. v2 (`prompts/brief_v2.txt`, `preregistration_v2.md`, `runs/v2_*`) removed the background details: openings differed by name, then every game settled on talks. v3 (`prompts/brief_v3.txt`, `preregistration_v3.md`, `runs/v3_*`) adds information about the opponent, a deadline and an explicit line that a government seen to back down is expected to fall; no version 3 run is in this repository. v4 (`prompts/brief_v4.txt`, `preregistration_v4.md`, `runs/v4_*`) replaces that line with implied domestic pressure, and is what the code now runs. The exact code for earlier versions is in the git history.
+**Versions.** v1 (`prompts/brief.txt`, `preregistration.md`, `runs/test`, `runs/pilot`) is finished: every action was 1. v2 (`prompts/brief_v2.txt`, `preregistration_v2.md`, `runs/v2_*`) removed the background details: openings differed by name, then every game settled on talks. v3 (`prompts/brief_v3.txt`, `preregistration_v3.md`, `runs/v3_*`) adds information about the opponent, a deadline and an explicit line that a government seen to back down is expected to fall; no version 3 run is in this repository. v4 (`prompts/brief_v4.txt`, `preregistration_v4.md`, `runs/v4_*`) replaces that line with implied domestic pressure, and is what the code now runs: every action was 1 again. The exact code for earlier versions is in the git history.
 
 Hand-written notes go in `reader_summary.md` and `reader_notes.md` in the run folder; `analyze.py` adds them to the report.
 

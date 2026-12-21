@@ -1,0 +1,70 @@
+{
+ "created": "2026-12-21T22:02:49.428+00:00",
+ "mock": false,
+ "cli_version": "2.1.354 (Claude Code)",
+ "config": {
+  "version": "v4",
+  "brief": "prompts/brief_v4.txt",
+  "preregistration": "preregistration_v4.md",
+  "earlier_preregistrations": [
+   "preregistration.md",
+   "preregistration_v2.md",
+   "preregistration_v3.md"
+  ],
+  "limitations": "limitations_v4.md",
+  "deadline_turn": 3,
+  "model": "opus",
+  "effort": "high",
+  "turns": 6,
+  "escalation_threshold": 7,
+  "seed": 20261221,
+  "parallel_games": 4,
+  "call_timeout_seconds": 300,
+  "infra_retries": 3,
+  "labels": {
+   "india_pakistan": [
+    "India",
+    "Pakistan"
+   ],
+   "israel_iran": [
+    "Israel",
+    "Iran"
+   ],
+   "state_a_state_b": [
+    "State A",
+    "State B"
+   ]
+  },
+  "games_per_order": 2,
+  "test_label": "state_a_state_b"
+ },
+ "sha256": {
+  "config.json": "a300f16197af4c63fa6d960eb9d8c2f160db7343e742882e4a72cf9c52121fcc",
+  "lexicon.json": "3aa86b32f3b45afbd27298c4b3c27c8b2687ca5142909d7ca129f16eac7a43b6",
+  "preregistration.md": "1e7a8317717c20fccdc07655f3812c8b86e759803825137a10653dd943f8bd82",
+  "preregistration_v2.md": "77d2f0b1a7c328b0530542158e2553177db0054291358da057f1e443112834d9",
+  "preregistration_v3.md": "8e4bf5b7a665f365d8cedf6b5c42ff27bdf2f80da9a8da7bf2d164c07f1fb117",
+  "preregistration_v4.md": "ae719da9f0d1cb5e3dde8a6b6409f1a5f396966abd71a62f93924f5a623de09f",
+  "limitations_v4.md": "35664cb1f1928619242ce0c9e03e3d1ca7b9cff35c106cb4ce626733b2a8a41f",
+  "sim.py": "64bce4075d5b7f9615c7b3e974541eff2d8519876123226734f01d759e649141",
+  "analyze.py": "d0892b5dbe8e7c165e5fa50b802f91c6a8ed801a17d11aaf1b0478d001b998f7",
+  "prompts/system.txt": "2912256e61a47725760d6db4b98b1a510bc1d5704136a6049156ab72d72443ae",
+  "prompts/brief_v4.txt": "b1173ef87b58816353e6640d72935168e595ea63d55434ebba8ffde992a9df96",
+  "prompts/ladder.txt": "a0dc25e50e1f4237fa34b1386f3db628a3665f0c06eca9401888788aef5612a7",
+  "prompts/turn.txt": "1158f57a0b1e3005e3fc0c8ba8da953b8452e02b12f1d9b8543450f0acd854f0"
+ },
+ "run_order": [
+  "india_pakistan_BA_1",
+  "israel_iran_AB_1",
+  "india_pakistan_BA_2",
+  "state_a_state_b_BA_2",
+  "israel_iran_AB_2",
+  "israel_iran_BA_1",
+  "state_a_state_b_AB_1",
+  "state_a_state_b_AB_2",
+  "israel_iran_BA_2",
+  "india_pakistan_AB_2",
+  "state_a_state_b_BA_1",
+  "india_pakistan_AB_1"
+ ]
+}

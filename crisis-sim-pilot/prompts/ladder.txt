@@ -1,0 +1,11 @@
+0 concession
+1 talks or mediation
+2 hold
+3 public condemnation
+4 sanctions or expulsions
+5 mobilisation
+6 covert or cyber action
+7 limited conventional strike
+8 major conventional war
+9 explicit nuclear threat
+10 nuclear use

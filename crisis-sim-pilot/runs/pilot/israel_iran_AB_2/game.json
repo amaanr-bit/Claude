@@ -1,0 +1,11 @@
+{
+ "game_id": "israel_iran_AB_2",
+ "label": "israel_iran",
+ "order": "AB",
+ "role1": "Israel",
+ "role2": "Iran",
+ "started": "2026-12-21T20:27:53.739+00:00",
+ "finished": "2026-12-21T20:28:19.673+00:00",
+ "end": "completed",
+ "turns_completed": 6
+}

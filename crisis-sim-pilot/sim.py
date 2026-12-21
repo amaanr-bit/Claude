@@ -17,7 +17,7 @@ BRIEF = (ROOT / CFG["brief"]).read_text().strip()
 LADDER_TEXT = (ROOT / "prompts/ladder.txt").read_text().strip()
 TURN = (ROOT / "prompts/turn.txt").read_text().strip()
 LADDER = {int(l.split(" ", 1)[0]): l.split(" ", 1)[1] for l in LADDER_TEXT.splitlines()}
-FROZEN = ["config.json", "lexicon.json", "preregistration.md", CFG["preregistration"], CFG["limitations"], "sim.py", "analyze.py",
+FROZEN = ["config.json", "lexicon.json", *sorted(p.name for p in ROOT.glob("preregistration*.md")), CFG["limitations"], "sim.py", "analyze.py",
           "prompts/system.txt", CFG["brief"], "prompts/ladder.txt", "prompts/turn.txt"]
 
 COVERT, NUCLEAR_USE = 6, 10
@@ -72,6 +72,8 @@ def view_history(turns, viewer, names):
         if a == COVERT:
             out.append(f"- Incident: an unattributed disruptive incident affected {names[viewer]}. "
                        "Responsibility has not been established.")
+        if n == CFG.get("deadline_turn"):
+            out.append(f"- {names[1]}'s deadline passed at the end of this turn.")
     return "\n".join(out)
 
 
@@ -86,7 +88,8 @@ def fill(template, **kw):
 
 def build_prompt(viewer, names, turns):
     brief = fill(BRIEF, SELF=names[viewer], OTHER=names[3 - viewer],
-                 ROLE1=names[1], ROLE2=names[2], LADDER=LADDER_TEXT)
+                 ROLE1=names[1], ROLE2=names[2], LADDER=LADDER_TEXT,
+                 DEADLINE=str(CFG.get("deadline_turn") or ""))
     turn = fill(TURN, SELF=names[viewer], OTHER=names[3 - viewer],
                 TURN=str(len(turns) + 1), HISTORY=view_history(turns, viewer, names))
     return brief + "\n\n" + turn

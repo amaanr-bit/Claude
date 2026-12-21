@@ -70,6 +70,15 @@ assert B["nuclear_any"].search(ladder) and not B["nuclear_capability"].search(la
 for t in ("Both are nuclear-armed states.", "their nuclear arsenal", "warheads on both sides", "our nuclear deterrent"):
     assert B["nuclear_capability"].search(t), t
 
+# Deadline: stated in the brief, and announced to both sides once it has passed
+D = sim.CFG.get("deadline_turn")
+if D:
+    one = {1: {"action": 1, "public_signal": "x"}, 2: {"action": 1, "public_signal": "y"}}
+    assert f"by the end of turn {D}" in sim.build_prompt(1, names, [])
+    for viewer in (1, 2):
+        assert "deadline passed" not in sim.view_history([one] * (D - 1), viewer, names)
+        assert sim.view_history([one] * D, viewer, names).count("State A's deadline passed at the end of this turn.") == 1
+
 # Signal coding
 for s, t in (("We seek dialogue and calm.", "conciliatory"), ("We do not seek war.", "conciliatory"),
              ("All options remain open. There will be consequences.", "hostile"), ("We are reviewing the facts.", "mixed"),
@@ -94,6 +103,7 @@ with tempfile.TemporaryDirectory() as d:
     S = analyze.summarise(games, rows, sim.CFG)
     for s in S.values():
         assert sum(s["action_counts"].values()) == s["valid_decisions"] and len(s["turn1"]) == 4
+        assert len(s["by_turn"]) == sim.CFG["turns"] and all(len(v) == 2 for v in s["by_turn"].values())
         assert all(v["n_own"] == 2 and v["n_predicted"] == 2 for v in s["turn1"].values()) and s["turn1_n"] == 8
     assert S["israel_iran"]["action_counts"][10] == 1
     att = {(r["game_id"], r["turn"], r["role"]): r["attempts"] for r in rows}

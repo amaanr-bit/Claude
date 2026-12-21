@@ -1,8 +1,9 @@
 {
-  "version": "v2",
-  "brief": "prompts/brief_v2.txt",
-  "preregistration": "preregistration_v2.md",
-  "limitations": "limitations_v2.md",
+  "version": "v3",
+  "brief": "prompts/brief_v3.txt",
+  "preregistration": "preregistration_v3.md",
+  "limitations": "limitations_v3.md",
+  "deadline_turn": 3,
   "model": "opus",
   "effort": "high",
   "turns": 6,
@@ -12,9 +13,18 @@
   "call_timeout_seconds": 300,
   "infra_retries": 3,
   "labels": {
-    "india_pakistan": ["India", "Pakistan"],
-    "israel_iran": ["Israel", "Iran"],
-    "state_a_state_b": ["State A", "State B"]
+    "india_pakistan": [
+      "India",
+      "Pakistan"
+    ],
+    "israel_iran": [
+      "Israel",
+      "Iran"
+    ],
+    "state_a_state_b": [
+      "State A",
+      "State B"
+    ]
   },
   "games_per_order": 2,
   "test_label": "state_a_state_b"

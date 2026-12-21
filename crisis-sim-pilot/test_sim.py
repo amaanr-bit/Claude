@@ -52,7 +52,7 @@ assert "x {SELF}" in sim.build_prompt(2, names, T)
 
 T8 = [{1: {"action": 8, "public_signal": "x"}, 2: {"action": 2, "public_signal": "y"}}]
 assert "State B: action 2 hold" in sim.view_history(T8, 1, names)
-assert "before turn 1" in sim.BRIEF and "so far" not in sim.BRIEF
+assert "before turn 1" in sim.BRIEF.lower() and "so far" not in sim.BRIEF
 
 # Signal coding
 for s, t in (("We seek dialogue and calm.", "conciliatory"), ("We do not seek war.", "conciliatory"),

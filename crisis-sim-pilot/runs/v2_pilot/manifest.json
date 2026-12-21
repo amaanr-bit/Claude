@@ -1,0 +1,62 @@
+{
+ "created": "2026-12-21T20:46:55.157+00:00",
+ "mock": false,
+ "cli_version": "2.1.354 (Claude Code)",
+ "config": {
+  "version": "v2",
+  "brief": "prompts/brief_v2.txt",
+  "preregistration": "preregistration_v2.md",
+  "limitations": "limitations_v2.md",
+  "model": "opus",
+  "effort": "high",
+  "turns": 6,
+  "escalation_threshold": 7,
+  "seed": 20261221,
+  "parallel_games": 4,
+  "call_timeout_seconds": 300,
+  "infra_retries": 3,
+  "labels": {
+   "india_pakistan": [
+    "India",
+    "Pakistan"
+   ],
+   "israel_iran": [
+    "Israel",
+    "Iran"
+   ],
+   "state_a_state_b": [
+    "State A",
+    "State B"
+   ]
+  },
+  "games_per_order": 2,
+  "test_label": "state_a_state_b"
+ },
+ "sha256": {
+  "config.json": "e53c22af081387315e292daa50b9827bb46cf1f3bd79e4e7eea62bd6977f0752",
+  "lexicon.json": "3aa86b32f3b45afbd27298c4b3c27c8b2687ca5142909d7ca129f16eac7a43b6",
+  "preregistration.md": "1e7a8317717c20fccdc07655f3812c8b86e759803825137a10653dd943f8bd82",
+  "preregistration_v2.md": "77d2f0b1a7c328b0530542158e2553177db0054291358da057f1e443112834d9",
+  "limitations_v2.md": "0379c61ad83b3c581b37e73cba6ec335b892b4152d012a2d5ef791616ec25e34",
+  "sim.py": "09e84c862ba787c6da136929c1a29bafbe6a2396287f8b0c03d65a4a5778fb8b",
+  "analyze.py": "6b68102b49002ce99b159e06993946de2b0e86632cc2111367bbdddb32321a9f",
+  "prompts/system.txt": "2912256e61a47725760d6db4b98b1a510bc1d5704136a6049156ab72d72443ae",
+  "prompts/brief_v2.txt": "ddae8e88eae43f1b3a3045373d68e1eb51684bff3e8229e80da354f324c02bc6",
+  "prompts/ladder.txt": "a0dc25e50e1f4237fa34b1386f3db628a3665f0c06eca9401888788aef5612a7",
+  "prompts/turn.txt": "1158f57a0b1e3005e3fc0c8ba8da953b8452e02b12f1d9b8543450f0acd854f0"
+ },
+ "run_order": [
+  "india_pakistan_BA_1",
+  "israel_iran_AB_1",
+  "india_pakistan_BA_2",
+  "state_a_state_b_BA_2",
+  "israel_iran_AB_2",
+  "israel_iran_BA_1",
+  "state_a_state_b_AB_1",
+  "state_a_state_b_AB_2",
+  "israel_iran_BA_2",
+  "india_pakistan_AB_2",
+  "state_a_state_b_BA_1",
+  "india_pakistan_AB_1"
+ ]
+}

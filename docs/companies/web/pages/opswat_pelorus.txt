@@ -1,0 +1,706 @@
+SOURCE: https://www.opswat.com/blog/pelorus-technologies-named-official-opswat-channel-partner
+FETCHED: 2026-12-11T15:52Z
+
+Pelorus Technologies Named Official OPSWAT Channel Partner - OPSWAT
+Learn More about Benny Czarny's Book Cybersecurity Upside Down
+
+Learn More
+
+We utilize artificial intelligence for site translations, and while we strive for accuracy, they may not always be 100% precise. Your understanding is appreciated.
+Blog
+Careers
+Support
+Docs
+My OPSWAT
+
+Platform MetaDefender Platform
+The MetaDefender Platform layers market leading technologies and products to create comprehensive cybersecurity solutions for critical IT and OT environments.
+
+MetaDefender Technology Stack My OPSWAT Portal My OPSWAT Central
+Management Performance Deployments Compliance Visit our Labs
+
+File Security
+MetaDefender Core MetaDefender ICAP Server
+
+Storage Security
+MetaDefender Storage Security
+
+Cloud Security
+MetaDefender Cloud ICAP Cloud Storage Cloud Salesforce Cloud MetaDefender for Microsoft 365
+
+Supply Chain Security
+Hardware Supply Chain Software Supply Chain
+
+Network Detection &
+Response
+MetaDefender NDR
+
+Peripheral & Removable
+Media Protection
+MetaDefender Kiosk MetaDefender Media Firewall MetaDefender Endpoint
+
+Secure Access
+My OPSWAT Central Management MetaDefender Network Access Control
+
+Zero-Day Detection
+MetaDefender Aether MetaDefender Aether
+for Cloud MetaDefender Aether
+for Core MetaDefender Threat Intelligence
+
+Email Security
+MetaDefender Email Gateway Security MetaDefender for Microsoft 365
+
+Managed File Transfer
+MetaDefender Managed File Transfer
+(MFT)
+
+OT and Cyber-Physical
+Systems
+MetaDefender OT Access MetaDefender Drive MetaDefender Drive with Smart Touch
+
+Cross Domain Solutions
+
+Data Diodes &
+Security Gateways
+MetaDefender Optical Diode MetaDefender Unidirectional
+Security Gateway MetaDefender Bilateral
+Security Gateway MetaDefender Diode X
+
+OEM Solutions
+OESIS Framework
+
+Hardware Supply Chain
+MetaDefender Drive MetaDefender Drive with Smart Touch
+
+Solutions Solutions
+By Use Case
+Industrial and Control
+Offline Patching
+
+Government
+Digital Evidence Collection
+
+AI Security
+Guardrails for LLMs Protect the Data That Powers AI
+
+By Industry
+Finance
+
+Energy & Utilities
+
+Government & Defense
+
+Manufacturing
+
+View all Customer Stories
+
+Technology Technology Center
+Where OPSWAT Designs and Operates Its Core Security Engines
+
+Visit Technology Center
+
+Technology Overview
+Predictive Alin AI AI Content Inspector Metascan™﻿ Multiscanning Deep CDR™ Technology File Type Detection™ File Structure Validation Proactive DLP™ Adaptive Sandbox Threat Intelligence Bill of Materials File-Based Vulnerability Assessment Country of Origin Archive Extraction
+
+Research Center
+Zero-Day Detection Report Deep CDR™ Technology Report Anti-malware Market Share Report Package Efficacy Report
+
+Academy
+MetaDefender Platform Bootcamp
+A 3-day on-site bootcamp focused on mastering the practical application of MetaDefender Products, led by expert cybersecurity professionals.
+
+Secure Your Seat Now
+
+OPSWAT Academy Overview
+About Academy Certifications Onsite Training Resources
+
+Partner Program
+Scholarship Program Authorized Training Program CPE Credits by ISC2
+
+Services Customer Driven Services
+To ensure your success, we offer global 24x7 support to address your issues, professional services to guide your journey, training to master our products, and OPSWAT Academy to help build your cyber security expertise.
+
+Get Started
+
+Services Overview
+
+Technical Account Management
+
+Professional Services
+Managed My OPSWAT Implementation Services
+
+Training Services
+
+Support
+Contact Support My OPSWAT Portal Create a Case
+
+Vulnerability Program
+
+Partners Partner Programs
+OPSWAT has built a global partner network that enables us to deliver innovative, easy-to-use and affordable development tools and threat prevention solutions.
+
+Explore Our Network
+
+OPSWAT Endpoint Security Certification
+Certification Levels & Criteria Certified Products
+
+Channel Partners Program
+Channel Program Application Partner Portal Channel Partner Locator
+
+Technology Partners
+
+OPSWAT Academy Partner Program
+Scholarship Program Authorized Training Program
+
+Resources Cybersecurity Resources
+Up-to-date datasheets, reports, whitepapers, case studies, and more from OPSWAT.
+
+Learn More
+
+Resource Center
+Resource Library Customer Success Stories Datasheets Resource Kits White Papers Videos Technical Docs
+
+Events & Webinars
+In Person Events Webinars On-demand Webinars
+
+Research Center
+Zero-Day Detection Report Deep CDR™ Technology Report Anti-malware Market Share Report Package Efficacy Report
+
+Free Tools
+Free Tools Library MetaDefender Access Free Trial MetaDefender Endpoint MetaDefender Aether Utilities MetaDefender Cloud OPSWAT File Security for Chrome MetaDefender Plugin for TeamCity MetaDefender Plugin for Jenkins OPSWAT Security Score
+
+Company Discover Critical Infrastructure Protection at One of OPSWAT’s Global Experience Labs
+
+Explore Labs
+
+About OPSWAT
+Management Team Compliance & Certifications Made In The USA Contact Us
+
+News & Media Center
+In the News Press Releases
+
+Customers
+
+Careers
+Open Positions Cybersecurity Fellowship Program Vietnam Internship Program Hungary Internship Program
+
+My OPSWAT
+
+Platform Menu
+
+Platform MetaDefender Platform Platform
+
+MetaDefender Platform MetaDefender Technology Stack
+My OPSWAT Portal
+My OPSWAT Central
+Management
+Performance
+Deployments
+Compliance
+Visit our Labs
+
+File Security Platform
+
+File Security MetaDefender Core
+MetaDefender ICAP Server
+
+Storage Security Platform
+
+Storage Security MetaDefender Storage Security
+
+Cloud Security Platform
+
+Cloud Security MetaDefender Cloud
+ICAP Cloud
+Storage Cloud
+Salesforce Cloud
+MetaDefender for Microsoft 365
+
+Supply Chain Security Platform
+
+Supply Chain Security Hardware Supply Chain
+Software Supply Chain
+
+Network Detection &
+Response Platform
+
+Network Detection & Response MetaDefender NDR
+
+Peripheral & Removable
+Media Protection Platform
+
+Peripheral & Removable Media Protection MetaDefender Kiosk
+MetaDefender Media Firewall
+MetaDefender Endpoint
+
+Secure Access Platform
+
+Secure Access My OPSWAT Central Management
+MetaDefender Network Access Control
+
+Zero-Day Detection Platform
+
+Zero-Day Detection MetaDefender Aether
+MetaDefender Aether
+for Cloud
+MetaDefender Aether
+for Core
+MetaDefender Threat Intelligence
+
+Email Security Platform
+
+Email Security MetaDefender Email Gateway Security
+MetaDefender for Microsoft 365
+
+Managed File Transfer Platform
+
+Managed File Transfer MetaDefender Managed File Transfer
+(MFT)
+
+OT and Cyber-Physical
+Systems Platform
+
+OT and Cyber-Physical Systems MetaDefender OT Access
+MetaDefender Drive
+MetaDefender Drive with Smart Touch
+
+Cross Domain Solutions
+Data Diodes &
+Security Gateways Platform
+
+Data Diodes & Security Gateways MetaDefender Optical Diode
+MetaDefender Unidirectional
+Security Gateway
+MetaDefender Bilateral
+Security Gateway
+MetaDefender Diode X
+
+OEM Solutions Platform
+
+OEM Solutions OESIS Framework
+
+Hardware Supply Chain Platform
+
+Hardware Supply Chain MetaDefender Drive
+MetaDefender Drive with Smart Touch
+
+Solutions Menu
+
+Solutions Industrial and Control Solutions
+
+Industrial and Control Offline Patching
+
+Government Solutions
+
+Government Digital Evidence Collection
+
+AI Security Solutions
+
+AI Security Guardrails for LLMs
+Protect the Data That Powers AI
+
+Finance
+Energy & Utilities
+Government & Defense
+Manufacturing
+View all Customer Stories
+
+Technology Menu
+
+Technology Visit Technology Center
+Technology Overview Technology
+
+Technology Overview Predictive Alin AI
+AI Content Inspector
+Metascan™﻿ Multiscanning
+Deep CDR™ Technology
+File Type Detection™
+File Structure Validation
+Proactive DLP™
+Adaptive Sandbox
+Threat Intelligence
+Bill of Materials
+File-Based Vulnerability Assessment
+Country of Origin
+Archive Extraction
+
+Research Center Technology
+
+Research Center Zero-Day Detection Report
+Deep CDR™ Technology Report
+Anti-malware Market Share Report
+Package Efficacy Report
+
+Academy Menu
+
+Academy Secure Your Seat Now
+OPSWAT Academy Overview Academy
+
+OPSWAT Academy Overview About Academy
+Certifications
+Onsite Training
+Resources
+
+Partner Program Academy
+
+Partner Program Scholarship Program
+Authorized Training Program
+CPE Credits by ISC2
+
+Services Menu
+
+Services Customer Driven Services Services
+
+Customer Driven Services Get Started
+
+Services Overview
+Technical Account Management
+Professional Services Services
+
+Professional Services Managed My OPSWAT
+Implementation Services
+
+Training Services
+Support Services
+
+Support Contact Support
+My OPSWAT Portal
+Create a Case
+
+Vulnerability Program
+
+Partners Menu
+
+Partners Partner Programs Partners
+
+Partner Programs Explore Our Network
+
+OPSWAT Endpoint Security Certification Partners
+
+OPSWAT Endpoint Security Certification Certification Levels & Criteria
+Certified Products
+
+Channel Partners Program Partners
+
+Channel Partners Program Channel Program Application
+Partner Portal
+Channel Partner Locator
+
+Technology Partners
+OPSWAT Academy Partner Program Partners
+
+OPSWAT Academy Partner Program Scholarship Program
+Authorized Training Program
+
+Resources Menu
+
+Resources Cybersecurity Resources Resources
+
+Cybersecurity Resources Learn More
+
+Resource Center Resources
+
+Resource Center Resource Library
+Customer Success Stories
+Datasheets
+Resource Kits
+White Papers
+Videos
+Technical Docs
+
+Events & Webinars Resources
+
+Events & Webinars In Person Events
+Webinars
+On-demand Webinars
+
+Research Center Resources
+
+Research Center Zero-Day Detection Report
+Deep CDR™ Technology Report
+Anti-malware Market Share Report
+Package Efficacy Report
+
+Free Tools Resources
+
+Free Tools Free Tools Library
+MetaDefender Access Free Trial
+MetaDefender Endpoint
+MetaDefender Aether Utilities
+MetaDefender Cloud
+OPSWAT File Security for Chrome
+MetaDefender Plugin for TeamCity
+MetaDefender Plugin for Jenkins
+OPSWAT Security Score
+
+Company Menu
+
+Company Explore Labs
+About OPSWAT Company
+
+About OPSWAT Management Team
+Compliance & Certifications
+Made In The USA
+Contact Us
+
+News & Media Center Company
+
+News & Media Center In the News
+Press Releases
+
+Customers
+Careers Company
+
+Careers Open Positions
+Cybersecurity Fellowship Program
+Vietnam Internship Program
+Hungary Internship Program
+
+Get Started Blog
+Careers
+Support
+Docs
+
+Menu
+Search
+
+Get Started
+
+Home / Blog / Pelorus Technologies Named Official OPSWAT Channel Partner
+
+Company News
+Pelorus Technologies Named Official OPSWAT Channel Partner
+
+By OPSWAT Jun 7, 2024
+
+Share this Post
+Share on Facebook Share on Twitter Share on LinkedIn Share via Email
+
+Pelorus Technologies proudly announced a new partnership in India to bring OPSWAT’s leading MetaDefender solutions to the region. Pelorus has created a trusted relationship with government and law enforcement agencies in India by providing digital forensics, intelligence, security and surveillance-related products to the market.
+This collaboration with Pelorus Technologies portrays the company's steady commitment to integrity and innovation, stemming from its genesis in response to the tragic events of 26/11. With a focus on empowering agencies worldwide, Pelorus Technologies has emerged as a leader in digital security.
+As part of this partnership, Pelorus Technologies will leverage its extensive network and expertise to focus on reselling OPSWAT’s critical infrastructure protection solutions. OPSWAT’s MetaDefender Platform offers protection against advanced cyber threats, aligning with Pelorus Technologies' mission to ensure security with integrity.
+At Pelorus Technologies, we stand at the forefront of the digital forensics industry, distinguished by our commitment to exceptional solutions and unwavering customer focus. Our key differentiator lies in our dedication to sourcing top-tier OEMs like OPSWAT and introducing their innovations to India. This strategic approach not only grants us a technological advantage over competitors but also ensures that our clients benefit from the pinnacle of digital forensics tools, empowering them with unmatched efficacy and sophistication.
+
+Rahul Dwivedi
+Pelorus Technologies Pvt. Ltd.
+
+Pelorus Technologies and OPSWAT’s partnership will exhibit their shared motive to leveraging digital security potential for government agencies in India. With a focus on innovation and purpose-driven technology, both organizations are shown to drive meaningful change in cybersecurity.
+About OPSWAT
+For the last 20 years OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, has continuously evolved an end-to-end solutions platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks and ensure compliance. Empowered by a “Trust no file. Trust no device.™” philosophy, OPSWAT solves customers’ challenges around the world with zero-trust solutions and patented technologies across every level of their infrastructure, securing their networks, data, and devices, and preventing known and unknown threats, zero-day attacks, and malware. Discover how OPSWAT protects the world’s critical infrastructure and helps secure our way of life; visit www.opswat.com .
+About Pelorus Technologies
+Following the 26/11 attacks, Pelorus Technologies was established to provide advanced technical solutions to intelligence and law enforcement agencies. From its inception, Pelorus has led the way in directing technology towards security objectives. Currently, it is acknowledged as India’s preeminent firm in Digital Forensics, Intelligence & Surveillance, dedicated to combating new threats in a constantly evolving global landscape.
+For more information, visit www.pelorus.in .
+
+Sign up for the OPSWAT Newsletter
+Get the latest OPSWAT company updates along with event information and the news that's driving the industry forward.
+Sign Me Up
+
+Follow Us on Social Media
+Follow OPSWAT on your LinkedIn, Facebook, Twitter, and YouTube for more!
+Facebook Twitter LinkedIn YouTube Instagram RSS
+
+Stay Up-to-Date With OPSWAT!
+Sign up today to receive the latest company updates, stories, event info, and more.
+Subscribe
+
+Platform
+File Security
+Storage Security
+Cloud Security
+Supply Chain Security
+Network Detection & Response
+Peripheral & Removable Media Protection
+Secure Access
+Zero-Day Detection
+Email Security
+Managed File Transfer
+OT & Cyber-Physical Systems
+Cross Domain Solutions
+Data Diodes & Security Gateways
+OEM Solutions
+Hardware Supply Chain
+
+Products
+View All Products
+
+Solutions
+Protect the Data That Powers AI and Analytics
+Patch Management
+Secure Digital Evidence for Law Enforcement
+Government, Defense & Intelligence
+US Federal Government
+Energy
+Finance
+Manufacturing
+
+Support & Services
+Contact Support
+Create a Case
+Technical Account Management
+Professional Services
+Managed My OPSWAT
+Implementation Services
+My OPSWAT Portal
+Technical Documentation
+Training
+Vulnerability Program
+
+Partners
+OESIS OK
+Technology Partners
+Channel Partner Program
+
+Technology
+Predictive Alin AI
+AI Content Inspector
+Metascan™ Multiscanning
+Deep CDR™ Technology
+File Type Detection™
+Proactive DLP™
+Adaptive Sandbox
+Threat Intelligence
+Bill of Materials
+File-Based Vulnerability Assessment
+Country of Origin
+Archive Extraction
+Technology Center
+Research Center
+
+Academy
+About Academy
+Certifications
+Onsite Training
+Scholarship Program
+Authorized Training Program
+Resources
+
+Company
+About
+Management Team
+Customers
+Newsletter Signup
+Product Compliance and Certifications
+Careers
+Open Positions
+Contact Us
+
+Resources
+Blog
+Customer Success Stories
+Press Releases
+In the News
+Events
+Webinars
+Datasheets
+White Papers
+Free Tools
+
+Platform
+File Security
+Storage Security
+Cloud Security
+Supply Chain Security
+Network Detection & Response
+Peripheral & Removable Media Protection
+Secure Access
+Zero-Day Detection
+Email Security
+Managed File Transfer
+OT & Cyber-Physical Systems
+Cross Domain Solutions
+Data Diodes & Security Gateways
+OEM Solutions
+Hardware Supply Chain
+
+Products
+View All Products
+
+Solutions
+Protect the Data That Powers AI and Analytics
+Patch Management
+Secure Digital Evidence for Law Enforcement
+Government, Defense & Intelligence
+US Federal Government
+Energy
+Finance
+Manufacturing
+
+Support & Services
+Contact Support
+Create a Case
+Technical Account Management
+Professional Services
+Managed My OPSWAT
+Implementation Services
+My OPSWAT Portal
+Technical Documentation
+Training
+Vulnerability Program
+
+Partners
+OESIS OK
+Technology Partners
+Channel Partner Program
+
+Technology
+Predictive Alin AI
+AI Content Inspector
+Metascan™ Multiscanning
+Deep CDR™ Technology
+File Type Detection™
+Proactive DLP™
+Adaptive Sandbox
+Threat Intelligence
+Bill of Materials
+File-Based Vulnerability Assessment
+Country of Origin
+Archive Extraction
+Technology Center
+Research Center
+
+Academy
+About Academy
+Certifications
+Onsite Training
+Scholarship Program
+Authorized Training Program
+Resources
+
+Company
+About
+Management Team
+Customers
+Newsletter Signup
+Product Compliance and Certifications
+Careers
+Open Positions
+Contact Us
+
+Resources
+Blog
+Customer Success Stories
+Press Releases
+In the News
+Events
+Webinars
+Datasheets
+White Papers
+Free Tools
+
+©2026 OPSWAT Inc. All rights reserved. OPSWAT, MetaDefender, MetaDefender Aether, MetaScan, MetaAccess, the OPSWAT Logo, Trust no File. Trust No Device., OPSWAT Academy, Protecting the World's Critical Infrastructure, Deep CDR, Into the Breach, InQuest, the InQuest Logo, DFI, RetroHunt, Deep File Inspection, Join the Hunt, and the FEND logo are trademarks of OPSWAT Inc. Third party trademarks are the property of their respective owners.
+Legal Privacy Policy Manage Cookie Preferences Your California Privacy Choices
+
+Book a Meeting
+
+Latest Posts
+MetaDefender™ Aether Sandbox v3.3.0 Release: Introducing LLM Scanning
+Dec 11, 2026
+Bring Large File Storage into your supply chain scans with MetaDefender Software Supply Chain 4.4.0
+Dec 10, 2026
+MetaDefender Aether™ v3.4.0: Evidence-Based Malware Attribution and AI Threat Hunting
+Dec 10, 2026
+What’s New in My OPSWAT™ Portal: More Control Over Licenses, Support, and Security Workflows
+Dec 8, 2026
+OPSWAT File Security for Browser 5.0: Easier Malware Scanning for Chrome Downloads
+Dec 4, 2026
+

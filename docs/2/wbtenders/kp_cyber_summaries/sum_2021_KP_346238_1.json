@@ -1,0 +1,147 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "kmm-3OpGskrxaQI2L-A6DA",
+    "tenderId" : "2021_KP_346238_1",
+    "tenderRefNo" : "WBKP/CP/NIT-90/ITEMS FOR CYBER LAB/TEN",
+    "tenderTitle" : "WBKP/CP/NIT-90/ITEMS FOR CYBER LAB/TEN",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "8kVi9tddf_Y5cPG-OQQ-Kg",
+    "tenderStage" : "Bid_Opened_1",
+    "formOfContract" : "Item Wise",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Cancelled",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : null
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ {
+      "objectOne" : "Tender Cancelled corrigendum document - ",
+      "objectTwo" : {
+        "workItemArcId" : "cm35Bz7W8GmHAQAwHRrpSQ",
+        "tendertitle" : "Cancellation of Tender",
+        "description" : "Tender is hereby cancelled for want of requisite no. of technically qualified bids.",
+        "path" : "Cancellation.pdf",
+        "docsize" : 96.88,
+        "corrigendumType" : "Cancellation of Tender",
+        "corrReason" : "Minimum Bids Not Received",
+        "publishedDate" : 1644560332589,
+        "signingCertId" : 277459,
+        "signedBy" : "SOUMYENDRA KUMAR SEN",
+        "signedDate" : "11-Feb-2022 11:46 AM",
+        "workitemId" : "cm35Bz7W8GmHAQAwHRrpSQ",
+        "fileName" : "Cancellation.pdf",
+        "docCode" : "W6nD9ub8h8lEZ550L1gOKQ"
+      }
+    } ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "h8MAT_kxmaDnaQqT5HkVDQ",
+      "bidderNumber" : 2298282,
+      "bidderName" : "Krypton Systems",
+      "bidStatus" : "Admitted-Fee/PreQual/Technical",
+      "bidSubmittedDate" : "11-Nov-2021 05:32 PM",
+      "bidUpdatedDate" : "17-Nov-2021 03:21 PM",
+      "firstString" : "11-Nov-2021 05:32 PM",
+      "secondString" : "17-Nov-2021 03:21 PM"
+    }, {
+      "sno" : 2,
+      "id" : "2xNN_MMBkDHVkRek_bgt5Q",
+      "bidderNumber" : 2325254,
+      "bidderName" : "PASCAL COMPUTERS PRIVATE LIMITED",
+      "bidStatus" : "Admitted-Fee/PreQual/Technical",
+      "bidSubmittedDate" : "11-Nov-2021 07:04 PM",
+      "bidUpdatedDate" : "17-Nov-2021 03:21 PM",
+      "firstString" : "11-Nov-2021 07:04 PM",
+      "secondString" : "17-Nov-2021 03:21 PM"
+    }, {
+      "sno" : 3,
+      "id" : "ULFP_CH4keX1-1FaX1L6dw",
+      "bidderNumber" : 2308168,
+      "bidderName" : "Pelorus Technologies Private Limited",
+      "bidStatus" : "Admitted-Fee/PreQual/Technical",
+      "bidSubmittedDate" : "12-Nov-2021 02:52 PM",
+      "bidUpdatedDate" : "17-Nov-2021 03:21 PM",
+      "firstString" : "12-Nov-2021 02:52 PM",
+      "secondString" : "17-Nov-2021 03:21 PM"
+    }, {
+      "sno" : 4,
+      "id" : "y9YFoV65-nZNBT18sGbCWg",
+      "bidderNumber" : 2325052,
+      "bidderName" : "TIHOTS",
+      "bidStatus" : "Admitted-Fee/PreQual/Technical",
+      "bidSubmittedDate" : "11-Nov-2021 05:00 PM",
+      "bidUpdatedDate" : "17-Nov-2021 03:21 PM",
+      "firstString" : "11-Nov-2021 05:00 PM",
+      "secondString" : "17-Nov-2021 03:21 PM"
+    }, {
+      "sno" : 5,
+      "id" : "AOTpPhJ4ouTyw_5MrNRoDA",
+      "bidderNumber" : 2324467,
+      "bidderName" : "Webdesk Technologies Private Limited",
+      "bidStatus" : "Admitted-Fee/PreQual/Technical",
+      "bidSubmittedDate" : "12-Nov-2021 09:05 AM",
+      "bidUpdatedDate" : "17-Nov-2021 03:21 PM",
+      "firstString" : "12-Nov-2021 09:05 AM",
+      "secondString" : "17-Nov-2021 03:21 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "SOUMYENDRA KUMAR SEN",
+      "summary" : "TECHNICAL BIDS OF WBKP/CP/NIT-90/ITEMS FOR CYBER LAB/TEN HAVE\r\nBEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_664323.pdf",
+      "updatedDate" : "17-Nov-2021 03:21 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "17-Nov-2021 03:21 PM",
+      "signedBy" : "SOUMYENDRA KUMAR SEN"
+    },
+    "technicalEvalSummary" : null,
+    "financialOpeningSummary" : null,
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : [ {
+      "id" : "nvBVO1n5sf-6vMZ6WbQy0A",
+      "workitemArcId" : "cm35Bz7W8GmHAQAwHRrpSQ",
+      "corrigendumTitle" : "Cancellation of Tender",
+      "corrigendumDescription" : "Tender is hereby cancelled for want of requisite no. of technically qualified bids.",
+      "corrfileName" : "Cancellation.pdf",
+      "docSize" : 96.88,
+      "signingCertId" : 277459,
+      "currencyName" : "Cancellation of Tender",
+      "description" : "Minimum Bids Not Received",
+      "sno" : 1,
+      "pubDate" : "11-Feb-2022 11:48 AM",
+      "docCode" : "W6nD9ub8h8lEZ550L1gOKQ",
+      "signedDate" : "11-Feb-2022 11:46 AM",
+      "signedBy" : "SOUMYENDRA KUMAR SEN"
+    } ],
+    "showBidList" : true
+  }
+}

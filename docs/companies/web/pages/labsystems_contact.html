@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us | Lab Systems</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* --- PAGE SPECIFIC STYLES --- */
+    
+    /* Page Header */
+    .page-header {
+        background: linear-gradient(rgba(16, 42, 67, 0.9), rgba(16, 42, 67, 0.8)), url('https://images.unsplash.com/photo-1423666639041-f142fcb96319?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=tinysrgb&w=1920&fit=crop');
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        padding: 120px 0;
+        text-align: center;
+        color: var(--white);
+        position: relative;
+    }
+    .page-header h1 { font-size: 42px; font-weight: 700; margin-bottom: 10px; }
+    .breadcrumb { font-size: 14px; color: #B0C4DE; }
+    .breadcrumb span { color: var(--primary-color); }
+
+    /* Contact Info Cards Section */
+    .contact-info-section { padding: 80px 0; background-color: #f8f9fa; }
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    .info-card {
+        background: var(--white);
+        padding: 40px 30px;
+        border-radius: 8px;
+        border-bottom: 4px solid #920822;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: all 0.3s ease;
+        height: 100%;
+        box-sizing: border-box;
+    }
+    .info-card:hover {
+        transform: translateY(-10px);
+        border-bottom-color: var(--accent-red);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+    .info-icon {
+        width: 60px; height: 60px;
+        background-color: rgba(146, 8, 34, 0.1);
+        color: var(--accent-red);
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 24px;
+        margin: 0 auto 20px;
+    }
+    .info-card h3 { font-size: 20px; margin-bottom: 15px; color: var(--text-dark); }
+    .info-card p, .info-card a { font-size: 15px; color: black; line-height: 1.6; display: block; text-decoration: none; }
+    .info-card a:hover { color: var(--primary-color); }
+
+    /* Form & Map Section */
+    .contact-form-section { padding: 80px 0; background-color: var(--white); }
+    .form-map-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: start;
+    }
+
+    /* Form Styling */
+    .contact-form-wrapper h2 { font-size: 32px; margin-bottom: 10px; color: #4C4C4C; }
+    .contact-form-wrapper p { margin-bottom: 30px; color: black; }
+    
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; color: var(--text-dark); }
+    .form-control {
+        width: 100%;
+        padding: 12px 15px;
+        border: 1px solid var(--border-light);
+        border-radius: 5px;
+        font-size: 15px;
+        font-family: inherit;
+        background-color: #f8f9fa;
+        transition: all 0.3s;
+        box-sizing: border-box; /* Fix for width issue */
+    }
+    .form-control:focus {
+        outline: none;
+        border-color: var(--primary-color);
+        background-color: var(--white);
+        box-shadow: 0 0 0 3px rgba(66, 133, 244, 0.1);
+    }
+    
+    /* Specific styling for Select to match inputs */
+    select.form-control { appearance: none; -webkit-appearance: none; -moz-appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 1rem center; background-size: 1em; }
+    select.form-control optgroup { font-weight: 700; color: #102A43; }
+    select.form-control option { font-weight: 400; color: #333; padding: 5px; }
+
+    textarea.form-control { resize: vertical; min-height: 120px; }
+    
+    .btn-submit {
+        background-color: var(--dark-blue);
+        color: var(--white);
+        padding: 15px 35px;
+        border: none;
+        border-radius: 5px;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .btn-submit:hover { background-color: var(--accent-red); }
+
+    /* Map Styling */
+    .map-container {
+        height: 100%;
+        min-height: 600px; /* Increased height to match longer form */
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        position: relative;
+    }
+    .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        display: block;
+    }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+        .info-grid { grid-template-columns: 1fr; }
+        .form-map-grid { grid-template-columns: 1fr; }
+        .map-container { min-height: 400px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+    <header class="site-header">
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-left">
+          <div class="contact-info"><i class="fas fa-envelope"></i><a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a></div>
+          <div class="contact-info"><i class="fas fa-phone"></i><span>+919820910012</span></div>
+        </div>
+        <div class="top-bar-right" aria-hidden="false">
+          <a href="https://www.linkedin.com/company/lab-systems-india-pvt.ltd./" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-nav-bar">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html" aria-label="Labs System">
+            <img src="images/labslogo.png" alt="Labs System logo" style="height:40px; width:auto; display:inline-block; vertical-align:middle;">
+          </a>
+        </div>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li class="has-dropdown">
+              <a href="#">Company <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Company submenu">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="partners.html">Partners</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="career.html">Career</a></li>
+              </ul>
+            </li>
+
+            <li class="has-dropdown">
+              <a href="#">Services Offered <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Services submenu">
+                <li><a href="computer-forensic.html">Computer Forensic</a></li>
+                <li><a href="cloud-forensic-service.html">Cloud Forensic</a></li>
+                <li><a href="white-collar-investigations-service.html">White Collar Investigations</a></li>
+                <li><a href="mobile-forensic-service.html">Mobile Forensic</a></li>
+                <li><a href="image-video-forensic-service.html">Image / Video Forensic</a></li>
+                <li><a href="financial-fraud-analytics-service.html">Financial Fraud Analytics</a></li>
+              </ul>
+            </li>
+
+            <li class="has-dropdown">
+              <a href="#">DPDP Services <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="DPDP Services submenu">
+                <li><a href="dpdp-act-compliance-company-india.html">Data Privacy &amp; DPDP</a></li>
+              </ul>
+            </li>
+
+<li class="has-dropdown">
+  <a href="#"><span>Products</span> <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+  <ul class="dropdown-menu" aria-label="Products submenu">
+
+    <li class="has-submenu">
+      <a href="#"><span>Digital Forensics</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li class="has-submenu">
+          <a href="#"><span>Opentext</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+          <ul class="submenu">
+            <li><a href="EnCase-Enterpises.html">EnCase Enterprises</a></li>
+            <li><a href="EnCase-Forensics.html">EnCase Forensics</a></li>
+            <li><a href="EnCase-portable.html">EnCase Portable</a></li>
+            <li><a href="tableau-forensics.html">Tableau Forensics</a></li>
+            <li><a href="EnCase-ediscovery.html">EnCase e-Discovery</a></li>
+            <li><a href="EnCase-cybersecurity.html">EnCase Cyber Security</a></li>
+          </ul>
+        </li>
+        <li><a href="myfrt.html">MyFRT</a></li>
+        <li><a href="product-coinspector.html">Crypto Currency</a></li>
+      </ul>
+    </li>
+
+    <li><a href="product-mobile-forensic.html">Mobile Forensics</a></li>
+
+    <li><a href="product-visuite-ai.html">Image Video Forensics</a></li>
+
+    <li class="has-submenu">
+      <a href="#"><span>Telecom Solution</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="product-telecom.html">Telecom Solution (Signum)</a></li>
+        <li><a href="product-secure-visitor-managment-system.html">Secure Visitor Management</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="deepfake.html"><span>Deepweb & Dark Net Monitor</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="social-media-tool.html">Social Media (Penlink)</a></li>
+        <li><a href="product-cyble-hawk.html">Cyble Hawk & Cyble Vision</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="#"><span>Surveillance Tool</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="product-metropolis.html">Facial Recognition</a></li>
+        <li><a href="icvpro.html">ICV PRO</a></li>
+        <li><a href="ipsotek.html">IPSOTEK</a></li>
+      </ul>
+    </li>
+
+  </ul>
+</li>
+
+            <li class="has-dropdown">
+              <a href="services.html">Domains Served <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Services submenu">
+                <li><a href="insurance.html">Insurance</a></li>
+                <li><a href="pharma-biotech.html">Pharma / Biotech</a></li>
+                <li><a href="banking-finance.html">Banking / Finance</a></li>
+                <li><a href="retail-logistics.html ">Retail / Logistics</a></li>
+                <li><a href="information-technology.html">Information Technology</a></li>
+              </ul>
+            </li>
+
+            <li><a href="academy.html">Training</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <a href="contact.html" class="btn btn-quote">GET CONSULTATION <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <button class="mobile-nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-bars open-icon" aria-hidden="true"></i>
+            <i class="fas fa-times close-icon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="page-header">
+        <div class="container reveal-up">
+            <h1>Contact Us</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> Contact
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="info-grid">
+                
+                <div class="info-card reveal-up">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Our Office</h3>
+                    <p>328, Mastermind IV, Royal Palms,<br>Survey No.169, Aarey Milk Colony,<br>Goregaon (East), Mumbai 400065</p>
+                </div>
+
+                <div class="info-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="info-icon"><i class="fas fa-building"></i></div>
+                    <h3>Corporate Address</h3>
+                    <p>Lab Systems India PVT LTD<br>Unit no 16, Building No 2, Sector III,<br>MBP Mahape, Navi Mumbai 400710</p>
+                </div>
+
+                <div class="info-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="info-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Get In Touch</h3>
+                    <a href="tel:+919820910012">Mobile: +919820910012</a>
+                    <a href="tel:02249710591">Tel: 02249710591</a>
+                    <a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-map-grid">
+                
+                <div class="contact-form-wrapper reveal-left">
+                    <h2>Send Us a Message</h2>
+                    <p>Have a question or need a consultation? Fill out the form below and our team will get back to you shortly.</p>
+                    
+                    <form action="pranav.php" method="POST">
+                        
+                        <input type="hidden" name="form_source" value="Main Contact Page">
+
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="number">Phone Number</label>
+                            <input type="tel" id="number" name="number" class="form-control" placeholder="Enter your phone number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company" class="form-control" placeholder="Company Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="choose">Interested Service / Product</label>
+                            <select id="choose" name="choose" class="form-control">
+                                <option value="">Select Service / Product</option>
+                                
+                                <optgroup label="Our Services">
+                                    <option value="Computer Forensic Service">Computer Forensic Service</option>
+                                    <option value="Cloud Forensic Service">Cloud Forensic Service</option>
+                                    <option value="White Collar Investigations">White Collar Investigations</option>
+                                    <option value="Mobile Forensic Service">Mobile Forensic Service</option>
+                                    <option value="Image Video Forensic">Image / Video Forensic</option>
+                                    <option value="Financial Fraud Analytics">Financial Fraud Analytics</option>
+                                    <option value="DPDP Compliance Service">Data Privacy &amp; DPDP Compliance</option>
+                                </optgroup>
+
+                                <optgroup label="Digital Forensic Products">
+                                    <option value="myFRT">MY FRT</option>
+                                    <option value="Telecom Solutions">Telecom Solutions</option>
+                                    <option value="TrueiDetect">TrueiDetect (Visitor Mgmt)</option>
+                                    <option value="Cyble">Cyble Hawk & Cyble Vision</option>
+                                    <option value="CoinSpector">CoinSpector (Crypto)</option>
+                                    <option value="Computer Disk Forensics">Computer Disk Forensics</option>
+                                    <option value="Counter Surveillance">Counter Surveillance Tool</option>
+                                    <option value="Mandet Impress">Image & Video Forensics (Mandet/Impress)</option>
+                                    <option value="Social Media Analysis">Social Media Analysis</option>
+                                    <option value="Mobile Forensics">Mobile Forensics</option>
+                                    <option value="Deep Fake">Deep Fake Detection</option>
+                                    <option value="Facial Recognition">Facial Recognition (Metropolis)</option>
+                                    <option value="Facial Composite">Intelligent Facial Composite</option>
+                                </optgroup>
+
+                                <optgroup label="Guidance Software">
+                                    <option value="EnCase Enterprise">EnCase Enterprise</option>
+                                    <option value="EnCase Forensics">EnCase Forensics</option>
+                                    <option value="EnCase Portable">EnCase Portable</option>
+                                    <option value="Tableau Forensics">Tableau Forensics</option>
+                                    <option value="EnCase eDiscovery">EnCase e-Discovery</option>
+                                    <option value="EnCase Cyber">EnCase Cyber Security</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comments">Message</label>
+                            <textarea id="comments" name="comments" class="form-control" placeholder="Tell us about your requirements..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <div class="map-container reveal-right">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.005177265813!2d73.0163353149015!3d19.107412987069827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c126610f607d%3A0x8633320305073012!2sMillennium%20Business%20Park!5e0!3m2!1sen!2sin!4v1622541234567!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+      <div class="container">
+          <div class="footer-grid">
+              <div class="footer-col">
+                  <div class="footer-logo">
+                      <img src="images/labslogo.png" alt="Lab Systems logo" style="height:40px; width:auto;">
+                  </div>
+                  <p class="footer-tagline"><span class="footer-tagline-since">Since 1989</span> &middot; Digital Forensics &amp; Cybersecurity Experts</p>
+                  <p class="footer-desc">Lab Systems (I) Pvt. Ltd. is a team of engineering professionals committed to providing digital forensic solutions to clients across a broad spectrum of industries. We specialize in advanced forensic tools and expert consultancy.</p>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Company</h4>
+                  <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="partners.html">Partners</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="career.html">Career</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Services Offered</h4>
+                  <ul class="footer-links">
+                <li><a href="computer-forensic.html">Computer Forensic</a></li>
+                <li><a href="cloud-forensic-service.html">Cloud Forensic</a></li>
+                <li><a href="white-collar-investigations-service.html">White Collar Investigations</a></li>
+                <li><a href="mobile-forensic-service.html">Mobile Forensic</a></li>
+                <li><a href="image-video-forensic-service.html">Image / Video Forensic</a></li>
+                <li><a href="financial-fraud-analytics-service.html">Financial Fraud Analytics</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>DPDP Services</h4>
+                  <ul class="footer-links">
+                <li class="footer-divider-keep"><a href="dpdp-act-compliance-company-india.html">Data Privacy &amp; DPDP</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Domains Served</h4>
+                  <ul class="footer-links">
+                      <li><a href="insurance.html">Insurance</a></li>
+                <li><a href="pharma-biotech.html">Pharma / Biotech</a></li>
+                <li><a href="banking-finance.html">Banking / Finance</a></li>
+                <li><a href="retail-logistics.html ">Retail / Logistics</a></li>
+                <li><a href="information-technology.html">Information Technology</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Contact Us</h4>
+                  <ul class="contact-list">
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Office Address</strong>
+                              <div>328, Mastermind IV, Royal Palms, Survey No.169, Aarey Milk Colony, Goregaon (East), Mumbai 400065</div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-building"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Corporate Address</strong>
+                              <div>Lab Systems India PVT LTD<br>Unit no 16, Building No 2, Sector III, Millennium Business Park (MBP) Mahape, Navi Mumbai 400710<br></div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-phone"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Phone</strong>
+                              <div>(022) 2879 4637 / 3251 4134</div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-envelope"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Email</strong>
+                              <a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a>
+                          </div>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <p>&copy; 2026 Lab Systems (I) Pvt. Ltd. All Rights Reserved.</p>
+      </div>
+  </footer>
+  
+  
+  <script src="js/script.js"></script>
+  
+  <script>
+    // Reveal animation logic specific for this page elements
+    const revealElements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
+    const revealOnScroll = () => {
+        const windowHeight = window.innerHeight;
+        const elementVisible = 100;
+        revealElements.forEach((reveal) => {
+            const elementTop = reveal.getBoundingClientRect().top;
+            if (elementTop < windowHeight - elementVisible) {
+                reveal.classList.add('active');
+            }
+        });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>

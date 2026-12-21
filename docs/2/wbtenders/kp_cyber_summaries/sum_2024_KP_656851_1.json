@@ -1,0 +1,166 @@
+{
+  "tenderDetailListDTO" : {
+    "id" : "f25qpFuDTF0YBjliZpOlQg",
+    "tenderId" : "2024_KP_656851_1",
+    "tenderRefNo" : "WBKP/CP/NIT- 23/CCTV Camera/ICD and Cyber PS/TEN, Dated. 30.01.2024",
+    "tenderTitle" : "WBKP/CP/NIT- 23/CCTV Camera/ICD and Cyber PS/TEN, Dated. 30.01.2024",
+    "orgChain" : "KOLKATA POLICE",
+    "tenderBasicId" : "xKrWmuPdrHro_oatJ17QiQ",
+    "tenderStage" : "Bid_Opened_2",
+    "formOfContract" : "Item Wise",
+    "packetNumber" : 2,
+    "boTypeId" : 3,
+    "tenderStatus" : "Published",
+    "enableTemplateDetail" : "Yes",
+    "twoStageTender" : false
+  },
+  "tenderProcessList" : {
+    "process_1" : [ {
+      "objectOne" : "Technical Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Technical Evaluation",
+      "objectTwo" : "Completed"
+    } ],
+    "process_2" : [ {
+      "objectOne" : "Financial Opening",
+      "objectTwo" : "Completed"
+    }, {
+      "objectOne" : "Financial Evaluation",
+      "objectTwo" : null
+    }, {
+      "objectOne" : "AOC",
+      "objectTwo" : null
+    } ],
+    "process_3" : [ ]
+  },
+  "isSingleCover" : false,
+  "isEnableDocuments" : true,
+  "tenderSummaryOtherDetails" : {
+    "tenderRevocationSummaryList" : [ ],
+    "bidsList" : [ {
+      "sno" : 1,
+      "id" : "4IGwB24LUV7LnGmym76I1Q",
+      "bidderNumber" : 4770881,
+      "bidderName" : "Ever On Network Solutions LLP",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "12-Feb-2024 12:36 PM",
+      "bidUpdatedDate" : "24-Jun-2024 12:56 PM",
+      "firstString" : "12-Feb-2024 12:36 PM",
+      "secondString" : "24-Jun-2024 12:56 PM"
+    }, {
+      "sno" : 2,
+      "id" : "p_Rgzn2K3CRj7TLaj-GgmA",
+      "bidderNumber" : 4820101,
+      "bidderName" : "ewit infotech",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "12-Feb-2024 12:40 PM",
+      "bidUpdatedDate" : "24-Jun-2024 12:56 PM",
+      "firstString" : "12-Feb-2024 12:40 PM",
+      "secondString" : "24-Jun-2024 12:56 PM"
+    }, {
+      "sno" : 3,
+      "id" : "CAjhQtd1Bt7XunBQ-6wA1A",
+      "bidderNumber" : 4820583,
+      "bidderName" : "Global Prana",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "12-Feb-2024 02:03 PM",
+      "bidUpdatedDate" : "24-Jun-2024 12:56 PM",
+      "firstString" : "12-Feb-2024 02:03 PM",
+      "secondString" : "24-Jun-2024 12:56 PM"
+    }, {
+      "sno" : 4,
+      "id" : "OPiZrHOH-fJuT2-7GpAVrw",
+      "bidderNumber" : 4806414,
+      "bidderName" : "Microviews Infosystems Pvt Ltd",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "10-Feb-2024 04:32 PM",
+      "bidUpdatedDate" : "24-Jun-2024 12:56 PM",
+      "firstString" : "10-Feb-2024 04:32 PM",
+      "secondString" : "24-Jun-2024 12:56 PM"
+    }, {
+      "sno" : 5,
+      "id" : "eK8hctaNjgFOh0MN1N2s_g",
+      "bidderNumber" : 4821315,
+      "bidderName" : "SDH Enterprises",
+      "bidStatus" : "Admitted-Finance",
+      "bidSubmittedDate" : "12-Feb-2024 02:54 PM",
+      "bidUpdatedDate" : "24-Jun-2024 12:56 PM",
+      "firstString" : "12-Feb-2024 02:54 PM",
+      "secondString" : "24-Jun-2024 12:56 PM"
+    }, {
+      "sno" : 6,
+      "id" : "pMdLE5at6a8IdSXoXmAqvQ",
+      "bidderNumber" : 4812073,
+      "bidderName" : "ULTIMATE SYSTEMS AND SOLUTIONS",
+      "bidStatus" : "Rejected-Technical",
+      "bidReason" : "REJECTED",
+      "bidSubmittedDate" : "12-Feb-2024 02:00 PM",
+      "bidUpdatedDate" : "24-Jun-2024 12:32 PM",
+      "firstString" : "12-Feb-2024 02:00 PM",
+      "secondString" : "24-Jun-2024 12:32 PM"
+    } ],
+    "tenderCancellationMsg" : null,
+    "technicalOpeningSummary" : {
+      "opener" : "Hardeep Singh Jagpal",
+      "summary" : "TECHNICAL BIDS OF NIT NO. WBKP/CP/NIT- 23/CCTV Camera/ICD and Cyber PS/TEN, Dated. 30.01.2024, HAS BEEN OPENED SUCCESSFULLY.",
+      "summaryType" : "Technical",
+      "summaryDoc" : "technical_1420915.pdf",
+      "updatedDate" : "22-Feb-2024 12:25 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "signedDate" : "22-Feb-2024 12:25 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL"
+    },
+    "technicalEvalSummary" : {
+      "committeeAdd" : "AC II TECH WB, AAO EGOV CELL KPD, OC DATA CENTRE LALBAZAR",
+      "bidOpeningDate" : "24-Jun-2024 12:35 PM",
+      "fileName" : "techsummary_1420915.pdf",
+      "fileSize" : 462.5,
+      "uploadedBy" : "Hardeep Singh Jagpal",
+      "uploadedDate" : "24-Jun-2024 12:32 PM",
+      "evaluationType" : "Technical",
+      "isTwoStageBidding" : false,
+      "chairpersonType" : "Internal",
+      "chairpersonName" : "DC DD SPL",
+      "fileMimetype" : "pdf",
+      "docCode" : "L9Rw9QGWAPRpW4sPsu_uAQ",
+      "signedDate" : "24-Jun-2024 12:32 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL",
+      "technicalChairpersonType" : "Internal",
+      "technicalCommitteeMember" : "DC DD SPL",
+      "technicalCommitteeAddress" : "AC II TECH WB, AAO EGOV CELL KPD, OC DATA CENTRE LALBAZAR",
+      "technicalUploadedFileName" : "techsummary_1420915.pdf",
+      "technicalUploadedDate" : "24-Jun-2024 12:32 PM",
+      "financialBidOpeningDate" : "24-Jun-2024 12:35 PM",
+      "technicalUploadedFileSize" : "462.50",
+      "technicalTodaysDate" : "11-Dec-2026 08:48 PM",
+      "technicalUploadedBy" : "Hardeep Singh Jagpal"
+    },
+    "financialOpeningSummary" : {
+      "opener" : "Hardeep Singh Jagpal",
+      "summary" : "FINANCIAL BIDS OF 23/CCTV CAMERA/ICD AND CYBER PS/TEN HAS BEEN OPENED SUCCESSFULLY.\r\n\r\n",
+      "summaryType" : "Finance",
+      "summaryDoc" : "finance_1420915.pdf",
+      "updatedDate" : "24-Jun-2024 12:56 PM",
+      "docCode" : "buRsHGYtXxSGqVlS0YB6mQ",
+      "viewBoq" : true,
+      "viewQCBSBoq" : false,
+      "signedDate" : "24-Jun-2024 12:56 PM",
+      "signedBy" : "HARDEEP SINGH JAGPAL",
+      "showTenderConclude" : false,
+      "showFixedTender" : false,
+      "concludeReason" : "NA",
+      "boqFileName" : "boqcomparativechart.xlsx",
+      "boqDocCode" : "NulNAaY1T_uRn2iRIjer9Q",
+      "fixedTender" : "No"
+    },
+    "finEvalBidsList" : null,
+    "financialEvalSummary" : null,
+    "tenderCumAuctionDetails" : null,
+    "auctionConcludeDocuments" : null,
+    "aocDetails" : null,
+    "aocBidsList" : null,
+    "corrDetailsList" : null,
+    "showBidList" : true
+  }
+}

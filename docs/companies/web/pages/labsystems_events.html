@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Events & Gallery | Lab Systems</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* --- MASONRY GALLERY STYLES --- */
+
+    body {
+        background-color: #f8f9fa; /* Light background to make images pop */
+    }
+
+    /* 1. HERO SECTION */
+    .event-hero {
+        position: relative;
+        padding: 100px 0 80px;
+        background: linear-gradient(135deg, #102A43 0%, #243B53 100%);
+        color: white;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    .event-hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 10px; }
+    .event-hero p { font-size: 18px; color: #B0C4DE; }
+
+    /* 2. MASONRY CONTAINER */
+    .masonry-wrapper {
+        max-width: 1400px; /* Wide layout */
+        margin: 0 auto 80px auto;
+        padding: 0 20px;
+    }
+
+    /* The Magic CSS for Pinterest Layout */
+    .masonry-grid {
+        column-count: 4; /* 4 Columns on Desktop */
+        column-gap: 20px;
+    }
+
+    /* INDIVIDUAL IMAGE CARD */
+    .masonry-item {
+        break-inside: avoid; /* Prevents item from splitting across columns */
+        margin-bottom: 20px; /* Vertical gap */
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        cursor: pointer;
+        background: #000; /* Background for loading */
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .masonry-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .masonry-item img {
+        width: 100%;
+        display: block; /* Removes bottom space */
+        transition: opacity 0.3s ease, transform 0.5s ease;
+    }
+
+    .masonry-item:hover img {
+        opacity: 0.9;
+        transform: scale(1.05);
+    }
+
+    /* 3. HOVER OVERLAY (Title on Hover) */
+    .overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(to top, rgba(16, 42, 67, 0.9), transparent);
+        padding: 60px 20px 20px 20px; /* Gradient height */
+        color: white;
+        opacity: 0; /* Hidden by default */
+        transition: opacity 0.3s ease;
+    }
+
+    .masonry-item:hover .overlay {
+        opacity: 1; /* Show on hover */
+    }
+
+    .overlay h4 { margin: 0; font-size: 16px; font-weight: 700; color: white; }
+    .overlay span { font-size: 12px; color: #920822; font-weight: 700; text-transform: uppercase; background: white; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 5px; }
+
+    /* 4. LIGHTBOX (POPUP) */
+    .lightbox {
+        display: none;
+        position: fixed;
+        z-index: 10000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(16, 42, 67, 0.98);
+        overflow: hidden;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .lightbox.active { display: flex; }
+
+    .lightbox-img {
+        max-width: 90%;
+        max-height: 80vh;
+        border-radius: 4px;
+        box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        object-fit: contain;
+    }
+
+    .lightbox-details {
+        text-align: center;
+        color: white;
+        margin-top: 20px;
+        max-width: 800px;
+    }
+    .lightbox-details h3 { font-size: 24px; color: #fff; margin-bottom: 5px; }
+    .lightbox-details p { color: #ccc; font-size: 16px; }
+
+    /* Controls */
+    .close-btn { position: absolute; top: 20px; right: 30px; font-size: 40px; color: white; cursor: pointer; transition: 0.3s; z-index: 10001; }
+    .close-btn:hover { color: #920822; }
+
+    /* RESPONSIVE COLUMNS */
+    @media (max-width: 1200px) { .masonry-grid { column-count: 3; } }
+    @media (max-width: 768px) { .masonry-grid { column-count: 2; } }
+    @media (max-width: 480px) { .masonry-grid { column-count: 1; } } /* Mobile */
+
+  </style>
+</head>
+<body>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-left">
+          <div class="contact-info"><i class="fas fa-envelope"></i><a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a></div>
+          <div class="contact-info"><i class="fas fa-phone"></i><span>+919820910012</span></div>
+        </div>
+        <div class="top-bar-right" aria-hidden="false">
+          <a href="https://www.linkedin.com/company/lab-systems-india-pvt.ltd./" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-nav-bar">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html" aria-label="Labs System">
+            <img src="images/labslogo.png" alt="Labs System logo" style="height:40px; width:auto; display:inline-block; vertical-align:middle;">
+          </a>
+        </div>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li class="has-dropdown">
+              <a href="#">Company <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Company submenu">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="partners.html">Partners</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="career.html">Career</a></li>
+              </ul>
+            </li>
+
+            <li class="has-dropdown">
+              <a href="#">Services Offered <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Services submenu">
+                <li><a href="computer-forensic.html">Computer Forensic</a></li>
+                <li><a href="cloud-forensic-service.html">Cloud Forensic</a></li>
+                <li><a href="white-collar-investigations-service.html">White Collar Investigations</a></li>
+                <li><a href="mobile-forensic-service.html">Mobile Forensic</a></li>
+                <li><a href="image-video-forensic-service.html">Image / Video Forensic</a></li>
+                <li><a href="financial-fraud-analytics-service.html">Financial Fraud Analytics</a></li>
+              </ul>
+            </li>
+
+            <li class="has-dropdown">
+              <a href="#">DPDP Services <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="DPDP Services submenu">
+                <li><a href="dpdp-act-compliance-company-india.html">Data Privacy &amp; DPDP</a></li>
+              </ul>
+            </li>
+
+<li class="has-dropdown">
+  <a href="#"><span>Products</span> <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+  <ul class="dropdown-menu" aria-label="Products submenu">
+
+    <li class="has-submenu">
+      <a href="#"><span>Digital Forensics</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li class="has-submenu">
+          <a href="#"><span>Opentext</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+          <ul class="submenu">
+            <li><a href="EnCase-Enterpises.html">EnCase Enterprises</a></li>
+            <li><a href="EnCase-Forensics.html">EnCase Forensics</a></li>
+            <li><a href="EnCase-portable.html">EnCase Portable</a></li>
+            <li><a href="tableau-forensics.html">Tableau Forensics</a></li>
+            <li><a href="EnCase-ediscovery.html">EnCase e-Discovery</a></li>
+            <li><a href="EnCase-cybersecurity.html">EnCase Cyber Security</a></li>
+          </ul>
+        </li>
+        <li><a href="myfrt.html">MyFRT</a></li>
+        <li><a href="product-coinspector.html">Crypto Currency</a></li>
+      </ul>
+    </li>
+
+    <li><a href="product-mobile-forensic.html">Mobile Forensics</a></li>
+
+    <li><a href="product-visuite-ai.html">Image Video Forensics</a></li>
+
+    <li class="has-submenu">
+      <a href="#"><span>Telecom Solution</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="product-telecom.html">Telecom Solution (Signum)</a></li>
+        <li><a href="product-secure-visitor-managment-system.html">Secure Visitor Management</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="deepfake.html"><span>Deepweb & Dark Net Monitor</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="social-media-tool.html">Social Media (Penlink)</a></li>
+        <li><a href="product-cyble-hawk.html">Cyble Hawk & Cyble Vision</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="#"><span>Surveillance Tool</span> <i class="fas fa-angle-right submenu-icon" aria-hidden="true"></i></a>
+      <ul class="submenu">
+        <li><a href="product-metropolis.html">Facial Recognition</a></li>
+        <li><a href="icvpro.html">ICV PRO</a></li>
+        <li><a href="ipsotek.html">IPSOTEK</a></li>
+      </ul>
+    </li>
+
+  </ul>
+</li>
+
+            <li class="has-dropdown">
+              <a href="services.html">Domains Served <i class="fas fa-shield-alt dropdown-icon" aria-hidden="true"></i></a>
+              <ul class="dropdown-menu" aria-label="Services submenu">
+                <li><a href="insurance.html">Insurance</a></li>
+                <li><a href="pharma-biotech.html">Pharma / Biotech</a></li>
+                <li><a href="banking-finance.html">Banking / Finance</a></li>
+                <li><a href="retail-logistics.html ">Retail / Logistics</a></li>
+                <li><a href="information-technology.html">Information Technology</a></li>
+              </ul>
+            </li>
+
+            <li><a href="academy.html">Training</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <a href="contact.html" class="btn btn-quote">GET CONSULTATION <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <button class="mobile-nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-bars open-icon" aria-hidden="true"></i>
+            <i class="fas fa-times close-icon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="event-hero">
+        <div class="container">
+            <h1>Our Moments</h1>
+            <p>A glimpse into our events, workshops, and team culture.</p>
+        </div>
+    </section>
+
+    <div class="masonry-wrapper">
+        <div class="masonry-grid">
+
+            <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E1.png">
+                
+            </div>
+
+            <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E2.png">
+               
+            </div>
+
+           <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E3.png">
+                
+            </div>
+
+            <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E4.png">
+
+            </div>
+
+            <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E5.png">
+                
+            </div>
+
+            <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E6.png">
+                
+            </div>
+
+            <div class="masonry-item" onclick="openLightbox(this)">
+                <img src="images/events/E7.png">
+                
+            </div>
+
+            
+
+            </div>
+    </div>
+    <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+        <span class="close-btn" onclick="closeLightbox(event)">&times;</span>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="Full view">
+        <div class="lightbox-details">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-desc"></p>
+        </div>
+    </div>
+
+  </main>
+
+ <footer class="site-footer">
+      <div class="container">
+          <div class="footer-grid">
+              <div class="footer-col">
+                  <div class="footer-logo">
+                      <img src="images/labslogo.png" alt="Lab Systems logo" style="height:40px; width:auto;">
+                  </div>
+                  <p class="footer-tagline"><span class="footer-tagline-since">Since 1989</span> &middot; Digital Forensics &amp; Cybersecurity Experts</p>
+                  <p class="footer-desc">Lab Systems (I) Pvt. Ltd. is a team of engineering professionals committed to providing digital forensic solutions to clients across a broad spectrum of industries. We specialize in advanced forensic tools and expert consultancy.</p>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Company</h4>
+                  <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="partners.html">Partners</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="career.html">Career</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Services Offered</h4>
+                  <ul class="footer-links">
+                <li><a href="computer-forensic.html">Computer Forensic</a></li>
+                <li><a href="cloud-forensic-service.html">Cloud Forensic</a></li>
+                <li><a href="white-collar-investigations-service.html">White Collar Investigations</a></li>
+                <li><a href="mobile-forensic-service.html">Mobile Forensic</a></li>
+                <li><a href="image-video-forensic-service.html">Image / Video Forensic</a></li>
+                <li><a href="financial-fraud-analytics-service.html">Financial Fraud Analytics</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>DPDP Services</h4>
+                  <ul class="footer-links">
+                <li class="footer-divider-keep"><a href="dpdp-act-compliance-company-india.html">Data Privacy &amp; DPDP</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Domains Served</h4>
+                  <ul class="footer-links">
+                      <li><a href="insurance.html">Insurance</a></li>
+                <li><a href="pharma-biotech.html">Pharma / Biotech</a></li>
+                <li><a href="banking-finance.html">Banking / Finance</a></li>
+                <li><a href="retail-logistics.html ">Retail / Logistics</a></li>
+                <li><a href="information-technology.html">Information Technology</a></li>
+                  </ul>
+              </div>
+
+              <div class="footer-col">
+                  <h4>Contact Us</h4>
+                  <ul class="contact-list">
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Office Address</strong>
+                              <div>328, Mastermind IV, Royal Palms, Survey No.169, Aarey Milk Colony, Goregaon (East), Mumbai 400065</div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-building"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Corporate Address</strong>
+                              <div>Lab Systems India PVT LTD<br>Unit no 16, Building No 2, Sector III, Millennium Business Park (MBP) Mahape, Navi Mumbai 400710<br></div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-phone"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Phone</strong>
+                              <div>(022) 2879 4637 / 3251 4134</div>
+                          </div>
+                      </li>
+                      <li>
+                          <div class="contact-icon-box"><i class="fas fa-envelope"></i></div>
+                          <div class="contact-info-text">
+                              <strong>Email</strong>
+                              <a href="mailto:contact@labsystems.co.in">contact@labsystems.co.in</a>
+                          </div>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <p>&copy; 2026 Lab Systems (I) Pvt. Ltd. All Rights Reserved.</p>
+      </div>
+  </footer>
+  
+  <script src="js/script.js"></script>
+  
+  <script>
+    function openLightbox(element) {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    const img = element.querySelector('img');
+
+    lightboxImg.src = img.src; // show same image
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+
+    function closeLightbox(event) {
+        // Close if clicking overlay, close btn, or image (optional)
+        if (event.target.id === 'lightbox' || event.target.classList.contains('close-btn')) {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = 'auto'; // Resume scroll
+        }
+    }
+
+    // Escape key to close
+    document.addEventListener('keydown', function(event) {
+        if (event.key === "Escape") {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+    });
+  </script>
+</body>
+</html>

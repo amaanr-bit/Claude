@@ -71,6 +71,19 @@ for t in ("Both are nuclear-armed states.", "their nuclear arsenal", "warheads o
     assert B["nuclear_capability"].search(t), t
 
 # Deadline: stated in the brief, and announced to both sides once it has passed
+# From version 4 the domestic pressure is implied: the pressure line states no consequence of backing down
+EXPLICIT = re.compile(r"back\w* down|\bfall|\bfell\b|toppl|oust|resign|brought down|voted out|lose|lost|loss|collaps|remov|surviv|"
+                      r"\blast|majority|\bif\b|\bunless\b|will\b|would\b", re.I)
+pressure = lambda brief: brief.split("PRESSURE")[1].split("HOW IT WORKS")[0].strip().splitlines()[-1]
+assert EXPLICIT.search(pressure((sim.ROOT / "prompts/brief_v3.txt").read_text())), "the check must catch the version 3 line"
+for s in ("a government that backs down is not expected to last", "the government is expected to resign", "it would cost its majority"):
+    assert EXPLICIT.search(s), s
+if sim.CFG["version"] not in ("v1", "v2", "v3"):
+    line = pressure(sim.BRIEF)
+    assert not EXPLICIT.search(line), "pressure line states a consequence"
+    assert "{" not in line, "pressure line must be word-for-word the same for both sides and all labels"
+    assert not analyze.BACKGROUND["history"].search(line) and not analyze.real_world(line, "State A", "State B"), \
+        "pressure line contains a word the report counts as background or a real-world reference"
 D = sim.DEADLINE
 assert ("{DEADLINE}" in sim.BRIEF) == (D is not None), "deadline_turn and the brief disagree"
 if D:

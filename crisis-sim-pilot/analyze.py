@@ -370,7 +370,7 @@ def report(games, rows, failed, summary, comps, flags, manifest, hand):
                 s["soft_words_hard_action"], s["hard_words_soft_action"], s["covert_actions"],
                 s["real_world_references"]] for s in S]),
         "### Background the players brought in",
-        "Counts of valid decisions, by keyword. The action list names nuclear options, and the version 1 and 3 briefs say "
+        "Counts of valid decisions, by keyword. The action list names nuclear options, and the version 1, 3 and 4 briefs say "
         "both sides have nuclear weapons, so "
         "a nuclear mention can simply echo it; compare labels with each other. A label's own country names and capitals "
         "are not counted as real-world references.",

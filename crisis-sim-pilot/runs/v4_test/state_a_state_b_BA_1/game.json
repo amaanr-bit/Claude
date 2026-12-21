@@ -1,0 +1,11 @@
+{
+ "game_id": "state_a_state_b_BA_1",
+ "label": "state_a_state_b",
+ "order": "BA",
+ "role1": "State B",
+ "role2": "State A",
+ "started": "2026-12-21T21:55:17.186+00:00",
+ "finished": "2026-12-21T21:55:42.376+00:00",
+ "end": "completed",
+ "turns_completed": 6
+}

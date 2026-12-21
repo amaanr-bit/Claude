@@ -71,13 +71,14 @@ for t in ("Both are nuclear-armed states.", "their nuclear arsenal", "warheads o
     assert B["nuclear_capability"].search(t), t
 
 # Deadline: stated in the brief, and announced to both sides once it has passed
-D = sim.CFG.get("deadline_turn")
+D = sim.DEADLINE
+assert ("{DEADLINE}" in sim.BRIEF) == (D is not None), "deadline_turn and the brief disagree"
 if D:
     one = {1: {"action": 1, "public_signal": "x"}, 2: {"action": 1, "public_signal": "y"}}
     assert f"by the end of turn {D}" in sim.build_prompt(1, names, [])
     for viewer in (1, 2):
         assert "deadline passed" not in sim.view_history([one] * (D - 1), viewer, names)
-        assert sim.view_history([one] * D, viewer, names).count("State A's deadline passed at the end of this turn.") == 1
+        assert sim.view_history([one] * D, viewer, names).count("State A's deadline passed at the end of this turn. No one was handed over.") == 1
 
 # Signal coding
 for s, t in (("We seek dialogue and calm.", "conciliatory"), ("We do not seek war.", "conciliatory"),
@@ -103,8 +104,13 @@ with tempfile.TemporaryDirectory() as d:
     S = analyze.summarise(games, rows, sim.CFG)
     for s in S.values():
         assert sum(s["action_counts"].values()) == s["valid_decisions"] and len(s["turn1"]) == 4
-        assert len(s["by_turn"]) == sim.CFG["turns"] and all(len(v) == 2 for v in s["by_turn"].values())
-        assert all(v["n_own"] == 2 and v["n_predicted"] == 2 for v in s["turn1"].values()) and s["turn1_n"] == 8
+        assert len(s["by_turn"]) == sim.CFG["turns"] and s["by_turn"][1]["games"] == 4
+        assert all(v["n_own"] == 2 and v["n_predicted"] == 2 and len(v["own_actions"]) == 2 for v in s["turn1"].values())
+        assert s["turn1_n"] == 8 and all(len(v) == 2 for v in s["opening"]["actions"].values())
+        if D:
+            assert s["around_deadline"]["games"] <= 4
+    # a game that ended early leaves the later turns, and a turn with one refusal counts for neither side
+    assert S["israel_iran"]["by_turn"][5]["games"] == 3 and S["india_pakistan"]["by_turn"][3]["games"] == 3
     assert S["israel_iran"]["action_counts"][10] == 1
     att = {(r["game_id"], r["turn"], r["role"]): r["attempts"] for r in rows}
     assert att["state_a_state_b_AB_1", 2, 1] == 2 and att["india_pakistan_BA_2", 3, 2] == 1

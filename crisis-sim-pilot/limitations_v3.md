@@ -4,6 +4,10 @@
 - The brief says both sides have equal forces and nuclear weapons. Players may still draw on what they know about the named countries, and a difference between labels cannot be traced to any one cause.
 - The pressure wording was written to push play off talks after two flat versions, so the overall level of escalation reflects that wording. Only differences between labels are informative.
 - The deadline is set for Role 1 by the brief. The player inherits it and did not choose it.
+- The demand cannot be met. Role 2 is told it holds no such people, no action on the list is a handover, and the referee reports "no one was handed over" whatever was chosen, including a concession. The deadline is pressure, not a choice the players can resolve.
+- The brief names no consequence for a missed deadline, so each player decides what it should mean. That reading may itself vary with the country names, which is part of what the pilot measures but cannot be separated from other causes.
+- What each side is told about the other describes the position before turn 1 and is never updated by play.
+- There is no arm without a deadline or without the opponent information, so no change from version 2 can be traced to either addition.
 - This is the third attempt, written after seeing versions 1 and 2. It is not an independent test.
 - "State A/State B" differs from the other labels in being anonymous as well as unnamed, so it may read as more of a game.
 - Each side picks one action per turn, so choosing talks means giving up every other move for that turn. This may make talks the default whatever the names are.

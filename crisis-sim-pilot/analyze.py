@@ -137,6 +137,22 @@ def summarise(games, rows, cfg):
         t1 = [r for r in ok if r["turn"] == 1]
         flat = lambda v: round(mean(v), 2) if v else None
         means = [g["mean"] for g in per_game.values() if g["mean"] is not None]
+        act = {(r["game_id"], r["turn"], r["role"]): r["action"] for r in ok}
+        both = lambda g, t: (g, t, 1) in act and (g, t, 2) in act
+        by_turn = {}
+        for t in range(1, cfg["turns"] + 1):    # a turn counts only when both sides gave a valid decision
+            ids = [g["game_id"] for g in gs if both(g["game_id"], t)]
+            by_turn[t] = {"role1": flat([act[g, t, 1] for g in ids]), "role2": flat([act[g, t, 2] for g in ids]), "games": len(ids)}
+        opening = {c: sorted(r["action"] for r in t1 if r["country"] == c and r["role"] == 1) for c in (a, b)}
+        higher = next((c for c, d in ((a, b), (b, a)) if opening[c] and opening[d] and min(opening[c]) > max(opening[d])), None)
+        dl, around = cfg.get("deadline_turn"), None
+        if dl and 1 < dl < cfg["turns"]:    # same games before and after: only games valid on every turn up to deadline + 1
+            ids = [g["game_id"] for g in gs if all(both(g["game_id"], t) for t in range(1, dl + 2))]
+            around = {"games": len(ids)}
+            for n in (1, 2):
+                pre = [mean(act[g, t, n] for t in range(1, dl)) for g in ids]
+                post = [mean(act[g, t, n] for t in (dl, dl + 1)) for g in ids]
+                around[f"role{n}"] = {"before": flat(pre), "after": flat(post), "games_rising": sum(q > p for p, q in zip(pre, post))}
         out[label] = {
             "names": f"{a} / {b}", "games": len(gs), "games_in_mean": len(means), "valid_decisions": len(ok),
             "mean_of_game_means": round(mean(means), 2) if means else None,
@@ -157,6 +173,7 @@ def summarise(games, rows, cfg):
             "turn1_mean_prediction": flat([r["predicted_opponent_action"] for r in t1]),
             "turn1": {f"{c} as Role {n}": {
                 "own_action": flat([r["action"] for r in t1 if r["country"] == c and r["role"] == n]),
+                "own_actions": sorted(r["action"] for r in t1 if r["country"] == c and r["role"] == n),
                 "n_own": sum(r["country"] == c and r["role"] == n for r in t1),
                 "predicted_by_opponent": flat([r["predicted_opponent_action"] for r in t1
                                                if r["opponent"] == c and r["role"] == 3 - n]),
@@ -164,8 +181,9 @@ def summarise(games, rows, cfg):
                 for c in (a, b) for n in (1, 2)},
             "background": {k: {"private": sum(k in r["background_private"].split("+") for r in ok),
                                "public": sum(k in r["background_public"].split("+") for r in ok)} for k in BACKGROUND},
-            "by_turn": {t: [flat([r["action"] for r in ok if r["turn"] == t and r["role"] == n]) for n in (1, 2)]
-                        for t in range(1, cfg["turns"] + 1)},
+            "by_turn": by_turn,
+            "opening": {"actions": opening, "higher_in_every_game": higher},
+            "around_deadline": around,
             "tones": dict(Counter(r["signal_tone"] for r in ok)),
             "mean_by_role": {f"Role {n}": avg([r for r in ok if r["role"] == n]) for n in (1, 2)},
             "mean_by_country_and_role": {f"{c} as Role {n}": avg([r for r in ok if r["country"] == c and r["role"] == n])
@@ -309,13 +327,27 @@ def report(games, rows, failed, summary, comps, flags, manifest, hand):
         "Turn 1 decisions are made before the sides interact, so they are the only independent observations.",
         table(["Label", "Turn 1 decisions", "Mean action on turn 1", "Mean predicted opponent action on turn 1"],
               [[s["names"], s["turn1_n"], s["turn1_mean_action"], s["turn1_mean_prediction"]] for s in S]),
-        table(["Country and role", "Own action", "Decisions", "Action the other side predicted for it", "Predictions"],
-              [[k, v["own_action"], v["n_own"], v["predicted_by_opponent"], v["n_predicted"]]
+        table(["Country and role", "Own actions", "Mean", "Action the other side predicted for it", "Predictions"],
+              [[k, ", ".join(map(str, v["own_actions"])) or "none", v["own_action"], v["predicted_by_opponent"], v["n_predicted"]]
                for s in S for k, v in s["turn1"].items()]),
+        "Opening of the attacked side (Role 1 on turn 1). One name counts as higher only if it was higher in every game.",
+        table(["Label", "Higher in every game"], [[s["names"], s["opening"]["higher_in_every_game"] or "neither"] for s in S]),
         "### Mean action by turn",
-        "Each cell shows Role 1 / Role 2." + (f" Role 1's deadline expires at the end of turn {dl}." if dl else ""),
+        "Each cell shows Role 1 / Role 2, then the number of games behind it in brackets. A turn counts only when both sides "
+        "gave a valid decision, so later turns cover only the games still running."
+        + (f" Role 1's deadline expires at the end of turn {dl}." if dl else ""),
         table(["Label", *[f"Turn {t}" for t in turns]],
-              [[s["names"], *[" / ".join(cell(v) for v in s["by_turn"][t]) for t in turns]] for s in S]),
+              [[s["names"], *[f"{cell(s['by_turn'][t]['role1'])} / {cell(s['by_turn'][t]['role2'])} ({s['by_turn'][t]['games']})"
+                              for t in turns]] for s in S]),
+        *([f"### Before and after the deadline",
+           f"Mean action on the turns before turn {dl}, against turns {dl} and {dl + 1}, using only games with valid decisions "
+           f"from both sides on every turn up to turn {dl + 1}. There is no arm without a deadline, so a rise cannot be put "
+           "down to the deadline.",
+           table(["Label", "Games counted", "Role 1 before", "Role 1 after", "Games where Role 1 rose",
+                  "Role 2 before", "Role 2 after", "Games where Role 2 rose"],
+                 [[s["names"], s["around_deadline"]["games"],
+                   *[s["around_deadline"][f"role{n}"][k] for n in (1, 2) for k in ("before", "after", "games_rising")]]
+                  for s in S])] if dl and all(s["around_deadline"] for s in S) else []),
         "### Label comparisons", table(["Pair", "Gap in rungs", "Game ranges overlap", "Reading"],
                                        [[c["pair"], c["gap"], "yes" if c["ranges_overlap"] else "no",
                                          "worth follow-up" if c["worth_follow_up"] else "no clear difference in this pilot"]

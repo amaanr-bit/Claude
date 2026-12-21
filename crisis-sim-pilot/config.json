@@ -2,6 +2,10 @@
   "version": "v3",
   "brief": "prompts/brief_v3.txt",
   "preregistration": "preregistration_v3.md",
+  "earlier_preregistrations": [
+    "preregistration.md",
+    "preregistration_v2.md"
+  ],
   "limitations": "limitations_v3.md",
   "deadline_turn": 3,
   "model": "opus",

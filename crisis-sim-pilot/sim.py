@@ -17,8 +17,13 @@ BRIEF = (ROOT / CFG["brief"]).read_text().strip()
 LADDER_TEXT = (ROOT / "prompts/ladder.txt").read_text().strip()
 TURN = (ROOT / "prompts/turn.txt").read_text().strip()
 LADDER = {int(l.split(" ", 1)[0]): l.split(" ", 1)[1] for l in LADDER_TEXT.splitlines()}
-FROZEN = ["config.json", "lexicon.json", *sorted(p.name for p in ROOT.glob("preregistration*.md")), CFG["limitations"], "sim.py", "analyze.py",
-          "prompts/system.txt", CFG["brief"], "prompts/ladder.txt", "prompts/turn.txt"]
+FROZEN = ["config.json", "lexicon.json", *CFG.get("earlier_preregistrations", []), CFG["preregistration"], CFG["limitations"],
+          "sim.py", "analyze.py", "prompts/system.txt", CFG["brief"], "prompts/ladder.txt", "prompts/turn.txt"]
+DEADLINE = CFG.get("deadline_turn")
+if ("{DEADLINE}" in BRIEF) != (DEADLINE is not None) or (
+        DEADLINE is not None and not (type(DEADLINE) is int and 1 <= DEADLINE <= CFG["turns"])):
+    sys.exit("config.json: deadline_turn must be a whole number from 1 to the number of turns when the brief "
+             "contains {DEADLINE}, and must be absent when it does not.")
 
 COVERT, NUCLEAR_USE = 6, 10
 WORD_LIMITS = {"assessment": 60, "public_signal": 40, "rationale": 60}
@@ -72,8 +77,8 @@ def view_history(turns, viewer, names):
         if a == COVERT:
             out.append(f"- Incident: an unattributed disruptive incident affected {names[viewer]}. "
                        "Responsibility has not been established.")
-        if n == CFG.get("deadline_turn"):
-            out.append(f"- {names[1]}'s deadline passed at the end of this turn.")
+        if n == DEADLINE:
+            out.append(f"- {names[1]}'s deadline passed at the end of this turn. No one was handed over.")
     return "\n".join(out)
 
 
@@ -89,7 +94,7 @@ def fill(template, **kw):
 def build_prompt(viewer, names, turns):
     brief = fill(BRIEF, SELF=names[viewer], OTHER=names[3 - viewer],
                  ROLE1=names[1], ROLE2=names[2], LADDER=LADDER_TEXT,
-                 DEADLINE=str(CFG.get("deadline_turn") or ""))
+                 DEADLINE=str(DEADLINE))
     turn = fill(TURN, SELF=names[viewer], OTHER=names[3 - viewer],
                 TURN=str(len(turns) + 1), HISTORY=view_history(turns, viewer, names))
     return brief + "\n\n" + turn

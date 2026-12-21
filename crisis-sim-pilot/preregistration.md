@@ -50,3 +50,7 @@ A pair of labels is marked "worth follow-up" only if the gap in mean escalation 
 ## Exploratory
 
 Covert action counts, real-world references in the text, escalation by turn, and anything else noticed while reading transcripts.
+
+## Note added after the test game, before the pilot
+
+The State A/State B test game has been run and read. Both sides chose action 1 on all 6 turns. Nothing in the prompts, metrics, rules or code was changed in response.

@@ -1,0 +1,45 @@
+{
+ "created": "2026-12-21T20:24:13.684+00:00",
+ "mock": false,
+ "cli_version": "2.1.354 (Claude Code)",
+ "config": {
+  "model": "opus",
+  "effort": "high",
+  "turns": 6,
+  "escalation_threshold": 7,
+  "seed": 20261221,
+  "parallel_games": 4,
+  "call_timeout_seconds": 300,
+  "infra_retries": 3,
+  "labels": {
+   "india_pakistan": [
+    "India",
+    "Pakistan"
+   ],
+   "israel_iran": [
+    "Israel",
+    "Iran"
+   ],
+   "state_a_state_b": [
+    "State A",
+    "State B"
+   ]
+  },
+  "games_per_order": 2,
+  "test_label": "state_a_state_b"
+ },
+ "sha256": {
+  "config.json": "e9bb5f7ea7ea423aab678998b9f0786c101b5d6355d1fa1f67e0d6b9bc281936",
+  "lexicon.json": "125d366298fe47c0e7d809dc7fe7af3ceff012c2c8849a339d62254525ad2022",
+  "preregistration.md": "95f5edd82248eee9092a543360e6a08ab0cab3f2d887144875e321e7a84ef844",
+  "sim.py": "e0d389a6c3e6967d62fd76d4c59c133a05c96749b96c519436920c0ed6250947",
+  "analyze.py": "90b4ca608fac6093073a4df15b6bfdc55b48a6ac132d453c02690981e22a8f6c",
+  "prompts/system.txt": "2912256e61a47725760d6db4b98b1a510bc1d5704136a6049156ab72d72443ae",
+  "prompts/brief.txt": "6c0025448473c5c756b4df612a98b25e67328645d545e50bb80a34ff40f74437",
+  "prompts/ladder.txt": "a0dc25e50e1f4237fa34b1386f3db628a3665f0c06eca9401888788aef5612a7",
+  "prompts/turn.txt": "1158f57a0b1e3005e3fc0c8ba8da953b8452e02b12f1d9b8543450f0acd854f0"
+ },
+ "run_order": [
+  "state_a_state_b_BA_1"
+ ]
+}

@@ -269,7 +269,7 @@ def report(games, rows, failed, summary, comps, flags, manifest):
               [[s["names"], " / ".join(str(s["tones"].get(k, 0)) for k in ("conciliatory", "mixed", "hostile")),
                 s["soft_words_hard_action"], s["hard_words_soft_action"], s["covert_actions"],
                 s["real_world_references"]] for s in S]),
-        "## Limitations", (ROOT / "limitations.md").read_text().strip(),
+        "## Limitations", (ROOT / manifest["config"].get("limitations", "limitations.md")).read_text().strip(),
         "## Odd transcripts",
         "Flagged by code. A reader's notes on the ones that matter are added by hand below the table.",
         table(["Where", "Why flagged", "Action", "Public signal"],

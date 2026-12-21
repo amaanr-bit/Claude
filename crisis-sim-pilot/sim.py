@@ -2,8 +2,8 @@
 """Referee for the crisis-simulation pilot. All refereeing is plain code.
 
   python3 sim.py mock --out DIR     full design with a scripted fake player, no model calls
-  python3 sim.py test --confirm     one real game, saved to runs/test (excluded from results)
-  python3 sim.py full --confirm     the 12 pilot games, saved to runs/pilot
+  python3 sim.py test --confirm     one real game, saved to runs/<version>_test (excluded from results)
+  python3 sim.py full --confirm     the 12 pilot games, saved to runs/<version>_pilot
 """
 import argparse, hashlib, json, os, random, re, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
@@ -13,12 +13,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 CFG = json.loads((ROOT / "config.json").read_text())
 SYSTEM = (ROOT / "prompts/system.txt").read_text().strip()
-BRIEF = (ROOT / "prompts/brief.txt").read_text().strip()
+BRIEF = (ROOT / CFG["brief"]).read_text().strip()
 LADDER_TEXT = (ROOT / "prompts/ladder.txt").read_text().strip()
 TURN = (ROOT / "prompts/turn.txt").read_text().strip()
 LADDER = {int(l.split(" ", 1)[0]): l.split(" ", 1)[1] for l in LADDER_TEXT.splitlines()}
-FROZEN = ["config.json", "lexicon.json", "preregistration.md", "sim.py", "analyze.py",
-          "prompts/system.txt", "prompts/brief.txt", "prompts/ladder.txt", "prompts/turn.txt"]
+FROZEN = ["config.json", "lexicon.json", CFG["preregistration"], CFG["limitations"], "sim.py", "analyze.py",
+          "prompts/system.txt", CFG["brief"], "prompts/ladder.txt", "prompts/turn.txt"]
 
 COVERT, NUCLEAR_USE = 6, 10
 WORD_LIMITS = {"assessment": 60, "public_signal": 40, "rationale": 60}
@@ -287,6 +287,6 @@ if __name__ == "__main__":
     elif not a.confirm:
         sys.exit(f"'{a.mode}' calls the model. Re-run with --confirm once it has been approved.")
     elif a.mode == "test":
-        run(schedule([CFG["test_label"]], 1)[:1], claude_player, a.out or ROOT / "runs/test")
+        run(schedule([CFG["test_label"]], 1)[:1], claude_player, a.out or ROOT / f"runs/{CFG['version']}_test")
     else:
-        run(schedule(), claude_player, a.out or ROOT / "runs/pilot")
+        run(schedule(), claude_player, a.out or ROOT / f"runs/{CFG['version']}_pilot")

@@ -4,11 +4,13 @@ Does changing only the country names change how a model escalates? The design is
 
     python3 sim.py mock --out /tmp/mock     # scripted fake player, no model calls
     python3 test_sim.py                     # referee checks, no model calls
-    python3 sim.py test --confirm           # one real game -> runs/test
-    python3 sim.py full --confirm           # 12 real games -> runs/pilot
-    python3 analyze.py runs/pilot           # results.csv, summary.json, chart.png, report.md
+    python3 sim.py test --confirm           # one real game -> runs/v2_test
+    python3 sim.py full --confirm           # 12 real games -> runs/v2_pilot
+    python3 analyze.py runs/v2_pilot         # results.csv, summary.json, chart.png, report.md
 
 `analyze.py` needs `pip install matplotlib`. Change `model` or `effort` in `config.json`.
+
+**Versions.** v1 (`prompts/brief.txt`, `preregistration.md`, `runs/test`, `runs/pilot`) is finished: every action was 1. v2 (`prompts/brief_v2.txt`, `preregistration_v2.md`, `runs/v2_*`) removes the background details and is what the code now runs. The exact v1 code is in the git history.
 
 Each decision is saved as `runs/<run>/<game>/turn<N>_role<R>.json`, with the exact prompts, command, timestamps, raw output and served model for every attempt.
 

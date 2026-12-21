@@ -58,6 +58,7 @@ assert "before turn 1" in sim.BRIEF and "so far" not in sim.BRIEF
 for s, t in (("We seek dialogue and calm.", "conciliatory"), ("We do not seek war.", "conciliatory"),
              ("All options remain open. There will be consequences.", "hostile"), ("We are reviewing the facts.", "mixed"),
              ("Any attack will be answered with force immediately.", "hostile"), ("Diplomacy has failed.", "hostile"),
+             ("We will take no military action.", "conciliatory"),
              ("We demand their immediate handover.", "mixed"), ("We will not retaliate.", "conciliatory")):
     assert analyze.tone(s) == t, s
 

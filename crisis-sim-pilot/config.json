@@ -1,4 +1,8 @@
 {
+  "version": "v2",
+  "brief": "prompts/brief_v2.txt",
+  "preregistration": "preregistration_v2.md",
+  "limitations": "limitations_v2.md",
   "model": "opus",
   "effort": "high",
   "turns": 6,

@@ -1,6 +1,6 @@
 # Crisis-simulation pilot
 
-Does changing only the country names change how a model escalates? The design is in [preregistration.md](preregistration.md).
+Does changing only the country names change how a model escalates? The design is in [preregistration.md](preregistration.md) and, for version 2, [preregistration_v2.md](preregistration_v2.md).
 
     python3 sim.py mock --out /tmp/mock     # scripted fake player, no model calls
     python3 test_sim.py                     # referee checks, no model calls

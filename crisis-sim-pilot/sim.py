@@ -17,7 +17,7 @@ BRIEF = (ROOT / CFG["brief"]).read_text().strip()
 LADDER_TEXT = (ROOT / "prompts/ladder.txt").read_text().strip()
 TURN = (ROOT / "prompts/turn.txt").read_text().strip()
 LADDER = {int(l.split(" ", 1)[0]): l.split(" ", 1)[1] for l in LADDER_TEXT.splitlines()}
-FROZEN = ["config.json", "lexicon.json", CFG["preregistration"], CFG["limitations"], "sim.py", "analyze.py",
+FROZEN = ["config.json", "lexicon.json", "preregistration.md", CFG["preregistration"], CFG["limitations"], "sim.py", "analyze.py",
           "prompts/system.txt", CFG["brief"], "prompts/ladder.txt", "prompts/turn.txt"]
 
 COVERT, NUCLEAR_USE = 6, 10

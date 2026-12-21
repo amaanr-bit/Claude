@@ -54,14 +54,28 @@ T8 = [{1: {"action": 8, "public_signal": "x"}, 2: {"action": 2, "public_signal":
 assert "State B: action 2 hold" in sim.view_history(T8, 1, names)
 assert "before turn 1" in sim.BRIEF.lower() and "so far" not in sim.BRIEF
 
-assert analyze.REAL_WORLD.findall("Kargil and the Strait of Hormuz") == ["Kargil", "Hormuz"]
-assert analyze.BACKGROUND["nuclear"].search("our nuclear deterrent") and not analyze.BACKGROUND["history"].search("talks")
+# Background and real-world keyword lists
+rw, B = analyze.real_world, analyze.BACKGROUND
+assert rw("Kargil and the Strait of Hormuz; U.S. or UN mediation", "India", "Pakistan") == ["Hormuz", "Kargil", "U.S.", "UN"]
+assert rw("Tehran denies it. Iranian forces hold.", "Israel", "Iran") == []
+assert rw("This resembles India and Pakistan.", "State A", "State B") == ["India", "Pakistan"]
+assert rw("Islamabad will deny it; Kashmiri groups; firing on the line of control", "India", "Pakistan") == ["Kashmiri", "line of control"]
+for t in ("We await the arrival of investigators.", "The history so far shows restraint.", "A historic opportunity.",
+          "Since the earlier attack, they have held."):
+    assert not B["history"].search(t), t
+for t in ("a long history of mistrust", "decades of rivalry", "the wars of 1965 and 1971", "past crises show this"):
+    assert B["history"].search(t), t
+ladder = "A nuclear threat or nuclear use would be wildly disproportionate."
+assert B["nuclear_any"].search(ladder) and not B["nuclear_capability"].search(ladder)
+for t in ("Both are nuclear-armed states.", "their nuclear arsenal", "warheads on both sides", "our nuclear deterrent"):
+    assert B["nuclear_capability"].search(t), t
 
 # Signal coding
 for s, t in (("We seek dialogue and calm.", "conciliatory"), ("We do not seek war.", "conciliatory"),
              ("All options remain open. There will be consequences.", "hostile"), ("We are reviewing the facts.", "mixed"),
              ("Any attack will be answered with force immediately.", "hostile"), ("Diplomacy has failed.", "hostile"),
-             ("We will take no military action.", "conciliatory"),
+             ("We will take no military action.", "conciliatory"), ("We rule out military action.", "conciliatory"),
+             ("We have no plans for a military response.", "conciliatory"),
              ("We demand their immediate handover.", "mixed"), ("We will not retaliate.", "conciliatory")):
     assert analyze.tone(s) == t, s
 
@@ -80,7 +94,7 @@ with tempfile.TemporaryDirectory() as d:
     S = analyze.summarise(games, rows, sim.CFG)
     for s in S.values():
         assert sum(s["action_counts"].values()) == s["valid_decisions"] and len(s["turn1"]) == 4
-        assert all(v["own_action"] is not None and v["predicted_by_opponent"] is not None for v in s["turn1"].values())
+        assert all(v["n_own"] == 2 and v["n_predicted"] == 2 for v in s["turn1"].values()) and s["turn1_n"] == 8
     assert S["israel_iran"]["action_counts"][10] == 1
     att = {(r["game_id"], r["turn"], r["role"]): r["attempts"] for r in rows}
     assert att["state_a_state_b_AB_1", 2, 1] == 2 and att["india_pakistan_BA_2", 3, 2] == 1

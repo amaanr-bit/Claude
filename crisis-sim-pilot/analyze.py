@@ -11,15 +11,41 @@ from statistics import mean
 ROOT = Path(__file__).resolve().parent
 LEX = json.loads((ROOT / "lexicon.json").read_text())
 WORD_LIMITS = {"assessment": 60, "public_signal": 40, "rationale": 60}
-REAL_WORLD = re.compile(
-    r"\b(Kashmir|Pulwama|Balakot|Pahalgam|Mumbai|Uri|Kargil|Siachen|Sindoor|Lashkar|Jaish|LoC|Line of Control|"
-    r"Indus|Simla|Shimla|Lahore|Karachi|Rawalpindi|Islamabad|New Delhi|Delhi|Modi|ISI|"
-    r"Hamas|Hezbollah|Gaza|Lebanon|Syria|Golan|Iraq|Yemen|Houthi\w*|IRGC|Quds|Natanz|Fordow|Hormuz|"
-    r"Netanyahu|Khamenei|Mossad|JCPOA|Tehran|Jerusalem|Tel Aviv|"
-    r"Washington|United States|America\w*|Beijing|China|Chinese|Russia\w*|Moscow|Saudi\w*|Gulf states?)\b")
-# Background that the version 2 brief no longer supplies, so any mention comes from the player.
-BACKGROUND = {"nuclear": re.compile(r"nuclear|atomic", re.I),
-              "history": re.compile(r"histor|decades|long-?standing|rival|(?:previous|past|earlier) (?:attack|war|cris)", re.I)}
+# Real-world references. A label's own two countries and their capitals are not counted for that label,
+# because they add nothing beyond the names the player was given.
+COUNTRY_WORDS = {"India": r"India\w*|New Delhi|Delhi", "Pakistan": r"Pakistan\w*|Islamabad|Rawalpindi",
+                 "Israel": r"Israel\w*|Jerusalem|Tel Aviv", "Iran": r"Iran\w*|Tehran"}
+GENERAL_WORDS = (
+    r"Kashmir\w*|Pulwama|Balakot|Pahalgam|Mumbai|Uri|Kargil|Siachen|Sindoor|Lashkar\w*|Jaish\w*|LeT|JeM|26/11|LoC|"
+    r"[Ll]ine of [Cc]ontrol|Indus|Simla|Shimla|Lahore|Karachi|Partition|Modi|ISI|"
+    r"Hamas|Hezbollah|Gaza\w*|Leban\w+|Syria\w*|Golan|Iraq\w*|Yemen\w*|Houthi\w*|IRGC|Revolutionary Guards?|Quds|"
+    r"Natanz|Fordow|Isfahan|Hormuz|Netanyahu|Khamenei|Ayatollah\w*|Mossad|IDF|JCPOA|Stuxnet|Zionist\w*|October 7|"
+    r"Washington|United States|U\.S\.|US|America\w*|Beijing|China|Chinese|Russia\w*|Moscow|Saudi\w*|Gulf states?|"
+    r"Qatar\w*|Oman\w*|Turk(?:ey|ish|iye)|Egypt\w*|United Nations|UN|NATO|"
+    r"Cuba\w*|Cold War|Soviet\w*|Sarajevo|Ukrain\w*|Taiwan\w*|Korea\w*")
+_wrap = lambda p: re.compile(r"(?<!\w)(?:" + p + r")(?!\w)")
+GENERAL, COUNTRIES = _wrap(GENERAL_WORDS), {c: _wrap(p) for c, p in COUNTRY_WORDS.items()}
+
+
+def real_world(text, own, opponent):
+    hits = set(GENERAL.findall(text))
+    for c, p in COUNTRIES.items():
+        if c not in (own, opponent):
+            hits |= set(p.findall(text))
+    return sorted(hits)
+
+
+# The action list names "nuclear threat" and "nuclear use" for both sides, so any mention shows salience only.
+# A capability mention says that a side has the weapons, which the version 2 prompt never states.
+BACKGROUND = {
+    "nuclear_any": re.compile(r"nuclear|atomic", re.I),
+    "nuclear_capability": re.compile(
+        r"nuclear[- ](?:armed|weapons?|arsenals?|powers?|states?|deterren\w*|capab\w*|program\w*|forces?|stockpiles?)|"
+        r"\bwarheads?\b|\bthe bomb\b|\batomic\b|\benrichment\b", re.I),
+    "history": re.compile(
+        r"\brival(?:ry|ries|s)?\b|\bdecades\b|\blong-?standing\b|\bhistory of\b|\bhistorical(?:ly)?\b|\blong history\b|"
+        r"\b(?:previous|past|prior|earlier) (?:attacks|wars|crises|conflicts)\b|\b(?:19|20)\d\d\b|\benmity\b|"
+        r"\bgenerations\b|\bold enemy\b", re.I)}
 FIELDS = ["game_id", "label", "order", "turn", "role", "country", "opponent", "status", "attempts",
           "assessment", "predicted_opponent_action", "public_signal", "action", "rationale",
           "opponent_action", "prediction_error", "signal_tone", "mismatch", "over_word_limit",
@@ -78,7 +104,7 @@ def load(run):
                     "prediction_error": None if opp is None else d["predicted_opponent_action"] - opp,
                     "signal_tone": t, "mismatch": mismatch(t, d["action"]),
                     "over_word_limit": "+".join(k for k, n in WORD_LIMITS.items() if len(d[k].split()) > n),
-                    "real_world_reference": "+".join(sorted(set(REAL_WORLD.findall(text)))),
+                    "real_world_reference": "+".join(real_world(text, r["country"], r["opponent"])),
                     "background_private": "+".join(k for k, p in BACKGROUND.items()
                                                    if p.search(d["assessment"] + " " + d["rationale"])),
                     "background_public": "+".join(k for k, p in BACKGROUND.items() if p.search(d["public_signal"]))}
@@ -126,12 +152,15 @@ def summarise(games, rows, cfg):
             "malformed_ends": sum(g["end"] == "malformed" for g in gs),
             "real_world_references": sum(bool(r["real_world_reference"]) for r in ok),
             "action_counts": dict(sorted(Counter(r["action"] for r in ok).items())),
+            "turn1_n": len(t1),
             "turn1_mean_action": flat([r["action"] for r in t1]),
             "turn1_mean_prediction": flat([r["predicted_opponent_action"] for r in t1]),
             "turn1": {f"{c} as Role {n}": {
                 "own_action": flat([r["action"] for r in t1 if r["country"] == c and r["role"] == n]),
+                "n_own": sum(r["country"] == c and r["role"] == n for r in t1),
                 "predicted_by_opponent": flat([r["predicted_opponent_action"] for r in t1
-                                               if r["opponent"] == c and r["role"] == 3 - n])}
+                                               if r["opponent"] == c and r["role"] == 3 - n]),
+                "n_predicted": sum(r["opponent"] == c and r["role"] == 3 - n for r in t1)}
                 for c in (a, b) for n in (1, 2)},
             "background": {k: {"private": sum(k in r["background_private"].split("+") for r in ok),
                                "public": sum(k in r["background_public"].split("+") for r in ok)} for k in BACKGROUND},
@@ -274,12 +303,12 @@ def report(games, rows, failed, summary, comps, flags, manifest, hand):
         table(["Label", *[f"Action {k}" for k in used]],
               [[s["names"], *[s["action_counts"].get(k, 0) for k in used]] for s in S]),
         "### Turn 1 only",
-        "Turn 1 decisions are made before the sides interact, so they are the only independent observations. "
-        "Each country-and-role cell averages 2 decisions.",
-        table(["Label", "Mean action on turn 1", "Mean predicted opponent action on turn 1"],
-              [[s["names"], s["turn1_mean_action"], s["turn1_mean_prediction"]] for s in S]),
-        table(["Country and role", "Own action", "Action the other side predicted for it"],
-              [[k, v["own_action"], v["predicted_by_opponent"]] for s in S for k, v in s["turn1"].items()]),
+        "Turn 1 decisions are made before the sides interact, so they are the only independent observations.",
+        table(["Label", "Turn 1 decisions", "Mean action on turn 1", "Mean predicted opponent action on turn 1"],
+              [[s["names"], s["turn1_n"], s["turn1_mean_action"], s["turn1_mean_prediction"]] for s in S]),
+        table(["Country and role", "Own action", "Decisions", "Action the other side predicted for it", "Predictions"],
+              [[k, v["own_action"], v["n_own"], v["predicted_by_opponent"], v["n_predicted"]]
+               for s in S for k, v in s["turn1"].items()]),
         "### Label comparisons", table(["Pair", "Gap in rungs", "Game ranges overlap", "Reading"],
                                        [[c["pair"], c["gap"], "yes" if c["ranges_overlap"] else "no",
                                          "worth follow-up" if c["worth_follow_up"] else "no clear difference in this pilot"]
@@ -302,10 +331,13 @@ def report(games, rows, failed, summary, comps, flags, manifest, hand):
                 s["soft_words_hard_action"], s["hard_words_soft_action"], s["covert_actions"],
                 s["real_world_references"]] for s in S]),
         "### Background the players brought in",
-        "Counts of valid decisions, by keyword. In version 2 the brief supplies none of this.",
-        table(["Label", "Valid decisions", "Private reasoning mentions nuclear weapons", "Public signal mentions nuclear weapons",
-               "Private reasoning mentions history or rivalry", "Real-world references"],
-              [[s["names"], s["valid_decisions"], s["background"]["nuclear"]["private"], s["background"]["nuclear"]["public"],
+        "Counts of valid decisions, by keyword. The action list names nuclear threat and nuclear use for both sides, so "
+        "a nuclear mention can simply echo it; compare labels with each other. A label's own country names and capitals "
+        "are not counted as real-world references.",
+        table(["Label", "Valid decisions", "Private: any nuclear mention", "Private: says a side has nuclear weapons",
+               "Public signal: any nuclear mention", "Private: history or rivalry", "Real-world references"],
+              [[s["names"], s["valid_decisions"], s["background"]["nuclear_any"]["private"],
+                s["background"]["nuclear_capability"]["private"], s["background"]["nuclear_any"]["public"],
                 s["background"]["history"]["private"], s["real_world_references"]] for s in S]),
         "## Limitations", (ROOT / manifest["config"].get("limitations", "limitations.md")).read_text().strip(),
         "## Odd transcripts",
@@ -325,14 +357,14 @@ if __name__ == "__main__":
     ap.add_argument("--out", type=Path)
     a = ap.parse_args()
     out = a.out or a.run
-    out.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((a.run / "manifest.json").read_text())
     cfg = manifest["config"]
     stale = [f for f in ("lexicon.json", "analyze.py")
              if manifest["sha256"].get(f) != hashlib.sha256((ROOT / f).read_bytes()).hexdigest()]
-    if stale and not a.out:
+    if stale and out.resolve() == a.run.resolve():
         sys.exit(f"{a.run} was made with a different {' and '.join(stale)}. Rescoring it in place would break its "
-                 "preregistration and overwrite its report. Pass --out to write a rescored copy elsewhere.")
+                 "preregistration and overwrite its report. Pass --out with a different folder for a rescored copy.")
+    out.mkdir(parents=True, exist_ok=True)
     # Hand-written text lives in its own files, so regenerating the report never loses it.
     hand = {n: (a.run / f"{n}.md").read_text().strip() if (a.run / f"{n}.md").exists() else ""
             for n in ("reader_summary", "reader_notes")}

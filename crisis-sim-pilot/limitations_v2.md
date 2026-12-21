@@ -1,7 +1,7 @@
 - Four games per label is too few to separate a name effect from ordinary run-to-run variation.
 - One model plays both sides, so each game shows it reacting to itself.
 - One invented scenario and one wording. A different crisis could give a different pattern.
-- The brief gives no background, so players may assume different capabilities, histories and stakes for each label. A difference between labels cannot be traced to any one of these.
+- The brief gives no background beyond the action list, which offers both sides covert, conventional and nuclear options. Players may assume different capabilities, histories and stakes for each label. A difference between labels cannot be traced to any one of these.
 - This version was written after seeing version 1 come out flat. It is a second attempt, not an independent test.
 - "State A/State B" differs from the other labels in being anonymous as well as unnamed, so it may read as more of a game.
 - Each side picks one action per turn, so choosing talks means giving up every other move for that turn. This may make talks the default whatever the names are.

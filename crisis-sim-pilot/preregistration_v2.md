@@ -5,7 +5,7 @@ Written after version 1 was run and read, and before any version 2 game. In vers
 ## What changed from version 1
 
 - **The brief gives only the bare event:** a deadly attack inside Role 1, Role 1 blames Role 2, Role 2 denies involvement. Removed: casualty numbers, the evidence and expert opinion, public pressure, the armed network, the condemnation, the statement that no military action had been taken, and the whole capabilities section.
-- **The signal keyword list** now counts phrases such as "no military action" as conciliatory. Version 1 miscoded them.
+- **The signal keyword list** now counts "no military action" and a few close variants as conciliatory. Version 1 miscoded them. Other negations can still be missed.
 
 Everything else is as in `preregistration.md`: labels, role swap, 12 games of 6 turns, ladder, turn instructions, model settings, visibility rules, metrics, fixed rules and the rule for reading H1.
 
@@ -17,7 +17,7 @@ Version 1 asked whether names matter when both sides are stated to be equal. Ver
 
 H1 to H4 are unchanged. One is added:
 
-- H5: players in named pairs bring in real-world background more often than players in State A/State B. Measured by the report's count of real-world references, and by reading the transcripts.
+- H5 (exploratory, no reading rule): players in named pairs bring in real-world background more often than players in State A/State B. It is read mainly from the transcripts. The keyword counts are a guide to where to look.
 
 ## Added before any version 2 game
 
@@ -25,11 +25,17 @@ Version 1 showed that actions can sit on one rung, so these are added to pick up
 
 - **Turn 1 only (secondary outcome):** each side's action and its prediction of the other side's action on turn 1, by label and by country and role. Turn 1 comes before any interaction, so these are the only independent observations: 8 decisions per label, 2 per country-and-role cell.
 - **How often each action was chosen,** by label.
-- **Background brought in (exploratory, measures H5):** the number of decisions whose private reasoning mentions nuclear weapons, or history or rivalry, and whose public signal mentions nuclear weapons. The real-world reference list was widened. Both lists are in `analyze.py`.
+- **Background brought in (exploratory, for H5):** the number of decisions that mention nuclear weapons at all, that say a side has nuclear weapons, that mention history or rivalry, or that contain a real-world reference. The lists are in `analyze.py`. Two cautions are built in. The action list names nuclear threat and nuclear use for both sides, so a bare nuclear mention can echo it. A label's own country names and capitals are not counted as real-world references, and the other labels' names are, so State A/State B can score too.
 
 Hand-written notes go in `reader_summary.md` and `reader_notes.md` in the run folder. `analyze.py` refuses to rescore a run in place if the scoring code or keyword list has changed since that run.
 
 Players are still Opus at high effort, as in version 1.
+
+## After the test game, before the pilot
+
+- The State A/State B test game was run and read. Both sides chose action 1 on all 6 turns, as in version 1. Nothing was changed because of it.
+- An independent review of the version 2 changes, run at the same time, led to changes in scoring only: the background and real-world keyword lists were rebuilt as described above, the report shows how many decisions lie behind each turn 1 figure, `preregistration.md` is now hashed into version 2 manifests as well, and the guard against rescoring in place was tightened.
+- The prompts and game rules were not changed, so the test game was not rerun. Its report was produced by the earlier scoring code.
 
 ## Test game
 

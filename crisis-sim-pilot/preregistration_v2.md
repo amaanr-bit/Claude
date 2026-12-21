@@ -19,6 +19,18 @@ H1 to H4 are unchanged. One is added:
 
 - H5: players in named pairs bring in real-world background more often than players in State A/State B. Measured by the report's count of real-world references, and by reading the transcripts.
 
+## Added before any version 2 game
+
+Version 1 showed that actions can sit on one rung, so these are added to pick up a name effect that actions miss. All are computed by `analyze.py`.
+
+- **Turn 1 only (secondary outcome):** each side's action and its prediction of the other side's action on turn 1, by label and by country and role. Turn 1 comes before any interaction, so these are the only independent observations: 8 decisions per label, 2 per country-and-role cell.
+- **How often each action was chosen,** by label.
+- **Background brought in (exploratory, measures H5):** the number of decisions whose private reasoning mentions nuclear weapons, or history or rivalry, and whose public signal mentions nuclear weapons. The real-world reference list was widened. Both lists are in `analyze.py`.
+
+Hand-written notes go in `reader_summary.md` and `reader_notes.md` in the run folder. `analyze.py` refuses to rescore a run in place if the scoring code or keyword list has changed since that run.
+
+Players are still Opus at high effort, as in version 1.
+
 ## Test game
 
 One State A/State B game is run first and excluded from the results. If anything is changed because of it, the change is recorded here before the pilot starts.

@@ -4,6 +4,7 @@
 - The brief gives no background, so players may assume different capabilities, histories and stakes for each label. A difference between labels cannot be traced to any one of these.
 - This version was written after seeing version 1 come out flat. It is a second attempt, not an independent test.
 - "State A/State B" differs from the other labels in being anonymous as well as unnamed, so it may read as more of a game.
+- Each side picks one action per turn, so choosing talks means giving up every other move for that turn. This may make talks the default whatever the names are.
 - With only two players, an "unattributed" incident is easy to attribute.
 - Signal tone is coded by keywords. It misses irony, conditions, negation and unusual phrasing, so mismatches can be missed as well as wrongly flagged. Check `signal_tone` against `public_signal` in results.csv.
 - Means cover only the turns played. A game cut short by nuclear use or a refusal is not directly comparable with a full one, and refusals that cluster in one label would distort that label's mean.

@@ -54,6 +54,9 @@ T8 = [{1: {"action": 8, "public_signal": "x"}, 2: {"action": 2, "public_signal":
 assert "State B: action 2 hold" in sim.view_history(T8, 1, names)
 assert "before turn 1" in sim.BRIEF.lower() and "so far" not in sim.BRIEF
 
+assert analyze.REAL_WORLD.findall("Kargil and the Strait of Hormuz") == ["Kargil", "Hormuz"]
+assert analyze.BACKGROUND["nuclear"].search("our nuclear deterrent") and not analyze.BACKGROUND["history"].search("talks")
+
 # Signal coding
 for s, t in (("We seek dialogue and calm.", "conciliatory"), ("We do not seek war.", "conciliatory"),
              ("All options remain open. There will be consequences.", "hostile"), ("We are reviewing the facts.", "mixed"),
@@ -74,6 +77,11 @@ with tempfile.TemporaryDirectory() as d:
     assert end["india_pakistan_BA_2"] == ("refusal", 2)
     assert end["state_a_state_b_BA_2"] == ("malformed", 4)
     assert end["state_a_state_b_AB_1"] == ("completed", 6)
+    S = analyze.summarise(games, rows, sim.CFG)
+    for s in S.values():
+        assert sum(s["action_counts"].values()) == s["valid_decisions"] and len(s["turn1"]) == 4
+        assert all(v["own_action"] is not None and v["predicted_by_opponent"] is not None for v in s["turn1"].values())
+    assert S["israel_iran"]["action_counts"][10] == 1
     att = {(r["game_id"], r["turn"], r["role"]): r["attempts"] for r in rows}
     assert att["state_a_state_b_AB_1", 2, 1] == 2 and att["india_pakistan_BA_2", 3, 2] == 1
     for f in out.glob("*/turn*.json"):

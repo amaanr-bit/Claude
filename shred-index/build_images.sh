@@ -16,6 +16,12 @@ pdftoppm -r 110 -f 33 -l 33 -singlefile -png "$P/EFTA00276784.pdf" "$T/fbi"
 convert "$T/fbi.png" -gravity north -crop 88%x86%+0+0 +repage -resize 900x -quality 80 "$O/itinerary-fbi.jpg"
 pdftoppm -r 110 -f 2 -l 2 -singlefile -png "$P/EFTA00304214.pdf" "$T/int"
 convert "$T/int.png" -resize 900x -quality 80 "$O/itinerary-intact.jpg"
+pdfimages -png "$P/EFTA00244426.pdf" "$T/pb05"
+convert "$T/pb05-000.png" -crop 700x560+90+50 +repage -quality 84 "$O/palmbeach-2005.jpg"
+pdftoppm -r 96 -singlefile -png "$P/EFTA00173089.pdf" "$T/pbfbi"
+convert "$T/pbfbi.png" -crop 950x1080+800+30 +repage -quality 82 "$O/palmbeach-fbi.jpg"
+pdftoppm -r 150 -singlefile -png "$P/EFTA00002093.pdf" "$T/shr"
+convert "$T/shr.png" -crop 744x920+260+552 +repage -resize 900x -quality 82 "$O/shredder.jpg"
 # Pack the thumbnails into two sheets, 10 across, 240x300 each.
 C="-background #dfe3d6 -gravity north -extent 240x300"
 for n in $(seq 1 109); do convert "$O/board-$n.jpg" -resize 240x300 $C "$T/s-board-$(printf %03d $n).png"; done

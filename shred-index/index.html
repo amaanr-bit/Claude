@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Epstein files shred index</title>
+<meta name="claude:search" content="An index of every shredded-paper source found in the released Epstein files: four places, one scanned set, the FBI Lab's own rebuild and intact copies of rebuilt pages. Readers compare versions and search 171 rebuilt panels, 71 lab pages and 109 board scans, each linked to its source. White page with black bands and evidence photos. A companion to JShred.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101214);--ink:light-dark(#14171a,#eceef0);--dim:light-dark(#545c64,#a9b1b8);--line:light-dark(#d4d8dc,#33393f);--card:light-dark(#0b6fb8,#5db6f5);--soft:light-dark(#e9f4fc,#142633)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",Arial,sans-serif;overflow-x:clip}
+a{color:var(--card);text-underline-offset:3px}
+:focus-visible{outline:3px solid #1b8ee0;outline-offset:2px}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.015em;margin-bottom:14px}
+h3{font-size:19px;font-weight:800;line-height:1.25}
+p{margin:0 0 14px;max-width:66ch}
+img{display:block;max-width:100%}
+.w{max-width:1240px;margin:auto;padding:64px 20px}
+.black{background:#0c0d0e;color:#f1f3f4}.black a{color:#7cc6fa}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);background:#0c0d0e;color:#f1f3f4}
+.hero>div{padding:56px 40px 48px max(20px,calc((100vw - 1240px)/2 + 20px));align-self:center}
+.hero h1{margin-bottom:20px}.hero p{font-size:17px}.hero a{color:#7cc6fa}
+.hero figure{margin:0;display:flex;flex-direction:column}.hero img{width:100%;flex:1;height:0;min-height:560px;object-fit:cover;object-position:50% 40%}
+.hero figcaption{margin:0;padding:12px 16px;font-size:14px;color:#c9ced2}
+.jump{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px}.jump a{padding:11px 0;font-weight:600}
+.places{list-style:none;margin:28px 0 0;padding:0}
+.places li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr) minmax(0,3fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.places li:first-child{background:var(--soft);border:0;padding:24px 20px;margin-inline:-20px}
+.places p{margin-bottom:8px}.places small{display:block;color:var(--dim);font-size:14px;margin-top:4px}
+.places b{font-size:19px;line-height:1.25;display:block;margin-bottom:6px}
+.src{font-size:14px;color:var(--dim)}.src a{display:inline-block;padding:3px 0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:28px 0}
+.three figure{margin:0}.three .f{height:min(46vw,540px);background:#e6e9dc;overflow:hidden}.three .d{background:#4b4b4b}.three .i{background:#fff}
+.three img{width:100%;height:100%;object-fit:contain;object-position:top}
+figcaption{font-size:15px;margin-top:10px}figcaption b{display:block;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:start;font-weight:600;color:var(--dim)}.black th{color:#aeb6bc}
+th,td{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}.black th,.black td{border-color:#363b40}
+.n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.diff td{background:var(--soft);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:26px 0}
+.nums b{display:block;font-size:clamp(28px,3.4vw,42px);line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
+.only{columns:2;column-gap:48px;padding-left:20px;margin:18px 0 0}.only li{break-inside:avoid;margin-bottom:10px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:20px 0 8px}
+.tools label{font-size:14px;font-weight:600;display:grid;gap:4px}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--dim);background:var(--bg);color:var(--ink);padding:8px 12px;border-radius:4px;max-width:100%}
+#q{width:300px}button{font-weight:600;cursor:pointer}button[aria-pressed=true]{background:#0b6fb8;border-color:#0b6fb8;color:#fff}
+.views{display:flex;flex-wrap:wrap;gap:8px}
+#count{color:var(--dim);margin:12px 0}
+.bar{display:block;height:7px;background:var(--card);margin-top:7px;min-width:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
+.grid a{display:block;color:inherit;text-decoration:none;font-size:14px;line-height:1.35}.grid a:hover span{text-decoration:underline}
+.grid i{width:100%;aspect-ratio:4/5;background-size:1000% auto;margin-bottom:7px}
+.grid i{display:grid;place-items:center;padding:12px;font-style:normal;text-align:center;color:#fff}
+#more{margin-top:20px}
+.stack a{display:inline-block;padding:2px 0}
+@media(max-width:900px){.places li{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.places li>:last-child{grid-column:2}.two{grid-template-columns:minmax(0,1fr);gap:32px}.hero>div{padding:36px 20px}}
+@media(max-width:640px){.w{padding:44px 16px}.hero{grid-template-columns:minmax(0,1fr)}.hero>div{order:1;padding:28px 16px 32px}.hero img{flex:none;height:330px;min-height:0;object-position:50% 85%}.places li{grid-template-columns:minmax(0,1fr)}.places li>:last-child{grid-column:1}.places li:first-child{margin-inline:-16px;padding-inline:16px}.three{grid-template-columns:minmax(0,1fr)}.three .f{height:auto}.three img{height:auto}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.only{columns:1}#q{width:100%}.tools label{flex:1 1 100%}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.black .stack tr{border-color:#363b40}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--dim);white-space:normal}.black .stack td::before{color:#aeb6bc}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="hero">
+<div>
+<h1>All the shredded paper in the Epstein files</h1>
+<p>Shredded paper turns up in four places in the released files. Only one lot, from Little St. James, was ever scanned, so it is the only one anyone can piece back together.</p>
+<p>This index covers all four. It adds the FBI Lab’s own 2021 rebuild and the unshredded originals of pages that <a href="https://jmail.world/jshred">JShred</a> reassembled, including <a href="#panel-333">panel 333</a>.</p>
+<nav class="jump" aria-label="Sections"><a href="#places">Four places</a><a href="#panel-333">Panel 333</a><a href="#originals">Other originals</a><a href="#lab">FBI rebuild</a><a href="#browse">Browse all pages</a></nav>
+</div>
+<figure><img src="img/bag.jpg" alt="Clear plastic evidence bag packed with strips of white and yellow shredded paper, above a blue card reading 1B 104"><figcaption>FBI photo of item 1B104, the shreds left in the bag after the Lab mounted the pieces it chose. The release marks them “not scanned”. <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00173098.pdf">EFTA00173098</a></figcaption></figure>
+</header>
+
+<main>
+<section id="places"><div class="w">
+<h2>One lot was scanned. Three were not.</h2>
+<p>I searched the text of 1,430,678 released documents for shredding and read the hits that describe actual shredded paper.</p>
+<ol class="places" id="placelist"></ol>
+<p class="src" style="margin-top:20px">I found no shredded paper in the evidence lists for the July 2019 New York townhouse search or for Zorro Ranch.</p>
+</div></section>
+
+<section id="panel-333" class="black"><div class="w">
+<h2>Panel 333 has an intact original</h2>
+<p>JShred’s panel 333 is page 2 of a four-page American Express itinerary for a staff member’s Miami to St. Thomas flight on June 6, 2019. The same document sits unshredded elsewhere in the release, as <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00304214.pdf#page=2">EFTA00304214</a>. JShred listed no original for it when I checked.</p>
+<div class="three">
+<figure><div class="f"><img src="img/itinerary-fbi.jpg" alt="FBI Lab partial rebuild of the itinerary page, with the upper right missing"></div><figcaption><b>FBI Lab, 2021</b>Left side and lower half joined. <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00276784.pdf#page=33">Lab record, p. 33</a></figcaption></figure>
+<figure><div class="f d"><img src="img/itinerary-jshred.jpg" alt="JShred rebuild of the same page, nearly complete with some missing strips"></div><figcaption><b>JShred, 2026</b>Nearly complete, some strips missing. Image: Thijs Simonian. <a href="https://jmail.world/jshred#panel-333">Open panel 333</a></figcaption></figure>
+<figure><div class="f i"><img src="img/itinerary-intact.jpg" alt="The unshredded itinerary page with every line readable"></div><figcaption><b>Unshredded copy</b>Every word readable. <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00304214.pdf#page=2">EFTA00304214, p. 2</a></figcaption></figure>
+</div>
+<div class="two"><div>
+<h3 style="margin-bottom:10px">What the original settles</h3>
+<p>The rebuilt text matches the original line for line on all four pages. That is independent evidence that JShred’s arrangement is right here, and it fills in the words lost with the missing strips.</p>
+<p>It also joins two sheets JShred shows separately. Panels 179 and 180 are pages 3 and 4 of this itinerary.</p>
+</div>
+<table class="stack"><thead><tr><th>Page</th><th>Original</th><th>JShred</th><th>FBI Lab</th></tr></thead><tbody id="itin"></tbody></table>
+</div>
+</div></section>
+
+<section id="originals"><div class="w">
+<h2>Other shredded pages with a copy or a trace elsewhere</h2>
+<p>“New here” means JShred listed no such document for that panel when I checked.</p>
+<table class="stack"><thead><tr><th>Shredded page</th><th>What survives</th><th>How close</th><th>Found by</th></tr></thead><tbody id="orig"></tbody></table>
+
+<div class="two" style="margin-top:52px"><div>
+<h3 style="margin-bottom:10px">The shredded cash log is a later version</h3>
+<p>The unshredded July 2019 log has $1,721.38 in spending. The shredded one has $1,687.67, and both columns add up. JShred first linked the two and explained the $33.71 gap.</p>
+<p>The shredded version swaps a round $200.00 cash line for $93.63 of itemised spending and adds an August 1 purchase. That suggests the shredded copy came later.</p>
+<p>Receipts from the same bag back it up: <a href="https://jmail.world/jshred#panel-211">$71.70 of groceries</a> and a <a href="https://jmail.world/jshred#panel-203">$6.33 electricity payment</a>.</p>
+</div>
+<table><thead><tr><th>Line</th><th class="n">Unshredded</th><th class="n">Shredded</th></tr></thead><tbody id="cash"></tbody></table>
+</div>
+
+<h3 style="margin-top:52px">Pages that seem to survive only as shreds</h3>
+<p style="margin-top:8px">I searched for these and found no other copy. A scan with poor text recognition could still be hiding one.</p>
+<ul class="only" id="only"></ul>
+
+<h3 style="margin-top:44px">When it was shredded</h3>
+<p style="margin-top:8px">The latest date I found is a print time of <a href="https://jmail.world/jshred#panel-528">August 5, 2019, 10:43 a.m.</a> The FBI collected the bag on August 12, so at least that page was shredded in the week before the search.</p>
+</div></section>
+
+<section id="lab" class="black"><div class="w">
+<h2>The FBI Lab got part of the way in 2021</h2>
+<p>The Lab scanned the mounted pieces into matching software and saved 72 pages of results. JShred’s developer reports placing 9,741 of an estimated 9,774 pieces, with 4,276 of those placements still provisional.</p>
+<div class="nums"><div><b>17,311</b>fragment images in the Lab’s file</div><div><b>2,735</b>fragments joined into groups</div><div><b>286</b>groups, the largest with 281 fragments</div><div><b>22.11%</b>estimated reconstruction</div></div>
+<p>The Lab’s count includes orphan and duplicate images, so it cannot be set directly against JShred’s. The software logged 99 hours 32 minutes of project time. <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00276784.pdf#page=77">Lab statistics, p. 77</a></p>
+</div></section>
+
+<section id="browse"><div class="w">
+<h2>Browse every page</h2>
+<div class="views" role="group" aria-label="What to show"><button id="v-panels" aria-pressed="true">171 rebuilt panels</button><button id="v-lab" aria-pressed="false">72 FBI Lab pages</button><button id="v-boards" aria-pressed="false">109 scanned boards</button></div>
+<div class="tools" id="tools"><label for="q">Search titles<input id="q" type="search" autocomplete="off"></label><label for="kind" id="kindl">Subject<select id="kind"><option value="">All subjects</option></select></label><label for="has" id="hasl">Show<select id="has"><option value="">All panels</option><option value="original">With an original</option><option value="lab">Also in the FBI rebuild</option></select></label></div>
+<p id="count" role="status"></p>
+<div id="list"></div>
+<button id="more" hidden>Show all</button>
+</div></section>
+
+<section class="black"><div class="w two">
+<div>
+<h2>Shredders in the files</h2>
+<p>A new cross-cut shredder ordered on May 31, 2019 has been linked to the island shreds in some coverage. The order shows it <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00498071.pdf">shipped to the New York townhouse</a>. A staff email the day before explains why: “<a href="https://media-cdn.rollcall.com/epstein-files/EFTA00496367.pdf">Our big shredder is dead</a>.”</p>
+<p>Separately, in <a href="https://media-cdn.rollcall.com/epstein-files/EFTA00363560.pdf">September 2014 emails</a> Epstein asks “did we get rid of the flowers and card?” An assistant answers that a staff member “shredded the card”. The emails do not show what it said.</p>
+<p>Nothing I found says which machine cut the paper on the island.</p>
+<h3 style="margin:28px 0 10px">Before you rely on this</h3>
+<p>JShred’s rebuilds are AI-assisted and have not been independently authenticated. Being named in a record is not evidence of wrongdoing. I refer to staff by role, and I left out staff names, phone numbers and one photograph the Justice Department redacted.</p>
+</div>
+<div>
+<h2>Method and limits</h2>
+<p>I searched a public text copy of the release (<a href="https://huggingface.co/datasets/kabasshouse/epstein-data">kabasshouse/epstein-data</a>, December 19, 2026), then checked key pages by eye in the PDFs.</p>
+<p>A photo of shreds with no readable text would not show up in this search. Files still withheld could hold more.</p>
+<p>Document links go to Roll Call’s mirror of the Justice Department PDFs. FBI page labels are mine.</p>
+<p>Panels, titles and strip counts come from <a href="https://jmail.world/jshred">JShred</a> by Thijs Simonian, hosted by Jmail. See his <a href="https://thijs.net/posts/epstein-files-unshredded">write-up</a> and EpsteinWiki’s <a href="https://epsteinwiki.com/little-st-james-shredded-papers-index/">index of the papers</a>.</p>
+</div>
+</div></section>
+</main>
+
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pdf=e=>'https://media-cdn.rollcall.com/epstein-files/'+e.replace(/#|$/,m=>'.pdf'+m);
+const doc=(e,t)=>`<a href="${esc(pdf(e))}">${esc(t||e.split('#')[0])}</a>`;
+const panel=(s,t)=>`<a href="https://jmail.world/jshred#${esc(s)}">${esc(t||s.replace('panel-','Panel '))}</a>`;
+
+const places=[
+['Little St. James','U.S. Virgin Islands. FBI search, August 12, 2019','A bag of shredded paper found next to a desk in Building A4, logged as item 1B104. The FBI Lab mounted some of the pieces with text on 60 boards. The rest stayed in the bag.','Partly readable','109 board scans released, plus 72 pages of the Lab’s own rebuild. The bag of leftovers was marked “not scanned”.',['EFTA00259587','EFTA00276784','EFTA00276772','EFTA00259037','EFTA00257976']],
+['Palm Beach house','Florida. Police search, October 20, 2005','“Shredded paper” from the office off the kitchen, listed as Item 4 on the property receipt. A photo of its envelope is in the federal release.','Not scanned','The release holds a slip sheet and a picture of the envelope. Nothing of the paper itself can be read.',['EFTA01719784','EFTA01722818','EFTA00260785','EFTA01308669']],
+['MCC New York','Federal jail. Tip, August 16, 2019','An officer reported about three large bags of shredded paper after Epstein’s death. The officer told the FBI they saw no one shredding, did not look through it, and were never told it concerned Epstein.','Never collected','The FBI closed the matter, citing “no evidence to support the complaint”.',['EFTA00068331','EFTA00018131','EFTA00086907','EFTA00165518']],
+['Southern Trust office','St. Thomas. Reported October 2019','A reporter’s email relays a witness who described large garbage bags of shredded documents outside the office about two weeks before Epstein’s arrest.','Second-hand account','Not verified in the files, and no paper was recovered.',['EFTA00023239','EFTA00091269','EFTA00037409']]
+];
+$('placelist').innerHTML=places.map(p=>`<li><div><h3>${p[0]}</h3><small>${p[1]}</small></div><div><p>${p[2]}</p><span class="src">${p[5].map(e=>doc(e)).join(' &nbsp; ')}</span></div><div><b>${p[3]}</b>${p[4]}</div></li>`).join('');
+
+$('itin').innerHTML=[[1,332,30],[2,333,33],[3,179,23],[4,180,32]].map(r=>`<tr><td>${r[0]}</td><td>${doc('EFTA00304214#page='+r[0],'Page '+r[0])}</td><td>${panel('panel-'+r[1])}</td><td>${doc('EFTA00276784#page='+r[2],'p. '+r[2])}</td></tr>`).join('');
+
+$('orig').innerHTML=[
+[[['canasta','Canasta blanket web page'],['website-second-side','back']],doc('EFTA01744315')+', emailed June 12, 2019','Same product page, printed a day later','New here'],
+[[['panel-32','July petty cash log'],['panel-103','second print']],doc('EFTA02720020'),'Earlier version, compared below','JShred, EpsteinWiki'],
+[[['panel-311','Spirit Airlines booking'],['panel-312','itinerary']],doc('EFTA01735425'),'Same booking','JShred'],
+[[['panel-292','Crew checklist'],['panel-293','boat log']],doc('EFTA01309412#page=65')+', pp. 65–67','Same July 31 list','JShred'],
+[[['panel-255','Island attendance email']],doc('EFTA00259039#page=15')+', p. 15','Chart for the same two weeks','JShred'],
+[[['panel-320','Travel expenses'],['panel-318','hotel booking']],doc('EFTA01736161')+', '+doc('EFTA01736162'),'Matching fare and flights, not a copy','JShred'],
+[[['panel-310','Kitchen towel order']],doc('EFTA01763541'),'Browser history shows the product search on June 18, the order date','New here'],
+[[['panel-286','Poly Caribe invoice']],doc('EFTA01808200'),'Names a $298.00 invoice from the same firm. Unconfirmed match','New here']
+].map(r=>`<tr><td>${r[0].map(a=>panel(a[0],a[1])).join(', ')}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+
+$('cash').innerHTML=[['Eleven matching lines, July 9–30','$1,254.38','$1,254.38'],['Groceries, July 25','$267.00','$267.96',1],['July 29','$200.00','$93.63',1],['Groceries, August 1','None','$71.70',1],['Total','$1,721.38','$1,687.67']].map(r=>`<tr${r[3]?' class="diff"':''}><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td></tr>`).join('');
+
+$('only').innerHTML=[
+['panel-239','Staffing email','dated July 9, 2019, three days after the arrest. It proposes keeping 26 of 42 island workers'],
+['panel-83','“Employees not chosen”','a list of 16 workers on the back'],
+['panel-237','“Miscellaneous” email','August 2, asking for guidance on earlier items'],
+['panel-320','Travel expense total','NZ$1,797.85'],
+['panel-318','Hotel confirmation','July 4–5, 2019, Irving, Texas'],
+['panel-52','Handwritten $262.87 note','a staff member paid with personal cash'],
+['panel-306','Crest mouthwash order','$67.98 after a discount'],
+['panel-321','Folex carpet cleaner orders','$74.02'],
+['panel-329','Carbona stain remover order','$76.87'],
+['panel-242','Restaurant ticket','$16.00, July 14'],
+['printer-test-page','Printer test page','Epson WF-4730 series']
+].map(r=>`<li>${panel(r[0],r[1])}, ${r[2]}</li>`).join('');
+
+const kinds=[...new Set(PANELS.map(p=>p.kind))].sort();
+$('kind').insertAdjacentHTML('beforeend',kinds.map(k=>`<option>${esc(k)}</option>`).join(''));
+const top=Math.max(...PANELS.map(p=>p.strips));
+let view='panels',all=false,rows=[];
+const draw=()=>{
+  const q=$('q').value.trim().toLowerCase();
+  for(const v of ['panels','lab','boards'])$('v-'+v).setAttribute('aria-pressed',v===view);
+  $('tools').hidden=view==='boards';$('tools').style.display=view==='boards'?'none':'';
+  $('kindl').hidden=$('hasl').hidden=view!=='panels';
+  $('kindl').style.display=$('hasl').style.display=view!=='panels'?'none':'';
+  let html='',n=0;const cap=all?1e9:view==='panels'?25:24;
+  if(view==='panels'){
+    const k=$('kind').value,h=$('has').value;
+    const hit=PANELS.filter(p=>(!k||p.kind===k)&&(!h||p[h].length)&&(p.title+' '+p.note+' '+p.kind+' '+p.slug.replace('-',' ')).toLowerCase().includes(q));
+    n=hit.length;
+    html=n?`<table class="stack"><thead><tr><th>Panel</th><th>Subject</th><th>Strips</th><th>FBI Lab</th><th>Original or related</th></tr></thead><tbody>${hit.slice(0,cap).map(p=>`<tr><td>${panel(p.slug,p.title)}${p.note?'<br>'+esc(p.note):''}</td><td>${esc(p.kind)}</td><td>${p.strips}<span class="bar" style="width:${p.strips/top*100}%"></span></td><td>${p.lab.map(x=>doc('EFTA00276784#page='+x,'p. '+x)).join(', ')}</td><td>${p.original?doc(p.original):''}</td></tr>`).join('')}</tbody></table>`:'';
+    rows=hit.map(p=>({Panel:p.title,Note:p.note,Subject:p.kind,Strips:String(p.strips),'FBI Lab pages':p.lab.join(', '),Original:p.original?pdf(p.original):'',Link:'https://jmail.world/jshred#'+p.slug}));
+  }else{
+    const hit=view==='lab'?LAB.filter(p=>(p.label+' '+p.page).toLowerCase().includes(q)).map(p=>({t:p.label,s:'p. '+p.page,u:pdf('EFTA00276784#page='+p.page),f:'lab',k:p.page-5,r:8,out:p.page===46})):Array.from({length:109},(_,i)=>({t:'Scan '+(i+1),s:'EFTA00259587, p. '+(i+1),u:pdf('EFTA00259587#page='+(i+1)),f:'boards',k:i,r:11}));
+    n=hit.length;
+    html=`<div class="grid">${hit.slice(0,cap).map(p=>`<a href="${esc(p.u)}"><i style="background-image:url(img/${p.f}.jpg);background-position:${p.k%10/9*100}% ${Math.floor(p.k/10)/(p.r-1)*100}%">${p.out?'Picture left out here':''}</i><span>${esc(p.t)}</span><br>${esc(p.s)}</a>`).join('')}</div>`;
+    rows=hit.map(p=>({Page:p.t,Where:p.s,Link:p.u}));
+  }
+  $('list').innerHTML=html;
+  $('count').textContent=n?(n>cap?`Showing ${cap} of ${n}`:`${n} ${n===1?'result':'results'}`):'Nothing matches. Try a shorter word or clear the filters.';
+  $('more').hidden=n<=cap;$('more').textContent=`Show all ${n}`;
+};
+for(const v of ['panels','lab','boards'])$('v-'+v).addEventListener('click',()=>{view=v;all=false;$('q').value='';draw()});
+for(const i of ['q','kind','has'])$(i).addEventListener('input',()=>{all=false;draw()});
+$('more').addEventListener('click',()=>{all=true;draw()});
+addEventListener('claude:export',e=>e.detail.setRows('#list',rows));
+const h=window.claude?.hot,start=s=>{if(s?.view){view=s.view;all=!!s.all;$('q').value=s.q||'';$('kind').value=s.kind||'';$('has').value=s.has||''}draw()};
+h?.snapshot?.(()=>({view,all,q:$('q').value,kind:$('kind').value,has:$('has').value}));
+h?.ready?h.ready(start):start(h?.data);
+}
+</script>
+</body></html>
